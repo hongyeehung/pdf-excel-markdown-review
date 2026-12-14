@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="逐页对照源文档与 Markdown，查验复杂版式解析的准确性。">
+<title>PDF 和 Excel 转 Markdown · 原件与结果对照</title>
+<link href="style.css" rel="stylesheet">
+<script src="data.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="identity">
+    <span class="identity-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div><h1>PDF 和 Excel 转 Markdown</h1><p class="subtle">对照原文件，看文字、表格和图片转得怎样</p></div>
+  </div>
+  <div class="top-controls">
+    <label id="scope-control">统计范围<select id="scope"><option value="all">全部样本</option><option value="native">可选中文字的 PDF</option><option value="scan">扫描 PDF</option><option value="xlsx">Excel</option><option value="sample">当前样本</option></select></label>
+    <label>转换方法<select id="method"></select></label>
+  </div>
+</header>
+
+<main>
+<section class="scoreboard" aria-labelledby="scores-heading">
+  <div class="section-line"><h2 id="scores-heading">转出来有多准？</h2><div id="score-scope"></div></div>
+  <div class="score-grid" id="scores" aria-live="polite"></div>
+  <details class="metric-details"><summary>分数怎么算？</summary><div id="diagnostics"></div>
+    <div id="benchmark-notes">
+    <p>用人工核对或预先写好的参考答案（GT）对比 Markdown。正文只比较文字和数字，忽略标点、符号、空格和换行。表格一对一核对，字、行列位置和合并范围都对才算正确，数值符号也要一致。图片核对原页位置或 Excel 中的归属，并检查导出的图片能否打开。</p>
+    <p>F1 = 2 × 匹配数 ÷（实际导出数 + 参考应有数）。少导出和多导出都会影响分数。综合分是正文、表格、图片中可计分项的平均值。</p>
+    <p>原始扫描页链接用于回查。当标注和导出都没有独立插图时，图片定位 F1 显示「—」。</p>
+    </div>
+    <div id="coverage" hidden>
+      <p>每种解析方法使用相同的 GT。当前统计范围包含以下旧案例的标注区域。</p>
+      <ul id="coverage-list"></ul>
+    </div>
+    <a id="metric-download" href="metrics.json" download="metrics.json">下载量化明细 JSON</a>
+    <a id="benchmark-pack" hidden>下载全部源文件与 GT（ZIP）</a>
+  </details>
+</section>
+
+<section id="examples" class="case-shortcuts" aria-labelledby="examples-heading" hidden>
+  <div class="section-line"><h2 id="examples-heading"></h2><a href="#changes">看转换流程和前后分数 ↓</a></div>
+  <p id="examples-summary" class="case-summary"></p>
+  <div id="featured-cases" class="featured-cases"></div>
+</section>
+
+<section id="workspace" class="workspace" aria-label="原文件与 Markdown 对照" tabindex="-1">
+  <aside class="files"><h2>测试文档 <span id="file-count"></span></h2><nav id="file-list" aria-label="测试文档"></nav></aside>
+  <article class="review">
+    <header class="document-bar">
+      <div><p id="doc-kind" class="eyebrow"></p><h2 id="doc-title"></h2><p id="doc-description" class="subtle"></p></div>
+      <div id="downloads" class="downloads"></div>
+    </header>
+    <div class="page-navigation">
+      <div class="page-tools">
+        <button id="previous-page" type="button" class="quiet">上一页</button>
+        <label><span id="section-label">页码</span><select id="section"></select></label>
+        <button id="next-page" type="button" class="quiet">下一页</button>
+        <span id="page-total" class="subtle"></span>
+      </div>
+      <div id="error-pages" class="error-pages" hidden>
+        <strong id="error-page-label">有错误的页</strong><div id="error-page-list"></div>
+      </div>
+      <details id="page-picker" class="page-picker">
+        <summary id="page-picker-label">展开全部页码</summary>
+        <p class="subtle">红色标出当前方法下已定位错误的位置。其余页面的核对状态可在对照区查看。</p>
+        <nav id="page-list" aria-label="全部页码和工作表"></nav>
+      </details>
+    </div>
+    <div class="issue-bar">
+      <span id="issue-summary"></span>
+      <div id="issue-list" aria-label="此页对照案例"></div>
+      <a id="back-to-cases" href="#examples" hidden>回到全部错例 ↑</a>
+    </div>
+    <div id="issue-details" class="issue-details" aria-live="polite"></div>
+    <details id="issue-cells" class="issue-cells" hidden>
+      <summary id="issue-cell-summary"></summary>
+      <div id="issue-cell-list"></div>
+    </details>
+    <p id="legacy-note" class="legacy-note" hidden></p>
+    <div class="comparison">
+      <section class="pane">
+        <div class="pane-head"><h3>原文件</h3><button id="zoom" type="button" class="quiet">放大原页</button></div>
+        <div id="source-scroll" class="pane-scroll source-scroll" tabindex="0" aria-label="源文件预览"><div id="source-body"></div></div>
+      </section>
+      <section class="pane">
+        <div class="pane-head"><h3>转出的 Markdown</h3><div class="segments" aria-label="Markdown 预览模式">
+          <button type="button" id="render-mode" aria-pressed="true">预览</button><button type="button" id="raw-mode" aria-pressed="false">纯文本</button></div></div>
+        <div id="markdown-scroll" class="pane-scroll markdown-scroll" tabindex="0" aria-label="Markdown 预览"><div id="markdown-body"></div></div>
+      </section>
+    </div>
+  </article>
+</section>
+
+<section id="changes" class="revision-report" aria-labelledby="changes-heading" hidden>
+  <div class="section-line"><h2 id="changes-heading">文件放进来，代码怎么把它变成 Markdown？</h2><a href="#examples">回到实际错误 ↑</a></div>
+  <p class="report-lead">先按文件和页面类型分路，再识别内容、恢复表格，最后导出。<strong>绿色标出扫描 PDF 这次改动的步骤。</strong></p>
+  <div class="flow-input"><strong>输入 PDF 或 Excel</strong> <span aria-hidden="true">↓</span> 按格式和页面文字量选择处理路径</div>
+  <div class="flow-routes">
+    <div><h3>能选中文字的 PDF</h3><p>每页读到至少 24 个原生字符时，直接读取文字、位置和线条来排表。有独立栅格插图时，裁图后识别图中文字。</p><small>直接进入导出步骤 ↓</small></div>
+    <div class="scan-route"><h3>文字印在图片里的 PDF</h3><p>少于 24 个原生字符时，把整页渲染成图片，长边上限 3200 像素。用开源工具 <strong>Tesseract</strong> 在整页找字和坐标（PSM 11，适合分散的文字）。</p><small>继续下面的新旧流程 ↓</small></div>
+    <div><h3>Excel 工作簿</h3><p>按工作表读取单元格、合并范围和图片位置。图片里的文字再交给 Tesseract。</p><small>直接进入导出步骤 ↓</small></div>
+  </div>
+  <ol class="process" aria-label="扫描 PDF 改前和改后流程">
+    <li>
+      <h3>找出有框线的表格</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>改前</strong><p>找同宽横线。只用小于页高 4.5% 的横线间距来估算行距。没有合适间距时，跳过这一片。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>找不到常规行距时，再检查 3 段连续、接近的横线间距。每段最多为页高 12%，最大间距不超过最小间距的 1.35 倍，实际分组间距上限为页高 10%。</p></div>
+      </div>
+      <p class="stage-effect"><strong>为什么有用</strong> 行距大的表也有机会通过连续横线被认出来。符合规律的横线才会被归成表，降低把零散横线误当表格的可能。</p>
+    </li>
+    <li>
+      <h3>裁下表格，决定每个字放在哪一格</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>改前</strong><p>裁下表格再用 Tesseract（PSM 11）读字。用线条、底色和留白找列边界，按坐标入格。局部没读到字就用整页结果补。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>保留裁表和回退流程。已有实线分隔时，推测出的额外列与实线之间至少有 2 行出现文字，才把这列分开。</p></div>
+      </div>
+      <p class="stage-effect"><strong>为什么有用</strong> 同一段留白更少被重复切开，文字更容易落在正确列。表格评分同时要求内容、行列和合并范围都对。</p>
+    </li>
+    <li>
+      <h3>从剩下的文字里找没有框线的表格</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>改前</strong><p>只从线条找扫描表格。没分进表格的字留作正文候选。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>排除已找到的表后，再找反复对齐的 3 列、至少 4 行。要求中间列大多是数字、末列至少 75% 的行有内容，行距最大值不超过最小值的 1.6 倍。</p></div>
+      </div>
+      <p class="stage-effect"><strong>为什么有用</strong> 即使没有框线，反复出现的「参数、数值、单位」也能排回原表。单独关闭这一步，样本右表从 13 格正确降到 0 格。</p>
+    </li>
+    <li>
+      <h3>复查容易读错的数字、型号和符号</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>改前</strong><p>使用表区识别和整页补字的结果。记下低置信度和两路结果不同的地方。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>单独裁出疑似读错的格子，用 Tesseract 的单行模式（PSM 7）复读。对 ±、≤ 和上标等再检查原图笔画，记录改前候选。</p></div>
+      </div>
+      <p class="stage-effect"><strong>为什么有用</strong> 复读时格子周围的字和表线干扰更少。单独关闭这一步，画册正确格数从 58/59 降到 53/59。</p>
+    </li>
+    <li>
+      <h3>整理正文、表格和插图</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>改前</strong><p>从正文去掉已找到的表格文字。漏掉的表格文字留在正文。整张扫描图按插图导出。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>用恢复出的完整表区过滤正文。整张扫描图改为原页链接，独立插图照常导出。</p></div>
+      </div>
+      <p class="stage-effect"><strong>为什么有用</strong> 压力台页少混入 159 个表格字符，原有的 41 个正文字符都保留。整页被当成独立插图的次数从 1 降到 0。</p>
+    </li>
+  </ol>
+  <div class="flow-output"><h3>导出正文、表格、图片和回查位置</h3><p>三条路径用同一套结构记录页面、单元格、合并格、续表及图片归属，代码中称为「文档本体」。Markdown 提供可读的文字、表格和图片，JSON 保留坐标、关系与识别候选，图片单独保存。</p></div>
+
+  <section class="revision-metrics" aria-labelledby="revision-scores-heading">
+    <h2 id="revision-scores-heading">改之前和改之后，分数差多少？</h2>
+    <p class="report-lead">两版都用 Tesseract，用相同的旧文件和参考答案计分。扫描结果覆盖画册第 21 页右侧表和压力台样本第 2 页。</p>
+    <div class="revision-table-wrap" tabindex="0" aria-label="修改前后指标表，可横向滚动"><table class="revision-table">
+      <thead><tr><th scope="col">检查什么</th><th scope="col">改前</th><th scope="col">改后</th><th scope="col">发生了什么</th></tr></thead>
+      <tbody id="revision-score-rows"></tbody>
+    </table></div>
+    <p class="revision-note">F1 = 2 × 匹配数 ÷（应有数 + 导出数），漏掉和多导出都会扣分。扫描组改后没有独立插图可计分，图片项显示为「—」，只对比正文和表格更容易看出这次改动的效果。5 个旧案例的整体得分前后都按正文、表格、图片三项计算。新复杂样本留作独立验证。</p>
+  </section>
+</section>
+</main>
+</body>
+</html>

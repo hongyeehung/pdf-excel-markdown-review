@@ -1,0 +1,4 @@
+pdfplumber>=0.11,<0.12
+pypdfium2>=4.30,<6
+Pillow>=10,<14
+numpy>=1.26,<3
