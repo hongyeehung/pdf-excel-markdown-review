@@ -33,6 +33,8 @@ class Relation(StrEnum):
     EMBEDDED_IN = "embedded_in"
     ANCHORED_TO = "anchored_to"
     MERGED_INTO = "merged_into"
+    TABLE_TITLE_OF = "table_title_of"
+    BELONGS_TO_SECTION = "belongs_to_section"
 
 
 ENDPOINTS = {
@@ -45,6 +47,9 @@ ENDPOINTS = {
     Relation.EMBEDDED_IN: ({Kind.FIGURE}, {Kind.CELL}),
     Relation.ANCHORED_TO: ({Kind.FIGURE, Kind.DRAWING}, {Kind.CELL}),
     Relation.MERGED_INTO: ({Kind.CELL}, {Kind.CELL}),
+    Relation.TABLE_TITLE_OF: ({Kind.HEADING}, {Kind.TABLE}),
+    Relation.BELONGS_TO_SECTION: ({Kind.HEADING, Kind.TEXT, Kind.TABLE, Kind.FIGURE, Kind.CAPTION, Kind.FOOTNOTE},
+                                  {Kind.HEADING}),
 }
 
 
@@ -200,8 +205,9 @@ def markdown(doc):
         result.append(f"## {escape(section.text)}")
         if section.data.get("route") == "page_ocr":
             page_blocks = [doc.nodes[key] for key in section.data["reading_order"]]
-            lines = [block for block in page_blocks if block.data.get("method") == "page_ocr"]
-            review_count = sum(line.data["ocr_score"] < 65 for line in lines)
+            lines = [line for block in page_blocks if block.data.get("method") == "page_ocr"
+                     for line in block.data.get("ocr_lines", (block.data,))]
+            review_count = sum(line["ocr_score"] < 65 for line in lines)
             tables = sum(block.kind == Kind.TABLE for block in page_blocks)
             feedback = []
             if review_count:

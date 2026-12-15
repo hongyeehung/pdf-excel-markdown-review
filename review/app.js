@@ -15,6 +15,7 @@ const regionSymbols = {
   caption: "图题", footnote: "注", running_header: "页眉", running_footer: "页脚",
 };
 const regionStatuses = { pending: "待核对", ok: "标注项通过", error: "有标注错误" };
+const layoutColumns = { left: "左栏", right: "右栏", spanning: "跨栏" };
 const regionMethods = {
   native_text: "读取 PDF 文字层", page_ocr: "整页 Tesseract 识别", raster_image: "读取原页图片",
   raster_graphic_region: "按像素分出图块", raster_visual_region: "在表区和已有图片区之外补找图块",
@@ -25,6 +26,7 @@ const regionMethods = {
 const activeItem = () => data.items.find((item) => item.id === state.item);
 const activePage = () => activeItem().methods[state.method][state.section];
 const percent = (value) => value == null ? "—" : (100 * value).toFixed(1) + "%";
+const seconds = (value) => value.toFixed(2) + " 秒";
 const pageErrors = (page, scoredOnly = false) => page.cases.filter(c => c.state === "error" && (!scoredOnly || c.impact)).length;
 const differenceCount = (item, scoredOnly = false, method = state.method) => item.methods[method]
   .reduce((total, page) => total + pageErrors(page, scoredOnly), 0);
@@ -101,6 +103,26 @@ function metrics() {
   }));
 }
 
+function renderTiming() {
+  if (!data.timing) return;
+  const { files, paragraph_audit: audit } = data.timing;
+  const total = files.reduce((sum, file) => sum + file.after, 0);
+  $("timing-total").textContent = ` · 5 份合计 ${seconds(total)}`;
+  $("timing-rows").replaceChildren(...files.map(file => {
+    const row = el("tr");
+    const label = el("th", file.title);
+    label.scope = "row";
+    row.append(label, el("td", file.size), el("td", seconds(file.before)), el("td", seconds(file.after)));
+    return row;
+  }));
+  $("timing").hidden = false;
+  if (audit) {
+    const note = $("paragraph-audit");
+    note.textContent = `画册第 2 页文字区从 ${audit.before} 个合并为 ${audit.after} 个。「Service」的三行说明现在是一个区块，旁边「Professional」的四行说明是另一区块。`;
+    note.hidden = false;
+  }
+}
+
 function files() {
   $("file-count").textContent = String(data.items.length);
   const sidebar = $("file-list");
@@ -170,6 +192,8 @@ function updateHeading(item, page) {
   $("doc-kind").textContent = `${families[item.family]} · ${item.synthetic ? "新建样本" : "已有样本"}`;
   $("doc-title").textContent = item.title;
   $("doc-description").textContent = item.synthetic ? item.description : item.filename;
+  const timing = state.method === "optimized" && data.timing?.files.find(file => file.id === item.id);
+  if (timing) $("doc-description").append(` · TT ${seconds(timing.after)}`);
   $("workspace").querySelector(".review").classList.toggle("has-page-error", Boolean(pageErrors(page)));
   const buttons = [];
   if (item.download) buttons.push(link("源文件", item.download));
@@ -296,7 +320,14 @@ function regionStatus(cases) {
 }
 
 function regionLabel(region, index, status) {
-  return `第 ${index + 1} 区 · ${regionName(region)} · ${regionStatuses[status]}`;
+  return [`第 ${index + 1} 区`, layoutColumns[region.column], regionName(region), regionStatuses[status]].filter(Boolean).join(" · ");
+}
+
+function regionReferences(page, region) {
+  return [["表题", region.tableTitle], ["对应表格", region.titledTable], ["所属小节", region.sectionOwner]]
+    .filter(([, id]) => id)
+    .map(([role, id]) => [role, page.layout.regions.findIndex(item => item.id === id)])
+    .filter(([, index]) => index >= 0);
 }
 
 function addRegionMarks(canvas, page) {
@@ -408,15 +439,18 @@ function stageControls(page) {
   const routes = { native: "PDF 文字层", page_ocr: "扫描页", spreadsheet: "Excel 原生网格" };
   const graphics = regions.some(region => region.method === "raster_graphic_region");
   const supplements = regions.some(region => region.method === "raster_visual_region");
+  const paragraphs = regions.some(region => region.ocr_line_count > 1);
+  const hasColumns = regions.some(region => region.column);
   const scanLayout = supplements ? "避开表格和已有图片区补找图块。补找的图区保留原有文字输出。"
     : graphics ? "先分出图块，再重新识别剩余文字。" : "先用 OCR 找字，再按文字位置或框线划分。";
   const explanation = {
-    layout: route === "page_ocr" ? scanLayout + " 点编号框或右侧列表看对应输出。"
+    layout: route === "page_ocr" ? scanLayout + (paragraphs ? " 同栏连续文字已按段合并。" : "") + " 点编号框或右侧列表看对应输出。"
       : "左侧编号框来自实际解析结果。点一个框或右侧一行，就能看该区输出。",
     fragment: "左侧显示选中的原区块，右侧显示它写进成品的内容。可以逐区浏览或查看纯文本。",
     page: "左右使用相同的区块编号。点任一编号可查看该区的原文件位置和 Markdown。",
   }[state.stage];
-  $("stage-note").textContent = `${routes[route] || route} · ${explanation}`;
+  const order = hasColumns ? " 并排区域先左后右，表题和对应表格相邻。" : "";
+  $("stage-note").textContent = `${routes[route] || route} · ${explanation}${order}`;
 }
 
 function regionList(root, page) {
@@ -434,7 +468,10 @@ function regionList(root, page) {
     const entry = el("li");
     const entryButton = button(undefined, "region-entry", () => selectRegion(i));
     const shape = region.shape ? `${region.shape[0]} 行 × ${region.shape[1]} 列` : "";
-    const description = [region.range || region.address, shape, region.label].filter(Boolean).join(" · ");
+    const sourceLines = region.ocr_line_count ? `由 ${region.ocr_line_count} 行合并` : "";
+    const references = regionReferences(page, region).map(([role, index]) => `${role}第 ${index + 1} 区`);
+    const description = [layoutColumns[region.column], ...references, region.range || region.address,
+      shape, sourceLines, region.label].filter(Boolean).join(" · ");
     const status = regionStatus(regionCases(page, region));
     counts[status]++;
     entryButton.dataset.region = i;
@@ -456,13 +493,24 @@ function fragmentView(root, page, region) {
     return;
   }
   const location = region.range || region.address;
-  const details = [regionName(region), location, regionMethods[region.method] || region.method,
+  const sourceLines = region.ocr_line_count ? `由 ${region.ocr_line_count} 行合并` : null;
+  const details = [layoutColumns[region.column], regionName(region), location, sourceLines, regionMethods[region.method] || region.method,
     region.ocr_score == null ? null : `识别置信分 ${region.ocr_score}`].filter(Boolean);
   const reviewed = regionCases(page, region);
   const status = regionStatus(reviewed);
   const meta = el("p", `第 ${state.region + 1} 区 · ${details.join(" · ")}`, "fragment-meta");
   meta.append(el("span", regionStatuses[status], `region-issue-tag ${status}`));
   root.replaceChildren(meta);
+  const references = regionReferences(page, region);
+  if (references.length) {
+    const panel = el("div", undefined, "fragment-links");
+    for (const [role, index] of references) {
+      const title = page.layout.regions[index].label;
+      const label = `${role}第 ${index + 1} 区`;
+      panel.append(button(title ? `${label} · ${title}` : label, "quiet", () => selectRegion(index)));
+    }
+    root.append(panel);
+  }
   for (const issue of reviewed) {
     const note = el("div", undefined, `issue-details fragment-issue ${issue.state}`);
     describeIssue(note, issue);
@@ -519,7 +567,9 @@ function annotatePageMarkdown(content, page) {
   const omitted = el("div", undefined, "output-region-labels");
   for (const [index, region] of page.layout.regions.entries()) {
     const status = regionStatus(regionCases(page, region));
-    const chip = button(`${index + 1} ${regionName(region)}`, `output-region ${regionTone(region)}`, () => selectRegion(index));
+    const column = layoutColumns[region.column];
+    const chip = button(`${index + 1} ${regionName(region)}${column ? " · " + column : ""}`,
+      `output-region ${regionTone(region)}`, () => selectRegion(index));
     chip.dataset.region = index;
     chip.dataset.status = status;
     chip.title = regionLabel(region, index, status);
@@ -973,4 +1023,5 @@ $("zoom").addEventListener("click", () => {
 $("raw-mode").addEventListener("click", () => { state.raw = true; markdownView(activePage()); focusIssue(false); });
 $("render-mode").addEventListener("click", () => { state.raw = false; markdownView(activePage()); focusIssue(false); });
 if (revisionAvailable) renderRevisionReport();
+renderTiming();
 refresh(true);

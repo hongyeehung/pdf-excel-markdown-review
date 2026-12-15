@@ -25,6 +25,14 @@
 <section class="scoreboard" aria-labelledby="scores-heading">
   <div class="section-line"><h2 id="scores-heading">转出来有多准？</h2><div id="score-scope"></div></div>
   <div class="score-grid" id="scores" aria-live="polite"></div>
+  <details id="timing" class="metric-details timing" hidden>
+    <summary><strong>TT · 总耗时</strong><span id="timing-total"></span></summary>
+    <div class="revision-table-wrap" tabindex="0" aria-label="5 份旧样本耗时对比"><table class="revision-table">
+      <thead><tr><th scope="col">文件</th><th scope="col">规模</th><th scope="col">本轮改前</th><th scope="col">本轮改后</th></tr></thead>
+      <tbody id="timing-rows"></tbody>
+    </table></div>
+    <p>从启动解析到写完 Markdown、JSON 和图片的实际时间。同一台 Mac 上逐份运行，每版各跑 3 次取中位数，OCR 并发为 2。合计为各文件中位数相加。计时范围截至解析文件写完，HTML 打包另行运行。</p>
+  </details>
   <details class="metric-details"><summary>分数怎么算？</summary><div id="diagnostics"></div>
     <div id="benchmark-notes">
     <p>用人工核对或预先写好的参考答案（GT）对比 Markdown。正文只比较文字和数字，忽略标点、符号、空格和换行。表格一对一核对，字、行列位置和合并范围都对才算正确，数值符号也要一致。图片核对原页位置或 Excel 中的归属，并检查导出的图片能否打开。</p>
@@ -177,12 +185,33 @@
       </div>
       <p class="stage-effect"><strong>为什么有用</strong> 图表混排页能同时保留表格和产品图。画册第 2 页找回接待区照片，第 10 页能同时看到产品图和参数表。</p>
     </li>
+    <li>
+      <h3>把同栏的连续文字行合成一段</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>上一版</strong><p>扫描页把每条 OCR 文字行作为独立区块。左右两列的小卡片容易在逐行展示时交错。</p></div>
+        <div class="stage changed"><strong>本轮</strong><p>从表图分区后留下的文字中，按水平重叠、左右对齐、行距和字高找同一段。标题、独立参数和列表项单独保留。段落框覆盖合并的原始行，JSON 保留每行文字和坐标。</p></div>
+      </div>
+      <p id="paragraph-audit" class="stage-effect" hidden></p>
+    </li>
+    <li>
+      <h3>把文字、图片和表格归到同一节</h3>
+      <div class="process-pair">
+        <div class="stage"><strong>上一版</strong><p>靠栏缝和区块坐标排顺序。画册第 21 页左表靠近栏缝，曾被当成跨栏块，导出时插到了右表标题后面。</p></div>
+        <div class="stage changed"><strong>本轮</strong><p>用两张并排大表之间的空隙确认栏界。将同栏且纵向贴近的表题与表格配对，识别到产品标题时再将同栏的正文、图片和表格关联到该标题。按栏导出，并将表题紧贴对应表格。</p></div>
+      </div>
+      <p class="stage-effect"><strong>画册第 21 页</strong> 先完整导出左侧胶体铅酸电池小节，再导出右侧磷酸铁锂电池小节。点表格区可以跳转到它的表题和产品标题。</p>
+    </li>
   </ol>
   <div class="flow-output"><h3>导出正文、表格、图片和回查位置</h3><p>三条路径用同一套结构记录页面、单元格、合并格、续表及图片归属，代码中称为「文档本体」。Markdown 提供可读的文字、表格和图片，JSON 保留坐标、关系与识别候选，图片单独保存。</p></div>
 
+  <section class="revision-metrics" aria-labelledby="tools-heading">
+    <h2 id="tools-heading">当前模型与工具</h2>
+    <p class="report-lead">本轮改动是扫描正文的分段规则。OCR 继续使用本机 Tesseract 5.5.0，沿用原有的英文字库与中英混合字库。PDF 文字、坐标和线条由 pdfplumber 读取，扫描页由 PDFium 渲染。Excel 直接解析 OOXML，包括单元格、合并范围和 DrawingML 图片锚点。三条路径共用原有区块类型和关系定义。</p>
+  </section>
+
   <section class="revision-metrics" aria-labelledby="catalog-layout-heading">
     <h2 id="catalog-layout-heading">画册漏图复查</h2>
-    <p class="report-lead">人工框选了 16 处照片、产品图和线稿。以预测框与参考框的交集面积占并集面积至少 50% 为命中，上一优化版命中 <strong>4/16</strong>，本轮命中 <strong>13/16</strong>。这是同一画册的抽查，衡量参考图区的找回情况。</p>
+    <p class="report-lead">补图优化阶段人工框选了 16 处照片、产品图和线稿。以预测框与参考框的交集面积占并集面积至少 50% 为命中，命中数从 <strong>4/16</strong> 提升到 <strong>13/16</strong>。这是同一画册的抽查，衡量参考图区的找回情况。</p>
     <p class="revision-note">第 2 页接待区照片、第 7 页右下电站照片及第 10 页上方两张组件图已找回。第 3 页证书拼图仍只圈到局部，第 10 页左侧性能曲线和第 16 页右侧外形线稿仍漏框。</p>
   </section>
 

@@ -13,11 +13,13 @@ import pypdfium2
 
 from .model import Block, Kind, Relation
 from .ocr import engine_available, read_image
+from .page_layout import assign_parallel_sections, column_for, parallel_table_gutter
 from .scanned_graphics import (
     confident_text, exclude_text_regions, graphic_assets, graphic_regions, mask_graphics,
     retain_clear_text, split_wide_lines, supplemental_regions,
 )
 from .scanned_tables import recover_grids
+from .scanned_text import scan_paragraphs
 
 
 def box(obj):
@@ -131,8 +133,13 @@ def horizontal_tables(page, words, existing):
                "method": "horizontal_rules_and_alignment"}
 
 
-def layout_order(items, width, height):
+def layout_order(items, width, height, table_gutter=None):
     """Find a central gutter supported by simultaneous content on both sides."""
+    if table_gutter is not None:
+        sides = {item.id: column_for(item, table_gutter) for item in items}
+        left = {key for key, value in sides.items() if value == "left"}
+        right = {key for key, value in sides.items() if value == "right"}
+        return order_columns(items, left, right), table_gutter
     if len(items) < 6:
         return sorted(items, key=lambda item: (item.bbox[1], item.bbox[0])), None
     best = None
@@ -157,6 +164,10 @@ def layout_order(items, width, height):
     if best is None:
         return sorted(items, key=lambda item: (item.bbox[1], item.bbox[0])), None
     _, cut, left, right = best
+    return order_columns(items, left, right), round(cut, 2)
+
+
+def order_columns(items, left, right):
     key = lambda block: (block.bbox[1], block.bbox[0])
     spanning = sorted((item for item in items if item.id not in left | right), key=key)
     bank = [item for item in items if item.id in left | right]
@@ -167,7 +178,7 @@ def layout_order(items, width, height):
         ordered.extend(sorted(ahead, key=lambda item: (item.id in right, *key(item))))
         ordered.append(divider)
     ordered.extend(sorted(bank, key=lambda item: (item.id in right, *key(item))))
-    return ordered, round(cut, 2)
+    return ordered
 
 
 def vector_figures(page, tables):
@@ -552,17 +563,24 @@ def parse_pdf(path, doc, *, ocr=True, languages="chi_sim+eng", workers=3):
                 text = " ".join(word["text"] for word in line)
                 score = round(sum(word["confidence"] for word in line) / len(line), 1)
                 recovered.append({"text": text, "bbox": bbox, "ocr_score": score})
-                if figure is None:
-                    block = doc.add(Block(f"{section.id}-b{len(blocks) + 1}", Kind.TEXT,
-                                          {**section.source, "bbox": bbox}, text,
-                                          {"method": "page_ocr", "ocr_score": score}), section)
-                    blocks.append(block)
             if not recovered or any(item["ocr_score"] < 65 for item in recovered):
                 doc.warn("ocr_review", page=section.source["page"], block=figure.id if figure else section.id,
                          lines=len(recovered), below_65=sum(item["ocr_score"] < 65 for item in recovered))
             if figure is not None:
                 figure.text = "\n".join(item["text"] for item in recovered)
                 figure.data["ocr"] = recovered
+            else:
+                boundaries = [block.bbox for block in blocks if block.kind in {Kind.TABLE, Kind.FIGURE}]
+                for paragraph in scan_paragraphs(recovered, boundaries):
+                    bounds = union([line["bbox"] for line in paragraph])
+                    text = " ".join(line["text"] for line in paragraph)
+                    score = round(sum(line["ocr_score"] for line in paragraph) / len(paragraph), 1)
+                    metadata = {"method": "page_ocr", "ocr_score": score}
+                    if len(paragraph) > 1:
+                        metadata["ocr_lines"] = paragraph
+                    block = Block(f"{section.id}-b{len(blocks) + 1}", Kind.TEXT,
+                                  {**section.source, "bbox": bounds}, text, metadata)
+                    blocks.append(doc.add(block, section))
 
     def header_signature(text):
         return normalize(re.sub(r"\s+\|\s*\d+$", "", text))
@@ -581,10 +599,12 @@ def parse_pdf(path, doc, *, ocr=True, languages="chi_sim+eng", workers=3):
                     and block.bbox[1] < section.source["height"] * 0.085
                     and repeated[header_signature(block.text)] >= max(2, len(pages) * 0.65)):
                 block.kind = Kind.HEADER
-        order, gutter = layout_order(
-            [item for item in blocks if item.kind not in {Kind.HEADER, Kind.FOOTER}],
-            section.source["width"], section.source["height"],
-        )
+        content = [item for item in blocks if item.kind not in {Kind.HEADER, Kind.FOOTER}]
+        width, height = section.source["width"], section.source["height"]
+        table_gutter = parallel_table_gutter(content, width) if section.data["route"] == "page_ocr" else None
+        order, gutter = layout_order(content, width, height, table_gutter)
+        if table_gutter is not None:
+            order = assign_parallel_sections(doc, section, order, table_gutter)
         headers = [item for item in blocks if item.kind == Kind.HEADER]
         footers = [item for item in blocks if item.kind == Kind.FOOTER]
         section.data["gutter"] = gutter

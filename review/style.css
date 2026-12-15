@@ -47,6 +47,9 @@ main { padding: 22px clamp(17px,3vw,52px) 35px; max-width: 1700px; margin: auto;
 .metric-details { margin: 8px 0 15px; color: var(--muted); font-size: .86rem; }
 .metric-details p { max-width: 100ch; margin: 7px 0; }
 .metric-details summary { width: fit-content; color: var(--green); }
+.timing { margin: 9px 0; padding: 7px 11px; border: 1px solid var(--stroke); border-radius: 7px; background: var(--panel); }
+.timing .revision-table-wrap { margin-top: 7px; }
+.timing td:nth-child(n+3),.timing #timing-total { font-variant-numeric: tabular-nums; }
 .diagnostic { display: inline-block; margin: 6px 8px 0 0; background: #e7ece8; padding: 3px 7px; border-radius: 4px; }
 .case-shortcuts { margin: 15px 0 13px; }
 .case-shortcuts .section-line a,.revision-report .section-line a { font-size: .85rem; }
@@ -178,6 +181,8 @@ main { padding: 22px clamp(17px,3vw,52px) 35px; max-width: 1700px; margin: auto;
 .region-description { overflow-wrap: anywhere; color: var(--muted); }
 .fragment-meta { padding: 5px 8px; background: #f1f6f3; border-left: 3px solid var(--green); margin-bottom: 9px; font-size: .83rem; }
 .fragment-meta .region-issue-tag { margin-left: 6px; }
+.fragment-links { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 8px; }
+.fragment-links button { text-align: left; white-space: normal; overflow-wrap: anywhere; }
 .fragment-issue { margin: 0 0 8px; }
 .region-markdown { margin-top: 7px; }
 .markdown-scroll { padding: 14px; font-size: .9rem; }

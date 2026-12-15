@@ -144,6 +144,9 @@ def section_layouts(parsed):
     cell_tables = {cell: node["id"] for node in graph["nodes"] if node["kind"] == "table"
                    for cell in node["data"]["cells"]}
     embedded = {edge["from"]: edge["to"] for edge in graph["relations"] if edge["type"] == "embedded_in"}
+    table_titles = {edge["to"]: edge["from"] for edge in graph["relations"] if edge["type"] == "table_title_of"}
+    titled_tables = {title: table for table, title in table_titles.items()}
+    owners = {edge["from"]: edge["to"] for edge in graph["relations"] if edge["type"] == "belongs_to_section"}
     layouts = {}
     for section_id in graph["sections"]:
         section = nodes[section_id]
@@ -156,6 +159,14 @@ def section_layouts(parsed):
             for key in ("method", "shape", "ocr_score", "layer"):
                 if key in node["data"]:
                     region[key] = node["data"][key]
+            if lines := node["data"].get("ocr_lines"):
+                region["ocr_line_count"] = len(lines)
+            column = section["data"].get("layout_columns", {}).get(block_id)
+            if column:
+                region["column"] = column
+            for role, links in (("tableTitle", table_titles), ("titledTable", titled_tables), ("sectionOwner", owners)):
+                if related := links.get(block_id):
+                    region[role] = related
             label = node["data"].get("alt") or node["data"].get("name") or node["text"]
             if label:
                 region["label"] = " ".join(label.split())[:100]
@@ -310,6 +321,9 @@ def build(target, synthetic_only, legacy_only):
     legacy_scores = load(BENCHMARK / "legacy-review-metrics.json") if legacy_only else None
     metrics = legacy_scores["methods"] if legacy_scores else load(BENCHMARK / "metrics.json")
     data = {"metrics": metrics, "items": [], "default": "scan-tall" if synthetic_only else "catalog"}
+    timing = BENCHMARK / "legacy-review-timing.json"
+    if legacy_scores and timing.is_file():
+        data["timing"] = load(timing)
     if not legacy_only:
         data["package"] = BENCHMARK_PACK
     if not synthetic_only:
