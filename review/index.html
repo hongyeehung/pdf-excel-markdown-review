@@ -41,7 +41,7 @@
 </section>
 
 <section id="examples" class="case-shortcuts" aria-labelledby="examples-heading" hidden>
-  <div class="section-line"><h2 id="examples-heading"></h2><a href="#changes">看转换流程和前后分数 ↓</a></div>
+  <div class="section-line"><h2 id="examples-heading"></h2><div class="review-links"><a id="open-layout" href="#workflow-stages">分区怎么做的 ↓</a><a href="#changes">看转换流程和前后分数 ↓</a></div></div>
   <p id="examples-summary" class="case-summary"></p>
   <div id="featured-cases" class="featured-cases"></div>
 </section>
@@ -69,6 +69,34 @@
         <nav id="page-list" aria-label="全部页码和工作表"></nav>
       </details>
     </div>
+    <div id="workflow-stages" class="stage-bar" aria-label="分步查看转换结果">
+      <div class="stage-buttons" role="group" aria-label="查看阶段">
+        <button type="button" data-stage="layout" aria-pressed="true">1. 看怎么分区</button>
+        <button type="button" data-stage="fragment" aria-pressed="false">2. 看单区 Markdown</button>
+        <button type="button" data-stage="page" aria-pressed="false">3. 看整页 Markdown</button>
+      </div>
+      <div id="layout-example" class="layout-example" hidden>
+        <label>分区示例<select id="layout-example-choice">
+          <option value="catalog" data-item="catalog" data-page="1">画册第 1 页 · 封面</option>
+          <option value="catalog-2" data-item="catalog" data-page="2">画册第 2 页 · 接待区照片</option>
+          <option value="catalog-10" data-item="catalog" data-page="10">画册第 10 页 · 图片和表格</option>
+          <option value="catalog-21" data-item="catalog" data-page="21">画册第 21 页 · 电池参数</option>
+          <option value="tall" data-item="tall" data-page="2">压力台第 2 页</option>
+        </select></label>
+        <button id="layout-before" type="button" class="quiet">看改前分区</button>
+        <button id="layout-after" type="button" class="quiet">看改后分区</button>
+      </div>
+      <p id="stage-note" class="subtle"></p>
+      <div class="region-legend" aria-label="区块标记图例">
+        <span class="region-type-key text-region">文字</span>
+        <span class="region-type-key table-region">表格</span>
+        <span class="region-type-key figure-region">图片</span>
+        <span class="region-type-key excluded-region">跳过的页眉页脚</span>
+        <span><b class="region-verdict ok">✓</b> 标注项通过</span>
+        <span><b class="region-verdict error">!</b> 有标注错误</span>
+        <span>无符号 · 待核对</span>
+      </div>
+    </div>
     <div class="issue-bar">
       <span id="issue-summary"></span>
       <div id="issue-list" aria-label="此页对照案例"></div>
@@ -86,8 +114,13 @@
         <div id="source-scroll" class="pane-scroll source-scroll" tabindex="0" aria-label="源文件预览"><div id="source-body"></div></div>
       </section>
       <section class="pane">
-        <div class="pane-head"><h3>转出的 Markdown</h3><div class="segments" aria-label="Markdown 预览模式">
+        <div class="pane-head"><h3 id="output-title">转出的 Markdown</h3><div id="markdown-modes" class="segments" aria-label="Markdown 预览模式">
           <button type="button" id="render-mode" aria-pressed="true">预览</button><button type="button" id="raw-mode" aria-pressed="false">纯文本</button></div></div>
+        <div id="region-navigation" class="region-navigation" hidden>
+          <button id="previous-region" type="button" class="quiet">上一区</button>
+          <label>区块<select id="region-select"></select></label>
+          <button id="next-region" type="button" class="quiet">下一区</button>
+        </div>
         <div id="markdown-scroll" class="pane-scroll markdown-scroll" tabindex="0" aria-label="Markdown 预览"><div id="markdown-body"></div></div>
       </section>
     </div>
@@ -137,15 +170,21 @@
       <p class="stage-effect"><strong>为什么有用</strong> 复读时格子周围的字和表线干扰更少。单独关闭这一步，画册正确格数从 58/59 降到 53/59。</p>
     </li>
     <li>
-      <h3>整理正文、表格和插图</h3>
+      <h3>分开图片区和正文</h3>
       <div class="process-pair">
         <div class="stage"><strong>改前</strong><p>从正文去掉已找到的表格文字。漏掉的表格文字留在正文。整张扫描图按插图导出。</p></div>
-        <div class="stage changed"><strong>改后</strong><p>用恢复出的完整表区过滤正文。整张扫描图改为原页链接，独立插图照常导出。</p></div>
+        <div class="stage changed"><strong>改后</strong><p>用恢复出的表区过滤正文。先定位明显图块，再避开表区和已找到的图区，用明暗、颜色和纹理补找照片及产品图。补找的图片单独导出并保留原有文字结果。整张扫描图保留为原页链接。</p></div>
       </div>
-      <p class="stage-effect"><strong>为什么有用</strong> 压力台页少混入 159 个表格字符，原有的 41 个正文字符都保留。整页被当成独立插图的次数从 1 降到 0。</p>
+      <p class="stage-effect"><strong>为什么有用</strong> 图表混排页能同时保留表格和产品图。画册第 2 页找回接待区照片，第 10 页能同时看到产品图和参数表。</p>
     </li>
   </ol>
   <div class="flow-output"><h3>导出正文、表格、图片和回查位置</h3><p>三条路径用同一套结构记录页面、单元格、合并格、续表及图片归属，代码中称为「文档本体」。Markdown 提供可读的文字、表格和图片，JSON 保留坐标、关系与识别候选，图片单独保存。</p></div>
+
+  <section class="revision-metrics" aria-labelledby="catalog-layout-heading">
+    <h2 id="catalog-layout-heading">画册漏图复查</h2>
+    <p class="report-lead">人工框选了 16 处照片、产品图和线稿。以预测框与参考框的交集面积占并集面积至少 50% 为命中，上一优化版命中 <strong>4/16</strong>，本轮命中 <strong>13/16</strong>。这是同一画册的抽查，衡量参考图区的找回情况。</p>
+    <p class="revision-note">第 2 页接待区照片、第 7 页右下电站照片及第 10 页上方两张组件图已找回。第 3 页证书拼图仍只圈到局部，第 10 页左侧性能曲线和第 16 页右侧外形线稿仍漏框。</p>
+  </section>
 
   <section class="revision-metrics" aria-labelledby="revision-scores-heading">
     <h2 id="revision-scores-heading">改之前和改之后，分数差多少？</h2>
@@ -154,7 +193,7 @@
       <thead><tr><th scope="col">检查什么</th><th scope="col">改前</th><th scope="col">改后</th><th scope="col">发生了什么</th></tr></thead>
       <tbody id="revision-score-rows"></tbody>
     </table></div>
-    <p class="revision-note">F1 = 2 × 匹配数 ÷（应有数 + 导出数），漏掉和多导出都会扣分。扫描组改后没有独立插图可计分，图片项显示为「—」，只对比正文和表格更容易看出这次改动的效果。5 个旧案例的整体得分前后都按正文、表格、图片三项计算。新复杂样本留作独立验证。</p>
+    <p class="revision-note">F1 = 2 × 匹配数 ÷（应有数 + 导出数），漏掉和多导出都会扣分。扫描组旧评测范围没有独立图片标注，表中的分数只反映该范围已核对的内容。5 个旧案例的整体得分前后都按正文、表格、图片三项计算。新复杂样本留作独立验证。</p>
   </section>
 </section>
 </main>

@@ -4,7 +4,15 @@
 
 ## 打开完整演示
 
-在 [Releases](https://github.com/hongyeehung/pdf-excel-markdown-review/releases) 下载 `index.html`，用浏览器离线打开。可以逐页对比原文件和 Markdown，切换三种解析方法，跳转到标红页面，查看修改前后的 9 组错例。页面包含 141 页 PDF 和 2 个 Excel 工作表，分数只覆盖已标注范围。
+下载 `index.html` 后用浏览器离线打开。演示包含 141 页 PDF 和 2 个 Excel 工作表，支持逐页查看全部分区、按区块查看 Markdown、切换三种解析方法和定位原有 9 组错例。 [下载最新版 HTML](https://github.com/hongyeehung/pdf-excel-markdown-review/releases/latest/download/index.html)
+
+## 12 月 15 日画册分区优化
+
+扫描页先恢复表格，再在表区和已有图片区之外补找照片与产品图。新增对低饱和度、灰度纹理和窄留白的判断。画册第 2 页可看到找回的接待区照片，第 10 页可对照组件图和参数表。
+
+- 画册抽查 16 处参考图区，预测框与参考框的交并比至少为 50% 才算命中。命中数从 **4/16** 提升到 **13/16**。
+- 重跑了画册、K25、SAP、压力台和 Excel 收货单。画册的 26 张表、838 个单元格及已有文字块逐项一致。其余 4 份 Markdown 与 JSON 完全一致。既有标注范围的整体 F1 为 **99.7%**。
+- 第 3 页证书拼图仍只圈到局部，第 10 页性能曲线和第 16 页外形线稿仍漏框。
 
 ## 转换自己的文件
 

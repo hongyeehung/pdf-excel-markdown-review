@@ -13,6 +13,10 @@ import pypdfium2
 
 from .model import Block, Kind, Relation
 from .ocr import engine_available, read_image
+from .scanned_graphics import (
+    confident_text, exclude_text_regions, graphic_assets, graphic_regions, mask_graphics,
+    retain_clear_text, split_wide_lines, supplemental_regions,
+)
 from .scanned_tables import recover_grids
 
 
@@ -267,9 +271,25 @@ def add_table(doc, section, identifier, source, table):
 def read_scan(image, languages):
     lines = read_image(image, languages, 11)
     try:
-        return lines, recover_grids(image, lines, languages), None
+        grids = recover_grids(image, lines, languages)
     except (OSError, RuntimeError, ValueError, subprocess.TimeoutExpired) as exc:
-        return lines, [], str(exc)
+        return lines, [], [], ("scan_table_recovery_failed", str(exc))
+    evidence = list(confident_text(lines))
+    regions = [] if grids else list(exclude_text_regions(image, graphic_regions(image), evidence))
+    if not any(kind != "square" for _, kind in regions):
+        regions = []
+    protected = [(grid.bbox, "table") for grid in grids] + regions
+    extra = list(supplemental_regions(image, protected, evidence))
+    graphics = list(graphic_assets(image, regions + extra))
+    if not regions:
+        return lines, grids, graphics, None
+    try:
+        clean = read_image(mask_graphics(image, regions), languages, 3)
+    except (OSError, RuntimeError, ValueError, subprocess.TimeoutExpired) as exc:
+        return lines, grids, graphics, ("scan_graphic_ocr_failed", str(exc))
+    text_lines = [line for line in split_wide_lines(clean)
+                  if any(char.isalnum() for word in line for char in word["text"])]
+    return retain_clear_text(text_lines, evidence, regions), grids, graphics, None
 
 
 def ocr_scan_table(grid, pixel_box):
@@ -486,15 +506,16 @@ def parse_pdf(path, doc, *, ocr=True, languages="chi_sim+eng", workers=3):
                     rect[0] + sx * bounds[2], rect[1] + sy * bounds[3],
                 ))
 
-            grids = []
+            grids, graphics = [], []
             if figure is None:
-                lines, grids, error = result
+                lines, grids, graphics, error = result
                 section.data["ocr_raw_lines"] = len(lines)
                 section.data["ocr_raw_lines_below_65"] = sum(
                     sum(word["confidence"] for word in line) / len(line) < 65 for line in lines
                 )
                 if error:
-                    doc.warn("scan_table_recovery_failed", page=section.source["page"], error=error)
+                    code, message = error
+                    doc.warn(code, page=section.source["page"], error=message)
                 for grid in grids:
                     table = ocr_scan_table(grid, pixel_box)
                     block = add_table(doc, section, f"{section.id}-b{len(blocks) + 1}",
@@ -505,12 +526,25 @@ def parse_pdf(path, doc, *, ocr=True, languages="chi_sim+eng", workers=3):
                                                 for cell in grid.cells if cell.scores),
                              ocr_disagreements=sum(bool(cell.page_ocr_text) and cell.page_ocr_text != cell.text
                                                    for cell in grid.cells))
+                if graphics:
+                    section.data["scan_graphic_regions"] = len(graphics)
+                    labels = {"photo": "扫描页照片", "diagram": "扫描页浅色插图", "square": "扫描页高对比方形图",
+                              "illustration": "扫描页产品图或照片"}
+                    for bounds, kind, payload, suffix in graphics:
+                        method = "raster_visual_region" if kind == "illustration" else "raster_graphic_region"
+                        block = Block(f"{section.id}-b{len(blocks) + 1}", Kind.FIGURE,
+                                      {**section.source, "bbox": pixel_box(bounds)},
+                                      data={"method": method, "graphic_type": kind,
+                                            "alt": labels[kind], "asset": doc.asset(payload, suffix)})
+                        blocks.append(doc.add(block, section))
             else:
                 lines = result
             recovered = []
+            excluded = [grid.bbox for grid in grids] + [bounds for bounds, kind, _, _ in graphics
+                                                        if kind != "illustration"]
             for line in lines:
-                if grids:
-                    line = [word for word in line if not any(contains(grid.bbox, word["bbox"]) for grid in grids)]
+                if excluded:
+                    line = [word for word in line if not any(contains(bounds, word["bbox"]) for bounds in excluded)]
                 if not line:
                     continue
                 bounds = union([w["bbox"] for w in line])

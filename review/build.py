@@ -138,6 +138,41 @@ def section_markdown(content):
             for index, escape_match in enumerate(matches)}
 
 
+def section_layouts(parsed):
+    graph = load(parsed / "document.json")
+    nodes = {node["id"]: node for node in graph["nodes"]}
+    cell_tables = {cell: node["id"] for node in graph["nodes"] if node["kind"] == "table"
+                   for cell in node["data"]["cells"]}
+    embedded = {edge["from"]: edge["to"] for edge in graph["relations"] if edge["type"] == "embedded_in"}
+    layouts = {}
+    for section_id in graph["sections"]:
+        section = nodes[section_id]
+        source = section["source"]
+        regions = []
+        for block_id in section["data"]["reading_order"]:
+            node = nodes[block_id]
+            location = {key: node["source"][key] for key in ("bbox", "range", "address") if key in node["source"]}
+            region = {"id": block_id, "kind": node["kind"], **location}
+            for key in ("method", "shape", "ocr_score", "layer"):
+                if key in node["data"]:
+                    region[key] = node["data"][key]
+            label = node["data"].get("alt") or node["data"].get("name") or node["text"]
+            if label:
+                region["label"] = " ".join(label.split())[:100]
+            if node["kind"] in ("running_header", "running_footer"):
+                region["omittedText"] = node["text"]
+            if cell_id := embedded.get(block_id):
+                if table := cell_tables.get(cell_id):
+                    cell = nodes[cell_id]["data"]
+                    region["embedded"] = {"table": table, "row": cell["row"], "col": cell["col"]}
+            regions.append(region)
+        layouts[escape(section["text"])] = {
+            "route": section["data"].get("route", "spreadsheet"),
+            "width": source.get("width"), "height": source.get("height"), "regions": regions,
+        }
+    return layouts
+
+
 def worksheet_preview(source, section, directory, relative):
     import warnings
 
@@ -304,6 +339,7 @@ def build(target, synthetic_only, legacy_only):
         for method, parsed in item["runs"].items():
             raw = (parsed / "document.md").read_text(encoding="utf-8")
             sections = section_markdown(raw)
+            layouts = section_layouts(parsed)
             download_dir = directory / method
             download_dir.mkdir(exist_ok=True)
             for index, section in enumerate(item["sections"]):
@@ -339,6 +375,7 @@ def build(target, synthetic_only, legacy_only):
                 item_view["methods"].setdefault(method, []).append({
                     "job": job, "raw": fragment, "label": label, "source": section.get("preview"),
                     "worksheet": section.get("worksheet"), "cases": issues, "reviewed": section.get("reviewed", True),
+                    "layout": layouts[section_key],
                     "markdown": f"{relative}/{method}/{file}",
                 })
         data["items"].append(item_view)

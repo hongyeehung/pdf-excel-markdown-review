@@ -5,7 +5,23 @@ const $ = (name) => document.getElementById(name);
 const families = { native: "文字版 PDF", scan: "扫描 PDF", xlsx: "Excel" };
 const revisionAvailable = Boolean(data.reviewScope && data.metrics.hybrid && data.metrics.optimized);
 const state = { item: data.default, method: Object.keys(data.metrics)[0], scope: "all", section: 0, issue: 0, cell: null,
-  raw: false, zoom: data.default === "catalog" };
+  raw: false, zoom: false, stage: "layout", region: 0 };
+const regionKinds = {
+  paragraph: "正文", heading: "标题", table: "表格", figure: "图片", drawing: "绘图",
+  caption: "图题", footnote: "脚注", running_header: "重复页眉", running_footer: "重复页脚",
+};
+const regionSymbols = {
+  paragraph: "文", heading: "题", table: "表", figure: "图", drawing: "图",
+  caption: "图题", footnote: "注", running_header: "页眉", running_footer: "页脚",
+};
+const regionStatuses = { pending: "待核对", ok: "标注项通过", error: "有标注错误" };
+const regionMethods = {
+  native_text: "读取 PDF 文字层", page_ocr: "整页 Tesseract 识别", raster_image: "读取原页图片",
+  raster_graphic_region: "按像素分出图块", raster_visual_region: "在表区和已有图片区之外补找图块",
+  vector_geometry: "识别矢量图区域", ruled_grid: "按表格线分区", raster_rules_and_crop_ocr: "按框线找表后裁切识别",
+  raster_aligned_text: "按文字对齐恢复无框表", repeated_grid_header: "识别重复页眉", excel_rich_value: "读取单元格内图片",
+  occupied_grid: "按 Excel 非空单元格分区", drawingml: "读取 Excel 图片锚点",
+};
 const activeItem = () => data.items.find((item) => item.id === state.item);
 const activePage = () => activeItem().methods[state.method][state.section];
 const percent = (value) => value == null ? "—" : (100 * value).toFixed(1) + "%";
@@ -98,7 +114,8 @@ function files() {
     sidebar.append(group);
     for (const row of list) {
       const node = button(row.title, "file", () => {
-        Object.assign(state, { item: row.id, section: 0, issue: 0, cell: null, zoom: false });
+        Object.assign(state, { item: row.id, section: 0, issue: 0, cell: null, region: 0, zoom: false });
+        if (state.stage === "fragment") state.stage = "layout";
         $("page-picker").open = false;
         refresh(true);
       });
@@ -216,6 +233,110 @@ function positionMark(mark, { bbox, width, height }) {
   });
 }
 
+function regionName(region) {
+  if (region.embedded) return "单元格内图片";
+  if (region.layer !== undefined) return "浮动图片";
+  return regionKinds[region.kind] || "区块";
+}
+
+function regionTone(region) {
+  if (region.kind === "table") return "table-region";
+  if (region.kind === "figure" || region.kind === "drawing") return "figure-region";
+  if (region.omittedText !== undefined) return "excluded-region";
+  return "text-region";
+}
+
+function sheetPosition(address) {
+  const match = /^([A-Z]+)(\d+)$/.exec(address);
+  if (!match) return null;
+  const column = [...match[1]].reduce((value, letter) => value * 26 + letter.charCodeAt(0) - 64, 0);
+  return [Number(match[2]), column];
+}
+
+function sheetRegionBounds(sheet, region) {
+  const floated = region.layer !== undefined && [...sheet.querySelectorAll(".floating-picture")]
+    .find(image => image.dataset.label === region.label);
+  let matches;
+  if (floated) matches = [floated];
+  else {
+    const [first, last = first] = (region.range || region.address || "").split(":");
+    const start = sheetPosition(first);
+    const end = sheetPosition(last);
+    if (!start || !end) return null;
+    matches = [...sheet.querySelectorAll("[data-cell]")].filter(cell => {
+      const [row, col] = sheetPosition(cell.dataset.cell);
+      return row >= start[0] && row <= end[0] && col >= start[1] && col <= end[1];
+    });
+  }
+  if (!matches.length) return null;
+  const canvas = sheet.getBoundingClientRect();
+  const cells = matches.map(cell => cell.getBoundingClientRect());
+  const x = Math.min(...cells.map(cell => cell.left)) - canvas.left;
+  const y = Math.min(...cells.map(cell => cell.top)) - canvas.top;
+  return [x, y, Math.max(...cells.map(cell => cell.right)) - canvas.left,
+    Math.max(...cells.map(cell => cell.bottom)) - canvas.top];
+}
+
+function positionSheetMark(mark, [x, y, right, bottom]) {
+  Object.assign(mark.style, { left: `${x}px`, top: `${y}px`, width: `${right - x}px`, height: `${bottom - y}px` });
+}
+
+function regionCases(page, region) {
+  return page.cases.filter(({ target, source }) => (
+    target.anchor === region.id || target.related?.includes(region.id) ||
+    (region.embedded && target.anchor === region.embedded.table && target.row === region.embedded.row && target.col === region.embedded.col) ||
+    (source.cell && source.cell === region.address)
+  ));
+}
+
+function regionStatus(cases) {
+  if (cases.some(issue => issue.state === "error")) return "error";
+  if (cases.some(issue => issue.state === "ok")) return "ok";
+  return "pending";
+}
+
+function regionLabel(region, index, status) {
+  return `第 ${index + 1} 区 · ${regionName(region)} · ${regionStatuses[status]}`;
+}
+
+function addRegionMarks(canvas, page) {
+  const { width, height, regions } = page.layout;
+  const marks = regions.map((region, index) => ({ region, index,
+    bbox: page.source ? region.bbox : sheetRegionBounds(canvas, region) })).filter(mark => mark.bbox);
+  const area = ([x, y, right, bottom]) => (right - x) * (bottom - y);
+  marks.sort((a, b) => area(b.bbox) - area(a.bbox));
+  for (const { region, index, bbox } of marks) {
+    const status = regionStatus(regionCases(page, region));
+    const mark = button(undefined, `region-mark ${regionTone(region)}`, () => selectRegion(index));
+    mark.dataset.region = index;
+    mark.dataset.status = status;
+    mark.setAttribute("aria-label", regionLabel(region, index, status));
+    mark.title = mark.getAttribute("aria-label");
+    const badge = el("span", `${index + 1} ${regionSymbols[region.kind] || "区"}`, "region-badge");
+    if (status !== "pending") {
+      badge.append(el("span", status === "ok" ? "✓" : "!", `region-verdict ${status}`));
+    }
+    mark.append(badge);
+    if (page.source) positionMark(mark, { bbox, width, height });
+    else positionSheetMark(mark, bbox);
+    canvas.append(mark);
+  }
+  if (state.stage === "page" && page.source) return;
+  for (const [index, issue] of page.cases.entries()) {
+    const bounds = page.source ? issue.source.bbox : sheetRegionBounds(canvas, { address: issue.source.cell,
+      label: issue.source.label, layer: issue.source.label == null ? undefined : true });
+    if (!bounds) continue;
+    const missingTable = issue.type === "缺失表格";
+    const mark = el("div", undefined, `review-reference ${issue.state}${missingTable ? " partition-reference" : ""}`);
+    mark.dataset.issue = index;
+    mark.setAttribute("aria-hidden", "true");
+    mark.append(el("span", missingTable ? "漏分的表格" : `${issue.state === "ok" ? "对" : "错"}${index + 1}`));
+    if (page.source) positionMark(mark, issue.source);
+    else positionSheetMark(mark, bounds);
+    canvas.append(mark);
+  }
+}
+
 function sourceView(page) {
   const root = $("source-body");
   if (!page.source) {
@@ -229,6 +350,14 @@ function sourceView(page) {
       image.style.zIndex = String(layer + 1);
     }
     $("zoom").hidden = true;
+    addRegionMarks(sheet, page);
+    Promise.allSettled([...sheet.querySelectorAll("img")].map(image => image.decode())).then(() => {
+      if (!sheet.isConnected) return;
+      sheet.querySelectorAll(".region-mark,.review-reference").forEach(mark => mark.remove());
+      addRegionMarks(sheet, page);
+      if (state.stage === "page") focusIssue(false);
+      else focusRegion(state.stage === "fragment");
+    });
     return;
   }
   $("zoom").hidden = false;
@@ -237,8 +366,17 @@ function sourceView(page) {
   const img = el("img");
   img.src = assetUrl(page.source);
   img.alt = page.label + "源文件";
-  img.addEventListener("load", () => focusIssue(false), { once: true });
+  img.addEventListener("load", () => {
+    if (!img.isConnected) return;
+    if (state.stage === "page") focusIssue(false);
+    else focusRegion(state.stage === "fragment");
+  }, { once: true });
   canvas.append(img);
+  addRegionMarks(canvas, page);
+  if (state.stage !== "page") {
+    root.replaceChildren(canvas);
+    return;
+  }
   for (const [index, issue] of page.cases.entries()) {
     if (!issue.source.bbox) continue;
     const mark = button(undefined, "source-mark " + issue.state + (issue.fullPage ? " full-page" : ""),
@@ -251,20 +389,184 @@ function sourceView(page) {
   root.replaceChildren(canvas);
 }
 
+function stageControls(page) {
+  const { regions, route } = page.layout;
+  for (const option of document.querySelectorAll("[data-stage]")) {
+    option.setAttribute("aria-pressed", String(option.dataset.stage === state.stage));
+  }
+  $("output-title").textContent = { layout: "代码实际划出的区域", fragment: "选中分区的 Markdown", page: "转出的整页 Markdown" }[state.stage];
+  $("markdown-modes").hidden = state.stage === "layout";
+  $("region-navigation").hidden = state.stage !== "fragment" || !regions.length;
+  $("issue-details").hidden = state.stage !== "page";
+  $("issue-cells").hidden = state.stage !== "page" || !page.cases[state.issue]?.children?.length;
+  if (state.stage === "fragment" && regions.length) {
+    $("region-select").replaceChildren(...regions.map((region, i) => new Option(`${i + 1}. ${regionName(region)}`, i)));
+    $("region-select").selectedIndex = state.region;
+    $("previous-region").disabled = state.region === 0;
+    $("next-region").disabled = state.region >= regions.length - 1;
+  }
+  const routes = { native: "PDF 文字层", page_ocr: "扫描页", spreadsheet: "Excel 原生网格" };
+  const graphics = regions.some(region => region.method === "raster_graphic_region");
+  const supplements = regions.some(region => region.method === "raster_visual_region");
+  const scanLayout = supplements ? "避开表格和已有图片区补找图块。补找的图区保留原有文字输出。"
+    : graphics ? "先分出图块，再重新识别剩余文字。" : "先用 OCR 找字，再按文字位置或框线划分。";
+  const explanation = {
+    layout: route === "page_ocr" ? scanLayout + " 点编号框或右侧列表看对应输出。"
+      : "左侧编号框来自实际解析结果。点一个框或右侧一行，就能看该区输出。",
+    fragment: "左侧显示选中的原区块，右侧显示它写进成品的内容。可以逐区浏览或查看纯文本。",
+    page: "左右使用相同的区块编号。点任一编号可查看该区的原文件位置和 Markdown。",
+  }[state.stage];
+  $("stage-note").textContent = `${routes[route] || route} · ${explanation}`;
+}
+
+function regionList(root, page) {
+  const regions = page.layout.regions;
+  const tables = regions.filter(region => region.kind === "table").length;
+  const images = regions.filter(region => region.kind === "figure" || region.kind === "drawing").length;
+  const missing = page.cases.filter(issue => issue.type === "缺失表格").length;
+  const summary = el("div", undefined, "region-summary");
+  summary.append(el("strong", `本页 ${regions.length} 个区块 · ${tables} 张表 · ${images} 处图形`));
+  if (missing) summary.append(el("p", `标注确认有 ${missing} 张表没被划成表区，左侧红色虚线标明范围。`, "partition-alert"));
+  if (!regions.length) summary.append(el("p", "此页没有留下可展示的解析区块。", "subtle"));
+  const list = el("ol", undefined, "region-list");
+  const counts = { ok: 0, error: 0, pending: 0 };
+  for (const [i, region] of regions.entries()) {
+    const entry = el("li");
+    const entryButton = button(undefined, "region-entry", () => selectRegion(i));
+    const shape = region.shape ? `${region.shape[0]} 行 × ${region.shape[1]} 列` : "";
+    const description = [region.range || region.address, shape, region.label].filter(Boolean).join(" · ");
+    const status = regionStatus(regionCases(page, region));
+    counts[status]++;
+    entryButton.dataset.region = i;
+    entryButton.dataset.status = status;
+    entryButton.title = regionLabel(region, i, status);
+    entryButton.append(el("span", String(i + 1), `region-number ${regionTone(region)}`),
+      el("strong", regionName(region)), el("span", description, "region-description"),
+      el("span", regionStatuses[status], `region-issue-tag ${status}`));
+    entry.append(entryButton);
+    list.append(entry);
+  }
+  if (regions.length) summary.append(el("p", `${counts.ok} 区标注项通过 · ${counts.error} 区有标注错误 · ${counts.pending} 区待核对`, "subtle"));
+  root.replaceChildren(summary, list);
+}
+
+function fragmentView(root, page, region) {
+  if (!region) {
+    root.replaceChildren(el("p", "此页没有可展示的解析区块。", "subtle"));
+    return;
+  }
+  const location = region.range || region.address;
+  const details = [regionName(region), location, regionMethods[region.method] || region.method,
+    region.ocr_score == null ? null : `识别置信分 ${region.ocr_score}`].filter(Boolean);
+  const reviewed = regionCases(page, region);
+  const status = regionStatus(reviewed);
+  const meta = el("p", `第 ${state.region + 1} 区 · ${details.join(" · ")}`, "fragment-meta");
+  meta.append(el("span", regionStatuses[status], `region-issue-tag ${status}`));
+  root.replaceChildren(meta);
+  for (const issue of reviewed) {
+    const note = el("div", undefined, `issue-details fragment-issue ${issue.state}`);
+    describeIssue(note, issue);
+    root.append(note);
+  }
+  if (region.omittedText !== undefined) {
+    root.append(el("p", "识别为重复页眉或页脚，导出时跳过。", "subtle"), el("p", region.omittedText));
+    return;
+  }
+  const match = region.embedded?.table || region.id;
+  const marker = `<a id="${match}"></a>`;
+  const start = page.raw.indexOf(marker);
+  const raw = start < 0 ? "" : page.raw.slice(start + marker.length).split(/^<a id="[^"]+"><\/a>\s*$/m, 1)[0].trim();
+  const content = el("div", undefined, "md-content region-markdown");
+  if (!raw) {
+    root.append(el("p", "这个区块没有单独写入 Markdown。", "subtle"));
+    return;
+  }
+  const exported = document.createElement("template");
+  exported.innerHTML = page.html;
+  const anchor = targetBlock(exported.content, match);
+  if (region.embedded) {
+    const { row, col } = region.embedded;
+    const cell = coveredCell(afterAnchor(anchor, "table"), row, col);
+    root.append(el("p", "图片随所在单元格导出。下方是该单元格在表格里的内容。", "subtle"));
+    if (cell) content.innerHTML = resolveMedia(cell.innerHTML);
+    if (state.raw) content.replaceChildren(el("pre", cell?.outerHTML || raw, "raw-text"));
+  } else if (state.raw) {
+    content.append(el("pre", raw, "raw-text"));
+  } else {
+    let node = anchor?.nextElementSibling;
+    while (node && !node.matches("a[id], p:has(> a[id])")) {
+      content.append(node.cloneNode(true));
+      node = node.nextElementSibling;
+    }
+    content.innerHTML = resolveMedia(content.innerHTML);
+  }
+  if (!state.raw) {
+    for (const { target, state: status } of reviewed) {
+      const cell = target.row === undefined || region.embedded ? null
+        : coveredCell(content.querySelector("table"), target.row, target.col);
+      const mark = cell || content.firstElementChild;
+      if (mark && (status === "error" || !mark.classList.contains("error"))) {
+        mark.classList.toggle("ok", status === "ok");
+        mark.classList.add("target-mark", status);
+      }
+    }
+  }
+  root.append(content);
+}
+
+function annotatePageMarkdown(content, page) {
+  const groups = new Map();
+  const omitted = el("div", undefined, "output-region-labels");
+  for (const [index, region] of page.layout.regions.entries()) {
+    const status = regionStatus(regionCases(page, region));
+    const chip = button(`${index + 1} ${regionName(region)}`, `output-region ${regionTone(region)}`, () => selectRegion(index));
+    chip.dataset.region = index;
+    chip.dataset.status = status;
+    chip.title = regionLabel(region, index, status);
+    chip.setAttribute("aria-label", chip.title);
+    if (status !== "pending") chip.append(el("span", status === "ok" ? "✓" : "!", `region-verdict ${status}`));
+    const anchor = targetBlock(content, region.embedded?.table || region.id);
+    if (!anchor) {
+      omitted.append(chip);
+      continue;
+    }
+    if (!groups.has(anchor)) {
+      const labels = el("div", undefined, "output-region-labels");
+      groups.set(anchor, labels);
+      anchor.before(labels);
+    }
+    groups.get(anchor).append(chip);
+  }
+  if (omitted.childElementCount) {
+    const disclosure = el("details", undefined, "output-omitted");
+    disclosure.append(el("summary", `${omitted.childElementCount} 区未单独导出 · 查看区块`), omitted);
+    content.append(disclosure);
+  }
+}
+
 function markdownView(page) {
   const root = $("markdown-body");
   $("raw-mode").setAttribute("aria-pressed", String(state.raw));
   $("render-mode").setAttribute("aria-pressed", String(!state.raw));
+  if (state.stage === "layout") {
+    regionList(root, page);
+    return;
+  }
+  if (state.stage === "fragment") {
+    fragmentView(root, page, page.layout.regions[state.region]);
+    return;
+  }
   if (state.raw) {
     root.replaceChildren(el("pre", page.raw || "此页没有导出 Markdown 内容", "raw-text"));
     return;
   }
   const content = el("div", undefined, "md-content");
   content.innerHTML = resolveMedia(page.html);
-  root.replaceChildren(content);
   if (!content.textContent.trim() && !content.querySelector("img")) {
     content.append(el("p", "此页没有导出 Markdown 内容", "subtle"));
   }
+  annotatePageMarkdown(content, page);
+  root.replaceChildren(content);
 }
 
 function coveredCell(table, row, col) {
@@ -287,7 +589,7 @@ function targetBlock(root, id) {
   if (!id) return null;
   const anchor = root.querySelector(`[id="${CSS.escape(id)}"]`);
   if (!anchor) return null;
-  return anchor.parentElement.tagName === "P" && !anchor.parentElement.textContent.trim()
+  return anchor.parentElement?.tagName === "P" && !anchor.parentElement.textContent.trim()
       ? anchor.parentElement : anchor;
 }
 
@@ -306,6 +608,45 @@ function centerIn(pane, node, smooth) {
   pane.scrollTo({ left: pane.scrollLeft + place.left - view.left - Math.max(0, (view.width - place.width) / 2),
     top: pane.scrollTop + place.top - view.top - Math.max(0, (view.height - place.height) / 2),
     behavior: smooth ? "smooth" : "instant" });
+}
+
+function focusRegion(scroll) {
+  let selected;
+  for (const mark of $("source-body").querySelectorAll(".region-mark")) {
+    const active = state.stage === "fragment" && Number(mark.dataset.region) === state.region;
+    mark.classList.toggle("active", active);
+    mark.setAttribute("aria-pressed", String(active));
+    if (active) selected = mark;
+  }
+  if (scroll && selected) centerIn($("source-scroll"), selected, false);
+}
+
+function selectRegion(index) {
+  const page = activePage();
+  if (!page.layout.regions[index]) return;
+  const fromPage = state.stage === "page";
+  if (state.stage === "layout") state.raw = false;
+  Object.assign(state, { region: index, stage: "fragment" });
+  stageControls(page);
+  if (fromPage) sourceView(page);
+  markdownView(page);
+  $("markdown-scroll").scrollTop = 0;
+  focusRegion(true);
+}
+
+function selectStage(stage) {
+  if (state.stage === stage) return;
+  Object.assign(state, { stage, raw: false });
+  if (stage === "layout") state.zoom = false;
+  const page = activePage();
+  stageControls(page);
+  sourceView(page);
+  markdownView(page);
+  $("markdown-scroll").scrollTop = 0;
+  requestAnimationFrame(() => {
+    if (state.stage === "page") focusIssue(false);
+    else focusRegion(state.stage === "fragment");
+  });
 }
 
 function describeIssue(detail, issue) {
@@ -331,6 +672,7 @@ function describeIssue(detail, issue) {
 }
 
 function focusIssue(smooth) {
+  if (state.stage !== "page") return;
   const group = activePage().cases[state.issue];
   const child = group?.children?.[state.cell];
   const issue = child || group;
@@ -425,6 +767,10 @@ function selectIssue(index) {
   state.issue = index;
   state.cell = null;
   issueButtons(activePage());
+  if (state.stage !== "page") {
+    selectStage("page");
+    return;
+  }
   if (state.raw) markdownView(activePage());
   focusIssue(true);
 }
@@ -436,17 +782,23 @@ function refresh(redoFiles) {
   metrics();
   updateHeading(item, page);
   issueButtons(page);
+  stageControls(page);
   $("source-scroll").scrollTo(0, 0);
   $("markdown-scroll").scrollTo(0, 0);
   sourceView(page);
   markdownView(page);
-  requestAnimationFrame(() => focusIssue(false));
+  requestAnimationFrame(() => {
+    if (state.stage === "page") focusIssue(false);
+    else focusRegion(state.stage === "fragment");
+  });
 }
 
 function showSection(index) {
   const page = activeItem().methods[state.method][index];
   if (!page) return;
-  Object.assign(state, { section: index, issue: 0, cell: null, zoom: state.item === "catalog" && Boolean(pageErrors(page)) });
+  if (state.stage === "fragment") state.stage = "layout";
+  Object.assign(state, { section: index, issue: 0, cell: null, region: 0,
+    zoom: state.stage !== "layout" && state.item === "catalog" && Boolean(pageErrors(page)) });
   refresh(false);
 }
 
@@ -502,7 +854,8 @@ function renderRevisionCases() {
         for (const [method, label, target] of [["hybrid", "看改前", issue], ["optimized", "看改后", next]]) {
           if (target < 0) continue;
           const action = button(label, method === "optimized" ? "quiet case-after" : "quiet", () => {
-            Object.assign(state, { item: item.id, method, section, issue: target, cell: null, zoom: item.id === "catalog", raw: false });
+            Object.assign(state, { item: item.id, method, section, issue: target, cell: null, region: 0, stage: "page",
+              zoom: item.id === "catalog", raw: false });
             $("method").value = method;
             refresh(true);
             $("workspace").focus({ preventScroll: true });
@@ -526,6 +879,19 @@ function renderRevisionCases() {
 
 function renderRevisionReport() {
   renderRevisionCases();
+  $("layout-example").hidden = false;
+  for (const [id, method] of [["layout-before", "hybrid"], ["layout-after", "optimized"]]) {
+    $(id).addEventListener("click", () => {
+      const selected = $("layout-example-choice").selectedOptions[0];
+      const item = data.items.find(row => row.id === selected.dataset.item);
+      const pageLabel = `第 ${selected.dataset.page} 页`;
+      const section = item.methods[method].findIndex(page => page.label === pageLabel);
+      Object.assign(state, { item: item.id, method, section, issue: 0, cell: null, region: 0, stage: "layout", raw: false, zoom: false });
+      $("method").value = method;
+      refresh(true);
+      $("workflow-stages").scrollIntoView({ block: "start" });
+    });
+  }
 
   const before = data.metrics.hybrid.groups;
   const after = data.metrics.optimized.groups;
@@ -569,13 +935,21 @@ const methodLabels = { optimized: "改后 · 用 Tesseract 认字", hybrid: "改
 $("method").replaceChildren(...Object.entries(data.metrics).map(([key, method]) =>
   new Option((revisionAvailable && methodLabels[key]) || method.label, key)));
 $("method").addEventListener("change", (event) => {
-  Object.assign(state, { method: event.target.value, issue: 0, cell: null });
+  Object.assign(state, { method: event.target.value, issue: 0, cell: null, region: 0 });
+  if (state.stage === "fragment") state.stage = "layout";
   refresh(true);
 });
 $("scope").addEventListener("change", (event) => { state.scope = event.target.value; metrics(); });
 $("section").addEventListener("change", (event) => showSection(Number(event.target.value)));
 $("previous-page").addEventListener("click", () => showSection(state.section - 1));
 $("next-page").addEventListener("click", () => showSection(state.section + 1));
+$("open-layout").addEventListener("click", () => selectStage("layout"));
+for (const control of document.querySelectorAll("[data-stage]")) {
+  control.addEventListener("click", () => selectStage(control.dataset.stage));
+}
+$("region-select").addEventListener("change", event => selectRegion(Number(event.target.value)));
+$("previous-region").addEventListener("click", () => selectRegion(state.region - 1));
+$("next-region").addEventListener("click", () => selectRegion(state.region + 1));
 $("markdown-body").addEventListener("click", (event) => {
   const anchor = event.target.closest('a[href^="#"]');
   const id = anchor?.getAttribute("href").slice(1) || "";
@@ -584,16 +958,19 @@ $("markdown-body").addEventListener("click", (event) => {
   const index = activeItem().methods[state.method].findIndex(page => page.label === `第 ${pageNumber} 页`);
   if (index < 0 || index === state.section) return;
   event.preventDefault();
+  state.stage = "page";
   showSection(index);
   requestAnimationFrame(() => centerIn($("markdown-scroll"), targetBlock($("markdown-body"), id), false));
 });
 $("zoom").addEventListener("click", () => {
   state.zoom = !state.zoom;
   sourceView(activePage());
-  requestAnimationFrame(() => focusIssue(false));
+  requestAnimationFrame(() => {
+    if (state.stage === "page") focusIssue(false);
+    else focusRegion(state.stage === "fragment");
+  });
 });
 $("raw-mode").addEventListener("click", () => { state.raw = true; markdownView(activePage()); focusIssue(false); });
 $("render-mode").addEventListener("click", () => { state.raw = false; markdownView(activePage()); focusIssue(false); });
 if (revisionAvailable) renderRevisionReport();
-state.section = Math.max(0, activeItem().methods[state.method].findIndex(page => pageErrors(page)));
 refresh(true);
