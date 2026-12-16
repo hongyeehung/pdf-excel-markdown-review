@@ -1,0 +1,10 @@
+{
+  "name": "docparse-review",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "marked": "17.0.5"
+  }
+}

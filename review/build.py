@@ -17,13 +17,15 @@ from openpyxl import load_workbook
 from openpyxl.utils import get_column_letter
 import pypdfium2
 
+from docparse.final_layout import table_continuations
+from docparse.model import Block, Document, markdown
+
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output"
 BENCHMARK = OUT / "benchmark"
 BENCHMARK_PACK = "新建测试数据与GT-MD.zip"
 HERE = Path(__file__).resolve().parent
-MARKED = Path.home() / ".cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/marked/lib/marked.esm.js"
 MD_SECTION = re.compile(r"^## (.+)$", re.M)
 
 
@@ -138,8 +140,7 @@ def section_markdown(content):
             for index, escape_match in enumerate(matches)}
 
 
-def section_layouts(parsed):
-    graph = load(parsed / "document.json")
+def section_layouts(graph, continuations):
     nodes = {node["id"]: node for node in graph["nodes"]}
     cell_tables = {cell: node["id"] for node in graph["nodes"] if node["kind"] == "table"
                    for cell in node["data"]["cells"]}
@@ -156,6 +157,8 @@ def section_layouts(parsed):
             node = nodes[block_id]
             location = {key: node["source"][key] for key in ("bbox", "range", "address") if key in node["source"]}
             region = {"id": block_id, "kind": node["kind"], **location}
+            if block_id in continuations:
+                region.update(continuations[block_id])
             for key in ("method", "shape", "ocr_score", "layer"):
                 if key in node["data"]:
                     region[key] = node["data"][key]
@@ -349,13 +352,27 @@ def build(target, synthetic_only, legacy_only):
         directory, relative = add_source(item, target)
         item_view = {k: item[k] for k in ("title", "description", "family", "id", "download")}
         item_view.update(gt=item.get("gt"), gtJson=item.get("gtJson"), synthetic=item.get("synthetic", False),
-                         filename=item["source"].name, methods={})
+                         filename=item["source"].name, methods={}, final={})
         for method, parsed in item["runs"].items():
             raw = (parsed / "document.md").read_text(encoding="utf-8")
             sections = section_markdown(raw)
-            layouts = section_layouts(parsed)
+            graph = load(parsed / "document.json")
+            doc = Document(graph["source"], parsed / "media")
+            doc.nodes = {node["id"]: Block(**node) for node in graph["nodes"]}
+            doc.sections = [doc.nodes[key] for key in graph["sections"]]
+            doc.edges = graph["relations"]
+            views = table_continuations(doc)
+            layouts = section_layouts(graph, views)
             download_dir = directory / method
             download_dir.mkdir(exist_ok=True)
+            final_md = markdown(doc, final=True, table_views=views)
+            final_file = "document.final.md"
+            (download_dir / final_file).write_text(final_md, encoding="utf-8")
+            final_job = f'{item["id"]}-{method}-final'
+            final_media = f'"{relative}/{method}/media/'
+            md_jobs[final_job] = final_md.replace('"media/', final_media)
+            item_view["final"][method] = {"job": final_job, "raw": final_md,
+                                           "markdown": f"{relative}/{method}/{final_file}"}
             for index, section in enumerate(item["sections"]):
                 label = section["label"]
                 section_key = escape(label)
@@ -394,18 +411,42 @@ def build(target, synthetic_only, legacy_only):
                 })
         data["items"].append(item_view)
 
-    module = Path(os.environ.get("REVIEW_MARKED_MODULE", MARKED)).absolute().as_uri()
-    script = f"""
-import {{ marked }} from {json.dumps(module)};
+    module_path = os.environ.get("REVIEW_MARKED_MODULE")
+    module = Path(module_path).expanduser().absolute().as_uri() if module_path else "marked"
+    script = f"import {{ marked }} from {json.dumps(module)};\n" + r"""
+function renderWithSourceLines(md) {
+  const tokens = marked.lexer(md);
+  const mapped = [];
+  let line = 1;
+  for (const token of tokens) {
+    if (token.type === 'html' && token.raw.startsWith('<table>\n')) {
+      const text = token.text.split('\n').map((row, index) =>
+        row === '<tr>' ? `<tr data-md-line="${line + index}">` : row).join('\n');
+      mapped.push({ ...token, text });
+    } else {
+      const invisible = token.type === 'space' || token.type === 'def' || /^<a id="[^"]+"><\/a>$/.test(token.raw);
+      if (!invisible) {
+        mapped.push({ type: 'html', text: `<span class="final-render-anchor" data-md-line="${line}"></span>` });
+      }
+      mapped.push(token);
+    }
+    line += (token.raw.match(/\n/g) || []).length;
+  }
+  return marked.parser(mapped);
+}
+
 let input = '';
 for await (const chunk of process.stdin) input += chunk;
-let output = Object.fromEntries(Object.entries(JSON.parse(input)).map(([id, md]) => [id, marked.parse(md)]));
+const output = Object.fromEntries(Object.entries(JSON.parse(input)).map(([id, md]) =>
+  [id, id.endsWith('-final') ? renderWithSourceLines(md) : marked.parse(md)]));
 process.stdout.write(JSON.stringify(output));
 """
     rendered = json.loads(subprocess.run(["node", "--input-type=module", "-e", script],
-                          input=json.dumps(md_jobs, ensure_ascii=False), text=True, check=True,
-                          capture_output=True).stdout)
+                          cwd=HERE, input=json.dumps(md_jobs, ensure_ascii=False),
+                          text=True, check=True, stdout=subprocess.PIPE).stdout)
     for item in data["items"]:
+        for final in item["final"].values():
+            final["html"] = rendered[final.pop("job")]
         for method in item["methods"].values():
             for page in method:
                 page["html"] = rendered[page.pop("job")]

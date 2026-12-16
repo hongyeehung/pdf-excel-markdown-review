@@ -89,6 +89,7 @@
           <option value="catalog-2" data-item="catalog" data-page="2">画册第 2 页 · 接待区照片</option>
           <option value="catalog-10" data-item="catalog" data-page="10">画册第 10 页 · 图片和表格</option>
           <option value="catalog-21" data-item="catalog" data-page="21">画册第 21 页 · 电池参数</option>
+          <option value="sap-12" data-item="sap" data-page="12">SAP 第 12 页 · 跨页合并格</option>
           <option value="tall" data-item="tall" data-page="2">压力台第 2 页</option>
         </select></label>
         <button id="layout-before" type="button" class="quiet">看改前分区</button>
@@ -133,6 +134,33 @@
       </section>
     </div>
   </article>
+</section>
+
+<section id="final-document" class="revision-report" aria-labelledby="final-document-heading" hidden>
+  <div class="section-line">
+    <h2 id="final-document-heading">整份 Markdown 对照</h2>
+    <a id="final-document-download">下载最终 Markdown</a>
+  </div>
+  <div class="final-document-tools">
+    <label>选择文件<select id="final-document-file"></select></label>
+    <p id="final-document-meta" class="subtle"></p>
+    <a id="final-merge-link" href="#final-merge" hidden>看合并规则 ↓</a>
+  </div>
+  <p class="final-sync-note" id="final-sync-note">滚动任一侧，另一侧会跟到对应的段落、图片或表格行。</p>
+  <div class="final-comparison" aria-describedby="final-sync-note">
+    <section class="final-pane" aria-labelledby="final-render-heading">
+      <h3 id="final-render-heading">渲染效果</h3>
+      <div id="final-render-scroll" class="final-scroll" tabindex="0" aria-labelledby="final-render-heading">
+        <div id="final-document-content" class="md-content"></div>
+      </div>
+    </section>
+    <section class="final-pane" aria-labelledby="final-source-heading">
+      <h3 id="final-source-heading">Markdown 源码</h3>
+      <div id="final-source-scroll" class="final-scroll" tabindex="0" aria-labelledby="final-source-heading">
+        <pre id="final-source-content"></pre>
+      </div>
+    </section>
+  </div>
 </section>
 
 <section id="changes" class="revision-report" aria-labelledby="changes-heading" hidden>
@@ -204,6 +232,17 @@
   </ol>
   <div class="flow-output"><h3>导出正文、表格、图片和回查位置</h3><p>三条路径用同一套结构记录页面、单元格、合并格、续表及图片归属，代码中称为「文档本体」。Markdown 提供可读的文字、表格和图片，JSON 保留坐标、关系与识别候选，图片单独保存。</p></div>
 
+  <section id="final-merge" class="revision-metrics" aria-labelledby="final-merge-heading">
+    <h2 id="final-merge-heading">最终 Markdown 是怎么把断开的内容接起来的？</h2>
+    <p class="report-lead">Python 导出程序读取已经排好顺序的区块、坐标和表格续接关系，生成 <code>document.final.md</code>。上方双栏用同一份 Markdown 显示渲染效果和源码。</p>
+    <ol class="final-merge-steps">
+      <li><h3>同一段正文接成一段</h3><p>有文字层的 PDF 先检查相邻正文行是否在同一栏、水平重叠、字高接近，并且行距合理。标题、列表和新的条目保留各自的边界。跨页时还要求上一行靠近页底、下一行靠近页首，且前一行没有明显的结束标点。扫描页沿用识别阶段已分好的段落。</p></li>
+      <li><h3>同一张跨页表接成一张表</h3><p>先检查前页最下方和后页最上方的表格。只有它们靠近页边、列数相同，且左右边界和列线位置对得上，才标记为续表。导出时把后页的行号加上前面已接入的行数，按原顺序写进同一张表。表题和正文仍按区块顺序放在对应位置。</p></li>
+      <li><h3>续页的空白接回原来的合并格</h3><p>检查续页开头的空格是否与上一页末尾的合并格同列、同宽且边界对齐，并追溯到原来有内容的单元格。符合条件时，延长原格的 <code>rowspan</code>（覆盖的行数），跳过续页的占位格。对只续一行的空格，还要求相邻的合并格有相同的起止，并且下一行两列都出现新的内容。证据不足的空格保留。</p></li>
+    </ol>
+    <p class="revision-note"><strong>SAP 实例</strong> 第 1 页「4.1 效率提升部」下面的续行合成一段。第 2–23 页接成一张 563 行的表，第 12 页开头两列接回第 9 页的「墨盒-40」和「半成品-2」。这张表的 1,741 个单元格已用参考答案逐一核对文字、行列位置与合并范围。</p>
+  </section>
+
   <section class="revision-metrics" aria-labelledby="tools-heading">
     <h2 id="tools-heading">当前模型与工具</h2>
     <p class="report-lead">本轮改动是扫描正文的分段规则。OCR 继续使用本机 Tesseract 5.5.0，沿用原有的英文字库与中英混合字库。PDF 文字、坐标和线条由 pdfplumber 读取，扫描页由 PDFium 渲染。Excel 直接解析 OOXML，包括单元格、合并范围和 DrawingML 图片锚点。三条路径共用原有区块类型和关系定义。</p>
@@ -226,5 +265,20 @@
   </section>
 </section>
 </main>
+<dialog id="continued-table" aria-labelledby="continued-table-title">
+  <div class="continued-table-header">
+    <div>
+      <h2 id="continued-table-title"></h2>
+      <p class="subtle" id="continued-table-summary"></p>
+    </div>
+    <form method="dialog"><button class="quiet">关闭</button></form>
+  </div>
+  <div class="continued-table-tools">
+    <label>跳到原页<select id="continued-table-page"></select></label>
+    <button id="continued-table-download" type="button" class="quiet">下载整表 Markdown</button>
+  </div>
+  <p id="continued-table-note" class="continued-table-note" aria-live="polite"></p>
+  <div class="continued-table-scroll md-content" id="continued-table-scroll" tabindex="0" aria-label="跨页整表"></div>
+</dialog>
 </body>
 </html>

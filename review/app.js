@@ -198,6 +198,12 @@ function updateHeading(item, page) {
   const buttons = [];
   if (item.download) buttons.push(link("源文件", item.download));
   buttons.push(link(item.family === "xlsx" ? "本表 Markdown" : "本页 Markdown", page.markdown));
+  if (item.final?.[state.method]) buttons.push(button("看整份 Markdown", "quiet", openFinalDocument));
+  const continued = page.layout.regions.filter(region => region.previousTable || region.nextTable);
+  for (const region of continued) {
+    const label = continued.length === 1 ? "查看跨页整表" : `查看第 ${page.layout.regions.indexOf(region) + 1} 区整表`;
+    buttons.push(button(label, "quiet", () => openContinuedTable(region)));
+  }
   if (item.gt) buttons.push(link("GT Markdown", item.gt));
   if (item.gtJson) buttons.push(link("GT JSON", item.gtJson));
   $("downloads").replaceChildren(...buttons);
@@ -501,6 +507,9 @@ function fragmentView(root, page, region) {
   const meta = el("p", `第 ${state.region + 1} 区 · ${details.join(" · ")}`, "fragment-meta");
   meta.append(el("span", regionStatuses[status], `region-issue-tag ${status}`));
   root.replaceChildren(meta);
+  if (region.previousTable || region.nextTable) {
+    root.append(button("查看跨页整表", "quiet", () => openContinuedTable(region)));
+  }
   const references = regionReferences(page, region);
   if (references.length) {
     const panel = el("div", undefined, "fragment-links");
@@ -649,6 +658,82 @@ function afterAnchor(anchor, selector) {
     if (node.matches(selector)) return node;
   }
   return null;
+}
+
+function pinMergedCellLabels(root) {
+  for (const cell of root.querySelectorAll("td[rowspan]")) {
+    if (!cell.textContent.trim()) continue;
+    const label = el("div", undefined, "continued-cell-label");
+    label.append(...cell.childNodes);
+    cell.append(label);
+    cell.classList.add("continued-cell");
+  }
+}
+
+function openContinuedTable(selected) {
+  const item = activeItem();
+  const partsById = new Map();
+  for (const page of item.methods[state.method]) {
+    for (const region of page.layout.regions.filter(region => region.previousTable || region.nextTable)) {
+      partsById.set(region.id, { page, region });
+    }
+  }
+  let first = selected;
+  const walked = new Set([first.id]);
+  while (partsById.has(first.previousTable) && !walked.has(first.previousTable)) {
+    first = partsById.get(first.previousTable).region;
+    walked.add(first.id);
+  }
+  const template = document.createElement("template");
+  template.innerHTML = resolveMedia(item.final[state.method].html);
+  const joined = afterAnchor(targetBlock(template.content, first.id), "table");
+  if (!joined) {
+    openFinalDocument();
+    return;
+  }
+  const parts = [];
+  let offset = 0;
+  for (let id = first.id; partsById.has(id) && !parts.some(part => part.region.id === id);) {
+    const part = partsById.get(id);
+    parts.push({ ...part, firstRow: joined.rows[offset], start: offset + 1 });
+    offset += part.region.shape[0];
+    id = part.region.nextTable;
+  }
+  if (!parts.some(part => part.region.id === selected.id) || offset !== joined.rows.length) return;
+
+  const dialog = $("continued-table");
+  const scroll = $("continued-table-scroll");
+  const picker = $("continued-table-page");
+  const range = `${parts[0].page.label}至${parts.at(-1).page.label}`;
+  $("continued-table-title").textContent = "跨页整表";
+  $("continued-table-summary").textContent = `${item.title} · ${range} · ${joined.rows.length} 行`;
+  for (const row of joined.rows) row.removeAttribute("data-md-line");
+  const exportTable = joined.outerHTML;
+  pinMergedCellLabels(joined);
+  picker.replaceChildren(...parts.map(part => new Option(`${part.page.label} · 整表第 ${part.start} 行`, part.region.id)));
+  picker.value = selected.id;
+  picker.onchange = () => {
+    const part = parts.find(({ region }) => region.id === picker.value);
+    if (!part) return;
+    for (const segment of parts) segment.firstRow.classList.toggle("continued-page-row", segment === part);
+    const inherited = (part.region.continuedCells || []).map(cell => `「${cell.text.replaceAll("\n", "")}」（起于第 ${cell.page} 页）`);
+    $("continued-table-note").textContent = inherited.length
+      ? `${part.page.label}开头已续接 ${inherited.join("、")}`
+      : `已定位 ${part.page.label}在整表中的第一行。`;
+    scroll.scrollTo({ top: scroll.scrollTop + part.firstRow.getBoundingClientRect().top - scroll.getBoundingClientRect().top - 8, left: 0 });
+  };
+  $("continued-table-download").onclick = () => {
+    const markdown = `# ${item.filename} · ${range}\n\n${exportTable}\n`;
+    const url = URL.createObjectURL(new Blob([markdown], { type: "text/markdown;charset=utf-8" }));
+    const save = el("a");
+    save.href = url;
+    save.download = `跨页整表-${range}.md`;
+    save.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+  scroll.replaceChildren(joined);
+  dialog.showModal();
+  picker.onchange();
 }
 
 function centerIn(pane, node, smooth) {
@@ -837,10 +922,133 @@ function refresh(redoFiles) {
   $("markdown-scroll").scrollTo(0, 0);
   sourceView(page);
   markdownView(page);
+  renderFinalDocument();
   requestAnimationFrame(() => {
     if (state.stage === "page") focusIssue(false);
     else focusRegion(state.stage === "fragment");
   });
+}
+
+const finalPanes = [$("final-render-scroll"), $("final-source-scroll")];
+const finalContents = [$("final-document-content"), $("final-source-content")];
+const finalPicker = $("final-document-file");
+let finalPairs = [];
+let finalLimits = [];
+let finalTops = [0, 0];
+let finalDriver = 0;
+let finalHighlight;
+
+function syncFinalScroll() {
+  if (!finalPairs.length) return;
+  const other = 1 - finalDriver;
+  const at = finalPanes[finalDriver].scrollTop;
+  let lower = 0;
+  let upper = finalPairs.length - 1;
+  while (lower < upper) {
+    const middle = Math.ceil((lower + upper) / 2);
+    if (finalPairs[middle].tops[finalDriver] <= at + .5) lower = middle;
+    else upper = middle - 1;
+  }
+  const current = finalPairs[lower];
+  const next = finalPairs[lower + 1]?.tops ?? finalLimits;
+  const distance = next[finalDriver] - current.tops[finalDriver];
+  const fraction = distance > 0 ? Math.max(0, Math.min(1, (at - current.tops[finalDriver]) / distance)) : 0;
+  finalPanes[other].scrollTop = at === 0 ? 0 : current.tops[other] + fraction * (next[other] - current.tops[other]);
+  finalTops = finalPanes.map(pane => pane.scrollTop);
+  if (current !== finalHighlight) {
+    finalHighlight?.highlight.forEach(node => node.classList.remove("final-sync-current"));
+    current.highlight.forEach(node => node.classList.add("final-sync-current"));
+    finalHighlight = current;
+  }
+}
+
+function measureFinalScroll() {
+  if (!finalPairs.length) return;
+  const frames = finalPanes.map(pane => {
+    const inset = parseFloat(getComputedStyle(pane).paddingTop);
+    const origin = pane.getBoundingClientRect().top + pane.clientTop + inset - pane.scrollTop;
+    return { origin, inset, focusOffset: Math.round(pane.clientHeight * .26) };
+  });
+  for (const pair of finalPairs) {
+    pair.tops = pair.nodes.map((node, index) => {
+      const { origin, focusOffset } = frames[index];
+      const top = Math.max(0, node.getBoundingClientRect().top - origin);
+      // Ease into the reading position so the first lines stay visible at the start.
+      return top - Math.min(focusOffset, top / 2);
+    });
+  }
+  // Leave enough space to align the last passage at the same reading position.
+  const tails = finalPanes.map((pane, index) => {
+    const { origin, inset } = frames[index];
+    const contentHeight = finalContents[index].getBoundingClientRect().bottom - origin + 2 * inset;
+    return Math.max(0, Math.ceil(finalPairs.at(-1).tops[index] + pane.clientHeight - contentHeight));
+  });
+  finalPanes.forEach((pane, index) => pane.style.setProperty("--final-tail", `${tails[index]}px`));
+  finalLimits = finalPanes.map(pane => pane.scrollHeight - pane.clientHeight);
+  syncFinalScroll();
+}
+
+const finalResize = new ResizeObserver(measureFinalScroll);
+for (const node of [...finalPanes, ...finalContents]) finalResize.observe(node);
+
+function renderFinalDocument() {
+  const item = data.items.find(file => file.id === finalPicker.value);
+  const final = item?.final?.[state.method];
+  $("final-document").hidden = !final;
+  if (!final) return;
+  const [rendered, source] = finalContents;
+  const key = `${item.id}-${state.method}`;
+  if (rendered.dataset.view === key) return;
+  $("final-document-meta").textContent = $("method").selectedOptions[0].textContent;
+  const download = $("final-document-download");
+  download.href = assetUrl(final.markdown);
+  download.download = item.filename.replace(/\.[^.]+$/, "") + "-最终.md";
+  rendered.innerHTML = resolveMedia(final.html);
+  pinMergedCellLabels(rendered);
+  const ids = new Set();
+  for (const anchor of rendered.querySelectorAll("[id]")) {
+    ids.add(anchor.id);
+    anchor.id = `final-${anchor.id}`;
+  }
+  for (const anchor of rendered.querySelectorAll('a[href^="#"]')) {
+    const original = anchor.getAttribute("href").slice(1);
+    if (ids.has(original)) anchor.setAttribute("href", `#final-${original}`);
+  }
+
+  const sourceFragment = document.createDocumentFragment();
+  const lines = (final.raw.match(/[^\n]*\n|[^\n]+$/g) || []).map((line, index) => {
+    const node = el("span", line, "final-code-line");
+    node.dataset.line = index + 1;
+    sourceFragment.append(node);
+    return node;
+  });
+  source.style.setProperty("--final-line-gutter", `${String(lines.length).length + .5}ch`);
+  source.replaceChildren(sourceFragment);
+  finalPairs = [];
+  for (const anchor of rendered.querySelectorAll("[data-md-line]")) {
+    const row = anchor.matches("tr");
+    const target = row ? anchor : anchor.nextElementSibling;
+    const start = Number(anchor.dataset.mdLine) - 1;
+    const line = lines[start];
+    if (!target || !line) continue;
+    let end = start;
+    if (row) {
+      while (end + 1 < lines.length && lines[end].textContent.trim() !== "</tr>") end++;
+    }
+    const nodes = [target, line];
+    finalPairs.push({ nodes, highlight: end > start ? [target, ...lines.slice(start, end + 1)] : nodes });
+  }
+  rendered.dataset.view = key;
+  finalHighlight = null;
+  finalDriver = 0;
+  finalPanes.forEach(pane => { pane.scrollTop = 0; pane.scrollLeft = 0; });
+  measureFinalScroll();
+}
+
+function openFinalDocument() {
+  finalPicker.value = state.item;
+  renderFinalDocument();
+  $("final-document").scrollIntoView({ block: "start" });
 }
 
 function showSection(index) {
@@ -966,6 +1174,7 @@ function renderRevisionReport() {
     return row;
   }));
   $("changes").hidden = false;
+  $("final-merge-link").hidden = false;
 }
 
 $("metric-download").href = assetUrl("metrics.json");
@@ -1022,6 +1231,16 @@ $("zoom").addEventListener("click", () => {
 });
 $("raw-mode").addEventListener("click", () => { state.raw = true; markdownView(activePage()); focusIssue(false); });
 $("render-mode").addEventListener("click", () => { state.raw = false; markdownView(activePage()); focusIssue(false); });
+finalPicker.replaceChildren(...data.items.map(item => new Option(
+  item.id === "sap" ? "SAP 系统物料编码及描述规则" : item.title, item.id)));
+finalPicker.value = data.items.some(item => item.id === "sap") ? "sap" : data.default;
+finalPicker.addEventListener("change", renderFinalDocument);
+finalPanes.forEach((pane, index) => pane.addEventListener("scroll", () => {
+  // Ignore events triggered by moving the other pane or scrolling horizontally.
+  if (pane.scrollTop === finalTops[index]) return;
+  finalDriver = index;
+  syncFinalScroll();
+}, { passive: true }));
 if (revisionAvailable) renderRevisionReport();
 renderTiming();
 refresh(true);

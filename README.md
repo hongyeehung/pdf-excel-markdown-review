@@ -6,6 +6,12 @@
 
 下载 `index.html` 后用浏览器离线打开。演示包含 141 页 PDF 和 2 个 Excel 工作表，支持逐页查看全部分区、按区块查看 Markdown、切换三种解析方法和定位原有 9 组错例。 [下载最新版 HTML](https://github.com/hongyeehung/pdf-excel-markdown-review/releases/latest/download/index.html)
 
+## 12 月 16 日整份 Markdown 对照
+
+- 五份样本均可预览并下载整份 Markdown。对照区位于转换流程说明之前，默认展示 SAP，可切换文件。左侧渲染，右侧源码，两侧随段落、图片及表格行同步滚动。高亮位于栏标题下方，查看长表时可保留上下文。
+- 整份导出按正文位置和标题边界合并续行，并沿已识别的续表关系拼接表格。上一页的合并格延续到下一页时，延长原格的行跨度。第 12 页开头两列接回第 9 页的「墨盒-40」和「半成品-2」。
+- SAP 第 2–23 页拼成一张 563 行的表。该表 1,741 个单元格的文字、行列位置及合并范围与参考答案一致。逐页视图继续提供区块和错误回查。
+
 ## 扫描正文合并与表格归属
 
 - 扫描页将同栏连续的 OCR 行合成段落。画册第 2 页由 34 个文字区合为 19 个，JSON 保留原始行的文字和位置。
@@ -31,9 +37,9 @@ python3 -m docparse input.pdf -o output/my-pdf
 python3 -m docparse input.xlsx -o output/my-workbook
 ```
 
-每次转换输出 `document.md`、`document.json` 以及按需生成的 `media/`。只读取原生文字和结构时加 `--no-ocr`，处理英语文档可加 `--ocr-languages eng`。
+每次转换输出逐页的 `document.md`、按整份文件组织的 `document.final.md`、`document.json` 以及按需生成的 `media/`。只读取原生文字和结构时加 `--no-ocr`，处理英语文档可加 `--ocr-languages eng`。
 
 ## 代码目录
 
 - `docparse/` 是解析与导出代码。
-- `review/` 是 HTML 展示的页面、样式、交互和打包代码。使用 `review/build.py` 从原始样本及 benchmark 输出重建演示时，需要 `openpyxl`、Node.js 和 Marked，并通过 `REVIEW_MARKED_MODULE` 指定 Marked 的 ES module 文件位置。
+- `review/` 是 HTML 展示的页面、样式、交互和打包代码。重建演示需要工作区中的原始样本和 benchmark 输出。安装 `requirements-dev.txt` 和 Node.js 20 或更新版本后，运行 `npm ci --prefix review`，再运行 `python3 -m review.build --standalone output/index.html`。已有 Marked 安装可用 `REVIEW_MARKED_MODULE` 指定其 ES 模块文件。

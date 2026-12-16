@@ -128,6 +128,7 @@ class Document:
             json.dumps(graph, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
         (directory / "document.md").write_text(markdown(self), encoding="utf-8")
+        (directory / "document.final.md").write_text(markdown(self, final=True), encoding="utf-8")
 
 
 def _html_text(text):
@@ -144,8 +145,9 @@ def _html_figure(block):
     return f'<a href="{escape(path)}">{alt}</a>'
 
 
-def _html_table(block, doc, embedded):
-    cells = [doc.nodes[cell_id] for cell_id in block.data["cells"]]
+def _html_table(block, doc, embedded, cells=None):
+    if cells is None:
+        cells = [doc.nodes[cell_id] for cell_id in block.data["cells"]]
     rows, columns = block.data["shape"]
     if rows * columns > 50_000:
         return "\n".join(
@@ -184,7 +186,7 @@ def _html_table(block, doc, embedded):
     return "\n".join(result + ["</table>"])
 
 
-def markdown(doc):
+def markdown(doc, *, final=False, table_views=None):
     result = [f"# {escape(doc.name)}"]
     embedded = {}
     embedded_ids = set()
@@ -201,9 +203,19 @@ def markdown(doc):
             continuation[edge["to"]] = edge["from"]
         elif edge["type"] == Relation.CONTAINS and doc.nodes[edge["from"]].kind == Kind.TABLE:
             attached.add(edge["to"])
-    for section in doc.sections:
-        result.append(f"## {escape(section.text)}")
-        if section.data.get("route") == "page_ocr":
+    if final:
+        from .final_layout import final_sections, joined_table, table_continuations
+
+        if table_views is None:
+            table_views = table_continuations(doc)
+        sections = final_sections(doc, table_views, embedded_ids)
+    else:
+        sections = [(section, [doc.nodes[key] for key in section.data["reading_order"]])
+                    for section in doc.sections]
+    for section, blocks in sections:
+        if not final or section.kind == Kind.SHEET:
+            result.append(f"## {escape(section.text)}")
+        if not final and section.data.get("route") == "page_ocr":
             page_blocks = [doc.nodes[key] for key in section.data["reading_order"]]
             lines = [line for block in page_blocks if block.data.get("method") == "page_ocr"
                      for line in block.data.get("ocr_lines", (block.data,))]
@@ -220,14 +232,18 @@ def markdown(doc):
                 result.append("> " + " ".join(feedback))
             if scan := section.data.get("scan_reference"):
                 result.append(f'<a href="{escape(scan)}">查看原始扫描页</a>')
-        for block_id in section.data["reading_order"]:
-            block = doc.nodes[block_id]
+        if final and not blocks and (scan := section.data.get("scan_reference")):
+            result.append(f'<a href="{escape(scan)}">查看原始扫描页 {escape(section.text)}</a>')
+        for block in blocks:
             if block.kind in {Kind.HEADER, Kind.FOOTER} or block.id in embedded_ids:
                 continue
             result.append(f'<a id="{escape(block.id)}"></a>')
             if block.kind == Kind.TABLE:
-                previous = continuation.get(block.id)
-                if previous:
+                if final and table_views.get(block.id, {}).get("nextTable"):
+                    stitched, cells = joined_table(doc, block, table_views)
+                    result.append(_html_table(stitched, doc, embedded, cells))
+                    continue
+                if not final and (previous := continuation.get(block.id)):
                     previous_page = doc.nodes[previous].source["page"]
                     result.append(f"[续接第 {previous_page} 页](#{previous})")
                 result.append(_html_table(block, doc, embedded))
