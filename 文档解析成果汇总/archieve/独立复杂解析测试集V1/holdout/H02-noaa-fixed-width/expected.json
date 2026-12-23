@@ -1,0 +1,100 @@
+{
+  "labels": "reviewed_source_structure",
+  "source": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "scope": "original whole text, with selected fixed-width segments and all numbered headings",
+  "physical_lines": 644,
+  "headings": [
+    {
+      "line": 24,
+      "text": "I. DOWNLOAD QUICK START"
+    },
+    {
+      "line": 54,
+      "text": "II. CONTENTS OF ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily"
+    },
+    {
+      "line": 103,
+      "text": "III. FORMAT OF DATA FILES (\".dly\" FILES)"
+    },
+    {
+      "line": 443,
+      "text": "IV. FORMAT OF \"ghcnd-stations.txt\""
+    },
+    {
+      "line": 537,
+      "text": "V. FORMAT OF \"ghcnd-countries.txt\""
+    },
+    {
+      "line": 557,
+      "text": "VI. FORMAT OF \"ghcnd-states.txt\""
+    },
+    {
+      "line": 576,
+      "text": "VII. FORMAT OF \"ghcnd-inventory.txt\""
+    },
+    {
+      "line": 606,
+      "text": "VIII. FORMAT OF \"mingle-list.txt\""
+    },
+    {
+      "line": 623,
+      "text": "IX.  REFERENCES"
+    }
+  ],
+  "fixed_width_ranges": [
+    [
+      112,
+      134
+    ],
+    [
+      445,
+      457
+    ],
+    [
+      539,
+      544
+    ],
+    [
+      559,
+      564
+    ],
+    [
+      578,
+      587
+    ],
+    [
+      608,
+      620
+    ]
+  ],
+  "field_anchors": [
+    {
+      "line": 115,
+      "field": "ID",
+      "columns": "1-11",
+      "type": "Character"
+    },
+    {
+      "line": 130,
+      "field": "VALUE31",
+      "columns": "262-266",
+      "type": "Integer"
+    },
+    {
+      "line": 455,
+      "field": "HCN/CRN FLAG",
+      "columns": "77-79",
+      "type": "Character"
+    },
+    {
+      "line": 585,
+      "field": "FIRSTYEAR",
+      "columns": "37-40",
+      "type": "Integer"
+    }
+  ],
+  "key_rules": [
+    "preserve padding in fixed-width blocks",
+    "do not replace placeholder dot rows with data"
+  ]
+}

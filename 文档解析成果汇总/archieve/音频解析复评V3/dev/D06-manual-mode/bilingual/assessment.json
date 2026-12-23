@@ -1,0 +1,192 @@
+{
+  "metrics": [
+    {
+      "label": "中英混读 MER（原始）",
+      "value": 0.4791666666666667,
+      "num": 23,
+      "den": 48,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "中英混读 MER（数字归一）",
+      "value": 0.17142857142857143,
+      "num": 6,
+      "den": 35,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "数字值 F1",
+      "value": 1.0,
+      "num": 10,
+      "den": 10,
+      "unit": "%",
+      "detail": "按片段核对小数、正负号、前导零及字母编号",
+      "matched": 5,
+      "predicted": 5,
+      "expected": 5
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · A",
+      "expected": "切换到 manual mode，记录 Q 零四二，读数负一点七五米。",
+      "actual": "切换到Manual Mode,记录Q042, 读数-1.75米。",
+      "loc": {
+        "time": [
+          0.5,
+          6.5890625
+        ],
+        "speaker": "A"
+      },
+      "kind": "数字写法",
+      "node": "speech-1",
+      "raw_actual": "切换到Manual Mode,记录Q042, 读数-1.75米。",
+      "normalized_expected": "切换到 manual mode,记录 Q042,读数-1.75米。"
+    },
+    {
+      "title": "转写 · A",
+      "expected": "Stage two 的 alarm code 是 K 零零九，复核正零点六。",
+      "actual": "Stage 2的Alarm Code是 K009, 符合+0.6",
+      "loc": {
+        "time": [
+          7.5890625,
+          12.61075
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": "speech-2",
+      "raw_actual": "Stage 2的Alarm Code是 K009, 符合正 0.6",
+      "normalized_expected": "Stage 2 的 alarm code 是 K009,复核+0.6。"
+    },
+    {
+      "title": "转写 · A",
+      "expected": "主屏显示 offline，等 status light 变绿再提交。",
+      "actual": "诸平显示 offline,等 status light 辨率再提交。",
+      "loc": {
+        "time": [
+          13.61075,
+          17.98225
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": "speech-3",
+      "raw_actual": "诸平显示 offline,等 status light 辨率再提交。",
+      "normalized_expected": "主屏显示 offline,等 status light 变绿再提交。"
+    }
+  ],
+  "regions": [
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          0.488,
+          6.712
+        ],
+        "speaker": "S1"
+      },
+      "text": "切换到Manual Mode,记录Q042, 读数-1.75米。"
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          7.624,
+          12.728
+        ],
+        "speaker": "S1"
+      },
+      "text": "Stage 2的Alarm Code是 K009, 符合+0.6"
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          13.544,
+          18.104
+        ],
+        "speaker": "S1"
+      },
+      "text": "诸平显示 offline,等 status light 辨率再提交。"
+    },
+    {
+      "id": "activity-1",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.4697187542915344,
+          6.679718971252441
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-2",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          7.675343990325928,
+          12.687219619750977
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-3",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          13.564719200134277,
+          18.01972007751465
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    }
+  ],
+  "source_view": {
+    "reference_segments": [
+      {
+        "loc": {
+          "time": [
+            0.5,
+            6.5890625
+          ],
+          "speaker": "A"
+        },
+        "text": "切换到 manual mode，记录 Q 零四二，读数负一点七五米。"
+      },
+      {
+        "loc": {
+          "time": [
+            7.5890625,
+            12.61075
+          ],
+          "speaker": "A"
+        },
+        "text": "Stage two 的 alarm code 是 K 零零九，复核正零点六。"
+      },
+      {
+        "loc": {
+          "time": [
+            13.61075,
+            17.98225
+          ],
+          "speaker": "A"
+        },
+        "text": "主屏显示 offline，等 status light 变绿再提交。"
+      }
+    ],
+    "overlap": []
+  },
+  "seconds": 16.142,
+  "warnings": []
+}

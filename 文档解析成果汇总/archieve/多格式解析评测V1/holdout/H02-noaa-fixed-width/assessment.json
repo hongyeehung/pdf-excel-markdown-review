@@ -1,0 +1,1809 @@
+{
+  "source": "ghcn-daily-readme.txt",
+  "sections": 1,
+  "nodes": {
+    "document": 1,
+    "paragraph": 22,
+    "code": 69,
+    "heading": 9
+  },
+  "relations": {
+    "contains": 100,
+    "precedes": 99
+  },
+  "warnings": 0,
+  "seconds": 0.009,
+  "metrics": [
+    {
+      "label": "标注区块命中率",
+      "value": 0.9333333333333333,
+      "num": 14,
+      "den": 15,
+      "unit": "%",
+      "detail": "只计 GT 已标注区间，类型与起止行均需一致"
+    },
+    {
+      "label": "标注文字行保真",
+      "value": 1.0,
+      "num": 80,
+      "den": 80,
+      "unit": "%",
+      "detail": "精确保留空格、符号和 Unicode"
+    }
+  ],
+  "issues": [
+    {
+      "title": "verbatim · 第 608–620 行",
+      "expected": "--------------------------------------------------------------------------------\nVariable                                  Column(s)   Type\n--------------------------------------------------------------------------------\nGHCN-Daily Identifier (ID)                      1-11       Character\nNo of sources assoc. with the station (N)       13-14      Integer\nSource Code of lowest ranking source            16         Character\nSource Idenfier of lowest ranking source        18-28      Character\nSource Code of next lowest ranking source       30         Character\nSource Identifier of next lowest ranking source 32-42\n.\n.\n.\nUp to Nth (highest ranking) source code and source identifier'",
+      "actual": "--------------------------------------------------------------------------------\nVariable                                  Column(s)   Type\n--------------------------------------------------------------------------------\nGHCN-Daily Identifier (ID)                      1-11       Character\nNo of sources assoc. with the station (N)       13-14      Integer\nSource Code of lowest ranking source            16         Character\nSource Idenfier of lowest ranking source        18-28      Character\nSource Code of next lowest ranking source       30         Character\nSource Identifier of next lowest ranking source 32-42\n.\n.\n.\nUp to Nth (highest ranking) source code and source identifier'\n[See section III for a definition of source codes]",
+      "loc": {
+        "lines": [
+          608,
+          620
+        ]
+      },
+      "kind": "区块边界或类型",
+      "node": "lines-608-621"
+    }
+  ],
+  "source_view": {
+    "lines": [
+      "README FILE FOR DAILY GLOBAL HISTORICAL CLIMATOLOGY NETWORK (GHCN-DAILY) ",
+      "Version 3.35",
+      "",
+      "--------------------------------------------------------------------------------",
+      "How to cite:",
+      "",
+      "Note that the GHCN-Daily dataset itself now has a DOI (Digital Object Identifier)",
+      "so it may be relevant to cite both the methods/overview journal article as well ",
+      "as the specific version of the dataset used.",
+      "",
+      "The journal article describing GHCN-Daily is:",
+      "Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview ",
+      "of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric ",
+      "and Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1.",
+      "",
+      "To acknowledge the specific version of the dataset used, please cite:",
+      "Menne, M.J., I. Durre, B. Korzeniewski, S. McNeill, K. Thomas, X. Yin, S. Anthony, R. Ray, ",
+      "R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - ",
+      "Daily (GHCN-Daily), Version 3. [indicate subset used following decimal, ",
+      "e.g. Version 3.12]. ",
+      "NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].",
+      "--------------------------------------------------------------------------------",
+      "",
+      "I. DOWNLOAD QUICK START",
+      "",
+      "Start by downloading \"ghcnd-stations.txt,\" which has metadata for all stations.",
+      "",
+      "Then download one of the following TAR files:",
+      "",
+      "  - \"ghcnd-all.tar.gz\" if you want all of GHCN-Daily, OR",
+      "  - \"ghcnd-gsn.tar.gz\" if you only want the GCOS Surface Network (GSN), OR",
+      "  - \"ghcnd-hcn.tar.gz\" if you only want the U.S. Historical Climatology Network ",
+      "    (U.S. HCN).",
+      "",
+      "Then uncompress and untar the contents of the tar file, ",
+      "e.g., by using the following Linux command:",
+      "",
+      "tar xzvf ghcnd_xxx.tar.gz",
+      "",
+      "Where \"xxx\" stands for \"all\", \"hcn\", or \"gsn\" as applicable. The files will be ",
+      "extracted into a subdirectory under the directory where the command is issued.",
+      "",
+      "ALTERNATIVELY, if you only need data for one station:",
+      "",
+      "  - Find the station's name in \"ghcnd-stations.txt\" and note its station",
+      "    identification code (e.g., PHOENIX AP (Airport) is \"USW00023183\"); and",
+      "  - Download the data file (i.e., \".dly\" file) that corresponds to this code",
+      "    (e.g., \"USW00023183.dly\" has the data for PHOENIX AP).  ",
+      "    Note that the \".dly\" file is located in the \"all\" subdirectory.",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "II. CONTENTS OF ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily",
+      "",
+      "all:                  Directory with \".dly\" files for all of GHCN-Daily",
+      "gsn:                  Directory with \".dly\" files for the GCOS Surface Network ",
+      "                      (GSN)",
+      "hcn:                  Directory with \".dly\" files for U.S. HCN",
+      "by_year:              Directory with GHCN Daily files parsed into yearly",
+      "                      subsets with observation times where available.  See the",
+      "\t\t      /by_year/readme.txt and ",
+      "\t\t      /by_year/ghcn-daily-by_year-format.rtf ",
+      "\t\t      files for further details",
+      "by_station:           Directory of GHCN daily station data in period of record",
+      "                      comma separate (csv) files.  See readme-by_station.txt",
+      "                      for additional details",
+      "grid:\t              Directory with the GHCN-Daily gridded dataset known ",
+      "                      as HadGHCND",
+      "papers:\t\t      Directory with pdf versions of journal articles relevant ",
+      "                      to the GHCN-Daily dataset",
+      "figures:\t      Directory containing figures that summarize the inventory ",
+      "                      and processing of GHCN-Daily station records",
+      "superghcnd:\t      Directory containing a comma delimited format of GHCN-Daily",
+      "                      with station metadata integrated into the data.  Two files ",
+      "\t\t      are provided each day.  The superghcnd_full file contains",
+      "\t\t      all GHCN-Daily data in comma delimited format and the ",
+      "\t\t      superghcnd_diff file which contains the differences in",
+      "\t\t      the dataset between two successive update runs.  See",
+      "\t\t      the readme.txt file in the superghcnd directory for more",
+      "\t\t      details.",
+      "",
+      "ghcnd-all.tar.gz:  TAR file of the GZIP-compressed files in the \"all\" directory",
+      "ghcnd-gsn.tar.gz:  TAR file of the GZIP-compressed \"gsn\" directory",
+      "ghcnd-hcn.tar.gz:  TAR file of the GZIP-compressed \"hcn\" directory",
+      "",
+      "ghcnd-countries.txt:  List of country codes (FIPS) and names",
+      "ghcnd-inventory.txt:  File listing the periods of record for each station and ",
+      "                      element",
+      "ghcnd-stations.txt:   List of stations and their metadata (e.g., coordinates)",
+      "ghcnd-states.txt:     List of U.S. state and Canadian Province codes ",
+      "                      used in ghcnd-stations.txt",
+      "ghcnd-version.txt:    File that specifies the current version of GHCN Daily",
+      "mingle-list.txt:      File that provides a list of each source and source identifiers",
+      "  \t              associated with each GHCN-Daily station.",
+      "",
+      "readme.txt:           This file",
+      "status.txt:           Notes on the current status of GHCN-Daily",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "III. FORMAT OF DATA FILES (\".dly\" FILES)",
+      "",
+      "Each \".dly\" file contains data for one station.  The name of the file",
+      "corresponds to a station's identification code.  For example, \"USC00026481.dly\"",
+      "contains the data for the station with the identification code USC00026481).",
+      "",
+      "Each record in a file contains one month of daily data.  The variables on each",
+      "line include the following:",
+      "",
+      "------------------------------",
+      "Variable   Columns   Type",
+      "------------------------------",
+      "ID            1-11   Character",
+      "YEAR         12-15   Integer",
+      "MONTH        16-17   Integer",
+      "ELEMENT      18-21   Character",
+      "VALUE1       22-26   Integer",
+      "MFLAG1       27-27   Character",
+      "QFLAG1       28-28   Character",
+      "SFLAG1       29-29   Character",
+      "VALUE2       30-34   Integer",
+      "MFLAG2       35-35   Character",
+      "QFLAG2       36-36   Character",
+      "SFLAG2       37-37   Character",
+      "  .           .          .",
+      "  .           .          .",
+      "  .           .          .",
+      "VALUE31    262-266   Integer",
+      "MFLAG31    267-267   Character",
+      "QFLAG31    268-268   Character",
+      "SFLAG31    269-269   Character",
+      "------------------------------",
+      "",
+      "These variables have the following definitions:",
+      "",
+      "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"",
+      "           for a complete list of stations and their metadata.",
+      "YEAR       is the year of the record.",
+      "",
+      "MONTH      is the month of the record.",
+      "",
+      "ELEMENT    is the element type.   There are five core elements as well as a number",
+      "           of addition elements.  ",
+      "\t   ",
+      "\t   The five core elements are:",
+      "",
+      "           PRCP = Precipitation (tenths of mm)",
+      "   \t   SNOW = Snowfall (mm)",
+      "\t   SNWD = Snow depth (mm)",
+      "           TMAX = Maximum temperature (tenths of degrees C)",
+      "           TMIN = Minimum temperature (tenths of degrees C)",
+      "\t   ",
+      "\t   The other elements are:",
+      "\t   ",
+      "\t   ACMC = Average cloudiness midnight to midnight from 30-second ",
+      "\t          ceilometer data (percent)",
+      "\t   ACMH = Average cloudiness midnight to midnight from ",
+      "\t          manual observations (percent)",
+      "           ACSC = Average cloudiness sunrise to sunset from 30-second ",
+      "\t          ceilometer data (percent)",
+      "\t   ACSH = Average cloudiness sunrise to sunset from manual ",
+      "\t          observations (percent)",
+      "           ADPT = Average Dew Point Temperature for the day (tenths of degrees C)",
+      "           ASLP = Average Sea Level Pressure for the day (hPa * 10)",
+      "           ASTP = Average Station Level Pressure for the day (hPa * 10)",
+      "           AWBT = Average Wet Bulb Temperature for the day (tenths of degrees C)",
+      "           AWDR = Average daily wind direction (degrees)",
+      "\t   AWND = Average daily wind speed (tenths of meters per second)",
+      "\t   DAEV = Number of days included in the multiday evaporation",
+      "\t          total (MDEV)",
+      "\t   DAPR = Number of days included in the multiday precipiation ",
+      "\t          total (MDPR)",
+      "           DASF = Number of days included in the multiday snowfall ",
+      "\t          total (MDSF)\t\t  ",
+      "\t   DATN = Number of days included in the multiday minimum temperature ",
+      "\t         (MDTN)",
+      "\t   DATX = Number of days included in the multiday maximum temperature ",
+      "\t          (MDTX)",
+      "           DAWM = Number of days included in the multiday wind movement",
+      "\t          (MDWM)",
+      "\t   DWPR = Number of days with non-zero precipitation included in ",
+      "\t          multiday precipitation total (MDPR)",
+      "\t   EVAP = Evaporation of water from evaporation pan (tenths of mm)",
+      "\t   FMTM = Time of fastest mile or fastest 1-minute wind ",
+      "\t          (hours and minutes, i.e., HHMM)",
+      "\t   FRGB = Base of frozen ground layer (cm)",
+      "\t   FRGT = Top of frozen ground layer (cm)",
+      "\t   FRTH = Thickness of frozen ground layer (cm)",
+      "\t   GAHT = Difference between river and gauge height (cm)",
+      "\t   MDEV = Multiday evaporation total (tenths of mm; use with DAEV)",
+      "\t   MDPR = Multiday precipitation total (tenths of mm; use with DAPR and ",
+      "\t          DWPR, if available)",
+      "\t   MDSF = Multiday snowfall total ",
+      "\t   MDTN = Multiday minimum temperature (tenths of degrees C; use with ",
+      "\t          DATN)",
+      "\t   MDTX = Multiday maximum temperature (tenths of degress C; use with ",
+      "\t          DATX)",
+      "\t   MDWM = Multiday wind movement (km)",
+      "           MNPN = Daily minimum temperature of water in an evaporation pan ",
+      "\t         (tenths of degrees C)",
+      "           MXPN = Daily maximum temperature of water in an evaporation pan ",
+      "\t         (tenths of degrees C)",
+      "\t   PGTM = Peak gust time (hours and minutes, i.e., HHMM)",
+      "\t   PSUN = Daily percent of possible sunshine (percent)",
+      "           RHAV = Average relative humidity for the day (percent)",
+      "           RHMN = Minimum relative humidity for the day (percent)",
+      "           RHMX = Maximum relative humidity for the day (percent)",
+      "\t   SN*# = Minimum soil temperature (tenths of degrees C)",
+      "\t          where * corresponds to a code",
+      "\t          for ground cover and # corresponds to a code for soil ",
+      "\t\t  depth.  ",
+      "\t\t  ",
+      "\t\t  Ground cover codes include the following:",
+      "\t\t  0 = unknown",
+      "\t\t  1 = grass",
+      "\t\t  2 = fallow",
+      "\t\t  3 = bare ground",
+      "\t\t  4 = brome grass",
+      "\t\t  5 = sod",
+      "\t\t  6 = straw multch",
+      "\t\t  7 = grass muck",
+      "\t\t  8 = bare muck",
+      "\t\t  ",
+      "\t\t  Depth codes include the following:",
+      "\t\t  1 = 5 cm",
+      "\t\t  2 = 10 cm",
+      "\t\t  3 = 20 cm",
+      "\t\t  4 = 50 cm",
+      "\t\t  5 = 100 cm",
+      "\t\t  6 = 150 cm",
+      "\t\t  7 = 180 cm",
+      "\t\t  ",
+      "\t   SX*# = Maximum soil temperature (tenths of degrees C) ",
+      "\t          where * corresponds to a code for ground cover ",
+      "\t\t  and # corresponds to a code for soil depth. ",
+      "\t\t  See SN*# for ground cover and depth codes.",
+      "           TAXN = Average daily temperature computed as ",
+      "                  (TMAX+TMIN)/2.0 (tenths of degrees C) ",
+      "           TAVG = Average daily temperature (tenths of degrees C)",
+      "\t          [Note that TAVG from source 'S' corresponds",
+      "\t\t   to an average of hourly readings for the period",
+      "\t\t   ending at 2400 UTC rather than local midnight or other",
+      "                   Local Standard Time according to a specific ",
+      "                   Met Service's protocol]",
+      "                  [For sources other than 'S' TAVG is computed in a ",
+      "                   variety of ways including",
+      "                   traditional fixed hours of the day whereas TAXN",
+      "                  is solely computed as (TMAX+TMIN)/2.0]",
+      "           THIC = Thickness of ice on water (tenths of mm)\t",
+      " \t   TOBS = Temperature at the time of observation (tenths of degrees C)",
+      "\t   TSUN = Daily total sunshine (minutes)",
+      "\t   WDF1 = Direction of fastest 1-minute wind (degrees)",
+      "\t   WDF2 = Direction of fastest 2-minute wind (degrees)",
+      "\t   WDF5 = Direction of fastest 5-second wind (degrees)",
+      "\t   WDFG = Direction of peak wind gust (degrees)",
+      "\t   WDFI = Direction of highest instantaneous wind (degrees)",
+      "\t   WDFM = Fastest mile wind direction (degrees)",
+      "           WDMV = 24-hour wind movement (km)\t   ",
+      "           WESD = Water equivalent of snow on the ground (tenths of mm)",
+      "\t   WESF = Water equivalent of snowfall (tenths of mm)",
+      "\t   WSF1 = Fastest 1-minute wind speed (tenths of meters per second)",
+      "\t   WSF2 = Fastest 2-minute wind speed (tenths of meters per second)",
+      "\t   WSF5 = Fastest 5-second wind speed (tenths of meters per second)",
+      "\t   WSFG = Peak gust wind speed (tenths of meters per second)",
+      "\t   WSFI = Highest instantaneous wind speed (tenths of meters per second)",
+      "\t   WSFM = Fastest mile wind speed (tenths of meters per second)",
+      "\t   WT** = Weather Type where ** has one of the following values:",
+      "\t   ",
+      "                  01 = Fog, ice fog, or freezing fog (may include heavy fog)",
+      "                  02 = Heavy fog or heaving freezing fog (not always ",
+      "\t\t       distinquished from fog)",
+      "                  03 = Thunder",
+      "                  04 = Ice pellets, sleet, snow pellets, or small hail ",
+      "                  05 = Hail (may include small hail)",
+      "                  06 = Glaze or rime ",
+      "                  07 = Dust, volcanic ash, blowing dust, blowing sand, or ",
+      "\t\t       blowing obstruction",
+      "                  08 = Smoke or haze ",
+      "                  09 = Blowing or drifting snow",
+      "                  10 = Tornado, waterspout, or funnel cloud ",
+      "                  11 = High or damaging winds",
+      "                  12 = Blowing spray",
+      "                  13 = Mist",
+      "                  14 = Drizzle",
+      "                  15 = Freezing drizzle ",
+      "                  16 = Rain (may include freezing rain, drizzle, and",
+      "\t\t       freezing drizzle) ",
+      "                  17 = Freezing rain ",
+      "                  18 = Snow, snow pellets, snow grains, or ice crystals",
+      "                  19 = Unknown source of precipitation ",
+      "                  21 = Ground fog ",
+      "                  22 = Ice fog or freezing fog",
+      "\t\t  ",
+      "            WV** = Weather in the Vicinity where ** has one of the following ",
+      "\t           values:",
+      "\t\t   ",
+      "\t\t   01 = Fog, ice fog, or freezing fog (may include heavy fog)",
+      "\t\t   03 = Thunder",
+      "\t\t   07 = Ash, dust, sand, or other blowing obstruction",
+      "\t\t   18 = Snow or ice crystals",
+      "\t\t   20 = Rain or snow shower",
+      "\t\t   ",
+      "VALUE1     is the value on the first day of the month (missing = -9999).",
+      "",
+      "MFLAG1     is the measurement flag for the first day of the month.  There are",
+      "           ten possible values:",
+      "",
+      "           Blank = no measurement information applicable",
+      "           A     = precipitation total from one report of 6-hour precipitation amount",
+      "           B     = precipitation total summed from two 12-hour totals",
+      "           C     = precipitation total summed from 3 reports of 6-hour precipitation amount",
+      "           D     = precipitation total summed from four six-hour totals",
+      "           E     = precipitation total from 1 report of 12-hour precipitation amount",
+      "           F     = precipitation total from the summation of 2 reports of 12-hour totals",
+      "           G     = precipitation from 1 report of 24-hour precipitation amount",
+      "\t   H     = for TMAX/TMIN/TAVG represents highest or lowest hourly temperature (TMAX or TMIN) ",
+      "\t           or the average of hourly values (TAVG)",
+      "                   for PRCP Station reported '0' as the amount for the day (eg, from hourly, 6-hourly ",
+      "                   reports, etc.) or the amount could not be calculated, but at least one occurrence ",
+      "                   of precipitation was noted in the present weather observations. This could indicate ",
+      "                   that a trace occurred (or more if the value is missing).",
+      "           I     = Station did not report any precipitation data for the day and did not report any ",
+      "                   occurrences of precipitation in its present weather observations",
+      "\t   K     = converted from knots ",
+      "\t   L     = temperature appears to be lagged with respect to reported",
+      "\t           hour of observation ",
+      "           O     = converted from oktas ",
+      "\t   P     = identified as \"missing presumed zero\" in DSI 3200 and 3206",
+      "           T     = trace of precipitation, snowfall, or snow depth",
+      "\t   W     = converted from 16-point WBAN code (for wind direction)",
+      "",
+      "QFLAG1     is the quality flag for the first day of the month.  There are ",
+      "           fourteen possible values:",
+      "",
+      "           Blank = did not fail any quality assurance check",
+      "           D     = failed duplicate check",
+      "           G     = failed gap check",
+      "           I     = failed internal consistency check",
+      "           K     = failed streak/frequent-value check",
+      "\t   L     = failed check on length of multiday period ",
+      "           M     = failed megaconsistency check",
+      "           N     = failed naught check",
+      "           O     = failed climatological outlier check",
+      "           R     = failed lagged range check",
+      "           S     = failed spatial consistency check",
+      "           T     = failed temporal consistency check",
+      "           W     = temperature too warm for snow",
+      "           X     = failed bounds check",
+      "\t   Z     = flagged as a result of an official Datzilla ",
+      "\t           investigation",
+      "",
+      "SFLAG1     is the source flag for the first day of the month.  There are ",
+      "           thirty possible values (including blank, upper and ",
+      "\t   lower case letters):",
+      "",
+      "           Blank = No source (i.e., data value missing)",
+      "           0     = U.S. Cooperative Summary of the Day (NCDC DSI-3200)",
+      "           1     = CF6 (form F6) daily climate summaries from the U.S.",
+      "                   National Weather Service",
+      "           2     = Synoptic Summary of the Day (SSOD) \"version 2\", the ",
+      "                   successor to GSOD (source 'S')",
+      "           6     = CDMP Cooperative Summary of the Day (NCDC DSI-3206)",
+      "           7     = U.S. Cooperative Summary of the Day -- Transmitted ",
+      "\t           via WxCoder3 (NCDC DSI-3207)",
+      "           A     = U.S. Automated Surface Observing System (ASOS) ",
+      "                   real-time data (since January 1, 2006)",
+      "\t   a     = Australian data from the Australian Bureau of Meteorology",
+      "           B     = U.S. ASOS data for October 2000-December 2005 (NCDC ",
+      "                   DSI-3211)",
+      "\t   b     = Belarus update",
+      "\t   C     = Environment Canada",
+      "\t   D     = Short time delay US National Weather Service CF6 daily ",
+      "\t           summaries provided by the High Plains Regional Climate",
+      "\t\t   Center",
+      "           d     = Short time delay US National Weather Service Daily",
+      "                   Summary Message (DSMs) provided by the High Plains ",
+      "                   Regional Climate Center",
+      "\t   E     = European Climate Assessment and Dataset (Klein Tank ",
+      "\t           et al., 2002)\t   ",
+      "           F     = U.S. Fort data ",
+      "           G     = Official Global Climate Observing System (GCOS) or ",
+      "                   other government-supplied data",
+      "           H     = High Plains Regional Climate Center real-time data",
+      "           I     = International collection (non U.S. data received through",
+      "\t           personal contacts)",
+      "           K     = U.S. Cooperative Summary of the Day data digitized from",
+      "\t           paper observer forms (from 2011 to present)",
+      "           M     = Monthly METAR Extract (additional ASOS data)",
+      "\t   f     = Data provided courtesy of the Fiji Met Service",
+      "           m     = Data from the Mexican National Water Commission (Comision",
+      "\t           National del Agua -- CONAGUA)",
+      "\t   N     = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)",
+      "\t   Q     = Data from several African countries that had been ",
+      "\t           \"quarantined\", that is, withheld from public release",
+      "\t\t   until permission was granted from the respective ",
+      "\t           meteorological services",
+      "           R     = NCEI Reference Network Database (Climate Reference Network",
+      "\t           and Regional Climate Reference Network)",
+      "\t   r     = All-Russian Research Institute of Hydrometeorological ",
+      "\t           Information-World Data Center",
+      "           S     = Global Summary of the Day (NCDC DSI-9618)",
+      "                   NOTE: \"S\" values are derived from hourly synoptic reports",
+      "                   exchanged on the Global Telecommunications System (GTS).",
+      "                   Daily values derived in this fashion may differ significantly",
+      "                   from \"true\" daily data, particularly for precipitation",
+      "                   (i.e., use with caution).",
+      "\t   s     = China Meteorological Administration/National Meteorological Information Center/",
+      "\t           Climatic Data Center (http://cdc.cma.gov.cn)",
+      "           T     = SNOwpack TELemtry (SNOTEL) data obtained from the U.S. ",
+      "\t           Department of Agriculture's Natural Resources Conservation Service",
+      "\t   U     = Remote Automatic Weather Station (RAWS) data obtained",
+      "\t           from the Western Regional Climate Center\t   ",
+      "\t   u     = Ukraine update\t   ",
+      "\t   W     = WBAN/ASOS Summary of the Day from NCDC's Integrated ",
+      "\t           Surface Data (ISD).  ",
+      "           X     = U.S. First-Order Summary of the Day (NCDC DSI-3210)",
+      "\t   Z     = Datzilla official additions or replacements ",
+      "\t   z     = Uzbekistan update",
+      "\t   ",
+      "\t   When data are available for the same time from more than one source,",
+      "\t   the highest priority source is chosen according to the following",
+      "\t   priority order (from highest to lowest):",
+      "\t   Z,R,W,D,d,1,0,6,C,X,K,7,F,B,M,f,m,r,E,z,u,b,s,a,G,Q,I,A,N,T,U,H,2,S",
+      "\t   ",
+      "\t   ",
+      "VALUE2     is the value on the second day of the month",
+      "",
+      "MFLAG2     is the measurement flag for the second day of the month.",
+      "",
+      "QFLAG2     is the quality flag for the second day of the month.",
+      "",
+      "SFLAG2     is the source flag for the second day of the month.",
+      "",
+      "... and so on through the 31st day of the month.  Note: If the month has less ",
+      "than 31 days, then the remaining variables are set to missing (e.g., for April, ",
+      "VALUE31 = -9999, MFLAG31 = blank, QFLAG31 = blank, SFLAG31 = blank).",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "IV. FORMAT OF \"ghcnd-stations.txt\"",
+      "",
+      "------------------------------",
+      "Variable   Columns   Type",
+      "------------------------------",
+      "ID            1-11   Character",
+      "LATITUDE     13-20   Real",
+      "LONGITUDE    22-30   Real",
+      "ELEVATION    32-37   Real",
+      "STATE        39-40   Character",
+      "NAME         42-71   Character",
+      "GSN FLAG     73-75   Character",
+      "HCN/CRN FLAG 77-79   Character",
+      "WMO ID       81-85   Character",
+      "------------------------------",
+      "",
+      "These variables have the following definitions:",
+      "",
+      "ID         is the station identification code.  Note that the first two",
+      "           characters denote the FIPS  country code, the third character ",
+      "           is a network code that identifies the station numbering system ",
+      "           used, and the remaining eight characters contain the actual ",
+      "           station ID. ",
+      "",
+      "           See \"ghcnd-countries.txt\" for a complete list of country codes.",
+      "\t   See \"ghcnd-states.txt\" for a list of state/province/territory codes.",
+      "",
+      "           The network code  has the following five values:",
+      "",
+      "           0 = unspecified (station identified by up to eight ",
+      "\t       alphanumeric characters)",
+      "\t   1 = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)",
+      "\t       based identification number.  To ensure consistency with",
+      "\t       with GHCN Daily, all numbers in the original CoCoRaHS IDs",
+      "\t       have been left-filled to make them all four digits long. ",
+      "\t       In addition, the characters \"-\" and \"_\" have been removed ",
+      "\t       to ensure that the IDs do not exceed 11 characters when ",
+      "\t       preceded by \"US1\". For example, the CoCoRaHS ID ",
+      "\t       \"AZ-MR-156\" becomes \"US1AZMR0156\" in GHCN-Daily",
+      "           C = U.S. Cooperative Network identification number (last six ",
+      "               characters of the GHCN-Daily ID)",
+      "\t   E = Identification number used in the ECA&D non-blended",
+      "\t       dataset",
+      "\t   M = World Meteorological Organization ID (last five",
+      "\t       characters of the GHCN-Daily ID)",
+      "\t   N = Identification number used in data supplied by a ",
+      "\t       National Meteorological or Hydrological Center",
+      "           P = \"Pre-Coop\" (an internal identifier assigned by NCEI for station",
+      "               records collected prior to the establishment of the U.S. Weather",
+      "               Bureau and their management of the U.S. Cooperative (Coop) ",
+      "               Observer Program",
+      "\t   R = U.S. Interagency Remote Automatic Weather Station (RAWS)",
+      "\t       identifier",
+      "\t   S = U.S. Natural Resources Conservation Service SNOwpack",
+      "\t       TELemtry (SNOTEL) station identifier",
+      "           W = WBAN identification number (last five characters of the ",
+      "               GHCN-Daily ID)",
+      "",
+      "LATITUDE   is latitude of the station (in decimal degrees).",
+      "",
+      "LONGITUDE  is the longitude of the station (in decimal degrees).",
+      "",
+      "ELEVATION  is the elevation of the station (in meters, missing = -999.9).",
+      "",
+      "",
+      "STATE      is the U.S. postal code for the state (for U.S. stations only).",
+      "",
+      "NAME       is the name of the station.",
+      "",
+      "GSN FLAG   is a flag that indicates whether the station is part of the GCOS",
+      "           Surface Network (GSN). The flag is assigned by cross-referencing ",
+      "           the number in the WMOID field with the official list of GSN ",
+      "           stations. There are two possible values:",
+      "",
+      "           Blank = non-GSN station or WMO Station number not available",
+      "           GSN   = GSN station ",
+      "",
+      "HCN/      is a flag that indicates whether the station is part of the U.S.",
+      "CRN FLAG  Historical Climatology Network (HCN) or U.S. Climate Refererence",
+      "          Network (CRN).  There are three possible values:",
+      "",
+      "           Blank = Not a member of the U.S. Historical Climatology ",
+      "\t           or U.S. Climate Reference Networks",
+      "           HCN   = U.S. Historical Climatology Network station",
+      "\t   CRN   = U.S. Climate Reference Network or U.S. Regional Climate ",
+      "\t           Network Station",
+      "",
+      "WMO ID     is the World Meteorological Organization (WMO) number for the",
+      "           station.  If the station has no WMO number (or one has not yet ",
+      "\t   been matched to this station), then the field is blank.  ",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "V. FORMAT OF \"ghcnd-countries.txt\"",
+      "",
+      "------------------------------",
+      "Variable   Columns   Type",
+      "------------------------------",
+      "CODE          1-2    Character",
+      "NAME          4-64   Character",
+      "------------------------------",
+      "",
+      "These variables have the following definitions:",
+      "",
+      "CODE       is the FIPS country code of the country where the station is ",
+      "           located (from FIPS Publication 10-4 at ",
+      "           www.cia.gov/cia/publications/factbook/appendix/appendix-d.html).",
+      "",
+      "NAME       is the name of the country.",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "VI. FORMAT OF \"ghcnd-states.txt\"",
+      "",
+      "------------------------------",
+      "Variable   Columns   Type",
+      "------------------------------",
+      "CODE          1-2    Character",
+      "NAME         4-50    Character",
+      "------------------------------",
+      "",
+      "These variables have the following definitions:",
+      "",
+      "CODE       is the POSTAL code of the U.S. state/territory or Canadian ",
+      "           province where the station is located ",
+      "",
+      "NAME       is the name of the state, territory or province.",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "",
+      "VII. FORMAT OF \"ghcnd-inventory.txt\"",
+      "",
+      "------------------------------",
+      "Variable   Columns   Type",
+      "------------------------------",
+      "ID            1-11   Character",
+      "LATITUDE     13-20   Real",
+      "LONGITUDE    22-30   Real",
+      "ELEMENT      32-35   Character",
+      "FIRSTYEAR    37-40   Integer",
+      "LASTYEAR     42-45   Integer",
+      "------------------------------",
+      "",
+      "These variables have the following definitions:",
+      "",
+      "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"",
+      "           for a complete list of stations and their metadata.",
+      "",
+      "LATITUDE   is the latitude of the station (in decimal degrees).",
+      "",
+      "LONGITUDE  is the longitude of the station (in decimal degrees).",
+      "",
+      "ELEMENT    is the element type.  See section III for a definition of elements.",
+      "",
+      "FIRSTYEAR  is the first year of unflagged data for the given element.",
+      "",
+      "LASTYEAR   is the last year of unflagged data for the given element.",
+      "",
+      "--------------------------------------------------------------------------------",
+      "--------------------------------------------------------------------------------",
+      "VIII. FORMAT OF \"mingle-list.txt\"",
+      "",
+      "--------------------------------------------------------------------------------",
+      "Variable                                  Column(s)   Type",
+      "--------------------------------------------------------------------------------",
+      "GHCN-Daily Identifier (ID)                      1-11       Character",
+      "No of sources assoc. with the station (N)       13-14      Integer",
+      "Source Code of lowest ranking source            16         Character",
+      "Source Idenfier of lowest ranking source        18-28      Character",
+      "Source Code of next lowest ranking source       30         Character",
+      "Source Identifier of next lowest ranking source 32-42",
+      ".",
+      ".",
+      ".",
+      "Up to Nth (highest ranking) source code and source identifier'",
+      "[See section III for a definition of source codes]",
+      "",
+      "IX.  REFERENCES",
+      "",
+      "The journal article describing GHCN-Daily is:",
+      "Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview ",
+      "of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric ",
+      "and Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1.",
+      "",
+      "To acknowledge the specific version of the dataset used, please cite:",
+      "Menne, M.J., I. Durre, B. Korzeniewski, S. McNeal, K. Thomas, X. Yin, S. Anthony, R. Ray, ",
+      "R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - ",
+      "Daily (GHCN-Daily), Version 3. [indicate subset used following decimal, ",
+      "e.g. Version 3.12]. ",
+      "NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].",
+      "",
+      "Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface",
+      "air temperature and precipitation series for the European Climate Assessment.",
+      "Int. J. of Climatol., 22, 1441-1453.",
+      "Data and metadata available at http://eca.knmi.nl",
+      "",
+      "",
+      "",
+      "For additional information, please send an e-mail to ncdc.ghcnd@noaa.gov.",
+      ""
+    ],
+    "reference_regions": []
+  },
+  "regions": [
+    {
+      "id": "lines-1-2",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          1,
+          2
+        ]
+      },
+      "text": "README FILE FOR DAILY GLOBAL HISTORICAL CLIMATOLOGY NETWORK (GHCN-DAILY) \nVersion 3.35"
+    },
+    {
+      "id": "lines-4-5",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          4,
+          5
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\nHow to cite:"
+    },
+    {
+      "id": "lines-7-9",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          7,
+          9
+        ]
+      },
+      "text": "Note that the GHCN-Daily dataset itself now has a DOI (Digital Object Identifier)\nso it may be relevant to cite both the methods/overview journal article as well \nas the specific version of the dataset used."
+    },
+    {
+      "id": "lines-11-14",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          11,
+          14
+        ]
+      },
+      "text": "The journal article describing GHCN-Daily is:\nMenne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview \nof the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric \nand Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1."
+    },
+    {
+      "id": "lines-16-22",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          16,
+          22
+        ]
+      },
+      "text": "To acknowledge the specific version of the dataset used, please cite:\nMenne, M.J., I. Durre, B. Korzeniewski, S. McNeill, K. Thomas, X. Yin, S. Anthony, R. Ray, \nR.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - \nDaily (GHCN-Daily), Version 3. [indicate subset used following decimal, \ne.g. Version 3.12]. \nNOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-24-24",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          24,
+          24
+        ]
+      },
+      "text": "I. DOWNLOAD QUICK START"
+    },
+    {
+      "id": "lines-26-26",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          26,
+          26
+        ]
+      },
+      "text": "Start by downloading \"ghcnd-stations.txt,\" which has metadata for all stations."
+    },
+    {
+      "id": "lines-28-28",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          28,
+          28
+        ]
+      },
+      "text": "Then download one of the following TAR files:"
+    },
+    {
+      "id": "lines-30-33",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          30,
+          33
+        ]
+      },
+      "text": "  - \"ghcnd-all.tar.gz\" if you want all of GHCN-Daily, OR\n  - \"ghcnd-gsn.tar.gz\" if you only want the GCOS Surface Network (GSN), OR\n  - \"ghcnd-hcn.tar.gz\" if you only want the U.S. Historical Climatology Network \n    (U.S. HCN)."
+    },
+    {
+      "id": "lines-35-36",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          35,
+          36
+        ]
+      },
+      "text": "Then uncompress and untar the contents of the tar file, \ne.g., by using the following Linux command:"
+    },
+    {
+      "id": "lines-38-38",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          38,
+          38
+        ]
+      },
+      "text": "tar xzvf ghcnd_xxx.tar.gz"
+    },
+    {
+      "id": "lines-40-41",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          40,
+          41
+        ]
+      },
+      "text": "Where \"xxx\" stands for \"all\", \"hcn\", or \"gsn\" as applicable. The files will be \nextracted into a subdirectory under the directory where the command is issued."
+    },
+    {
+      "id": "lines-43-43",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "text": "ALTERNATIVELY, if you only need data for one station:"
+    },
+    {
+      "id": "lines-45-49",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          45,
+          49
+        ]
+      },
+      "text": "  - Find the station's name in \"ghcnd-stations.txt\" and note its station\n    identification code (e.g., PHOENIX AP (Airport) is \"USW00023183\"); and\n  - Download the data file (i.e., \".dly\" file) that corresponds to this code\n    (e.g., \"USW00023183.dly\" has the data for PHOENIX AP).  \n    Note that the \".dly\" file is located in the \"all\" subdirectory."
+    },
+    {
+      "id": "lines-51-52",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          51,
+          52
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-54-54",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          54,
+          54
+        ]
+      },
+      "text": "II. CONTENTS OF ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily"
+    },
+    {
+      "id": "lines-56-81",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          56,
+          81
+        ]
+      },
+      "text": "all:                  Directory with \".dly\" files for all of GHCN-Daily\ngsn:                  Directory with \".dly\" files for the GCOS Surface Network \n                      (GSN)\nhcn:                  Directory with \".dly\" files for U.S. HCN\nby_year:              Directory with GHCN Daily files parsed into yearly\n                      subsets with observation times where available.  See the\n\t\t      /by_year/readme.txt and \n\t\t      /by_year/ghcn-daily-by_year-format.rtf \n\t\t      files for further details\nby_station:           Directory of GHCN daily station data in period of record\n                      comma separate (csv) files.  See readme-by_station.txt\n                      for additional details\ngrid:\t              Directory with the GHCN-Daily gridded dataset known \n                      as HadGHCND\npapers:\t\t      Directory with pdf versions of journal articles relevant \n                      to the GHCN-Daily dataset\nfigures:\t      Directory containing figures that summarize the inventory \n                      and processing of GHCN-Daily station records\nsuperghcnd:\t      Directory containing a comma delimited format of GHCN-Daily\n                      with station metadata integrated into the data.  Two files \n\t\t      are provided each day.  The superghcnd_full file contains\n\t\t      all GHCN-Daily data in comma delimited format and the \n\t\t      superghcnd_diff file which contains the differences in\n\t\t      the dataset between two successive update runs.  See\n\t\t      the readme.txt file in the superghcnd directory for more\n\t\t      details."
+    },
+    {
+      "id": "lines-83-85",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          83,
+          85
+        ]
+      },
+      "text": "ghcnd-all.tar.gz:  TAR file of the GZIP-compressed files in the \"all\" directory\nghcnd-gsn.tar.gz:  TAR file of the GZIP-compressed \"gsn\" directory\nghcnd-hcn.tar.gz:  TAR file of the GZIP-compressed \"hcn\" directory"
+    },
+    {
+      "id": "lines-87-95",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          87,
+          95
+        ]
+      },
+      "text": "ghcnd-countries.txt:  List of country codes (FIPS) and names\nghcnd-inventory.txt:  File listing the periods of record for each station and \n                      element\nghcnd-stations.txt:   List of stations and their metadata (e.g., coordinates)\nghcnd-states.txt:     List of U.S. state and Canadian Province codes \n                      used in ghcnd-stations.txt\nghcnd-version.txt:    File that specifies the current version of GHCN Daily\nmingle-list.txt:      File that provides a list of each source and source identifiers\n  \t              associated with each GHCN-Daily station."
+    },
+    {
+      "id": "lines-97-98",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          97,
+          98
+        ]
+      },
+      "text": "readme.txt:           This file\nstatus.txt:           Notes on the current status of GHCN-Daily"
+    },
+    {
+      "id": "lines-100-101",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          100,
+          101
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-103-103",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "text": "III. FORMAT OF DATA FILES (\".dly\" FILES)"
+    },
+    {
+      "id": "lines-105-107",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          105,
+          107
+        ]
+      },
+      "text": "Each \".dly\" file contains data for one station.  The name of the file\ncorresponds to a station's identification code.  For example, \"USC00026481.dly\"\ncontains the data for the station with the identification code USC00026481)."
+    },
+    {
+      "id": "lines-109-110",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          109,
+          110
+        ]
+      },
+      "text": "Each record in a file contains one month of daily data.  The variables on each\nline include the following:"
+    },
+    {
+      "id": "lines-112-134",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          112,
+          134
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nYEAR         12-15   Integer\nMONTH        16-17   Integer\nELEMENT      18-21   Character\nVALUE1       22-26   Integer\nMFLAG1       27-27   Character\nQFLAG1       28-28   Character\nSFLAG1       29-29   Character\nVALUE2       30-34   Integer\nMFLAG2       35-35   Character\nQFLAG2       36-36   Character\nSFLAG2       37-37   Character\n  .           .          .\n  .           .          .\n  .           .          .\nVALUE31    262-266   Integer\nMFLAG31    267-267   Character\nQFLAG31    268-268   Character\nSFLAG31    269-269   Character\n------------------------------"
+    },
+    {
+      "id": "lines-136-136",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          136,
+          136
+        ]
+      },
+      "text": "These variables have the following definitions:"
+    },
+    {
+      "id": "lines-138-140",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          138,
+          140
+        ]
+      },
+      "text": "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata.\nYEAR       is the year of the record."
+    },
+    {
+      "id": "lines-142-142",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          142,
+          142
+        ]
+      },
+      "text": "MONTH      is the month of the record."
+    },
+    {
+      "id": "lines-144-145",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          144,
+          145
+        ]
+      },
+      "text": "ELEMENT    is the element type.   There are five core elements as well as a number\n           of addition elements.  "
+    },
+    {
+      "id": "lines-147-147",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          147,
+          147
+        ]
+      },
+      "text": "\t   The five core elements are:"
+    },
+    {
+      "id": "lines-149-153",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          149,
+          153
+        ]
+      },
+      "text": "           PRCP = Precipitation (tenths of mm)\n   \t   SNOW = Snowfall (mm)\n\t   SNWD = Snow depth (mm)\n           TMAX = Maximum temperature (tenths of degrees C)\n           TMIN = Minimum temperature (tenths of degrees C)"
+    },
+    {
+      "id": "lines-155-155",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          155,
+          155
+        ]
+      },
+      "text": "\t   The other elements are:"
+    },
+    {
+      "id": "lines-157-213",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          157,
+          213
+        ]
+      },
+      "text": "\t   ACMC = Average cloudiness midnight to midnight from 30-second \n\t          ceilometer data (percent)\n\t   ACMH = Average cloudiness midnight to midnight from \n\t          manual observations (percent)\n           ACSC = Average cloudiness sunrise to sunset from 30-second \n\t          ceilometer data (percent)\n\t   ACSH = Average cloudiness sunrise to sunset from manual \n\t          observations (percent)\n           ADPT = Average Dew Point Temperature for the day (tenths of degrees C)\n           ASLP = Average Sea Level Pressure for the day (hPa * 10)\n           ASTP = Average Station Level Pressure for the day (hPa * 10)\n           AWBT = Average Wet Bulb Temperature for the day (tenths of degrees C)\n           AWDR = Average daily wind direction (degrees)\n\t   AWND = Average daily wind speed (tenths of meters per second)\n\t   DAEV = Number of days included in the multiday evaporation\n\t          total (MDEV)\n\t   DAPR = Number of days included in the multiday precipiation \n\t          total (MDPR)\n           DASF = Number of days included in the multiday snowfall \n\t          total (MDSF)\t\t  \n\t   DATN = Number of days included in the multiday minimum temperature \n\t         (MDTN)\n\t   DATX = Number of days included in the multiday maximum temperature \n\t          (MDTX)\n           DAWM = Number of days included in the multiday wind movement\n\t          (MDWM)\n\t   DWPR = Number of days with non-zero precipitation included in \n\t          multiday precipitation total (MDPR)\n\t   EVAP = Evaporation of water from evaporation pan (tenths of mm)\n\t   FMTM = Time of fastest mile or fastest 1-minute wind \n\t          (hours and minutes, i.e., HHMM)\n\t   FRGB = Base of frozen ground layer (cm)\n\t   FRGT = Top of frozen ground layer (cm)\n\t   FRTH = Thickness of frozen ground layer (cm)\n\t   GAHT = Difference between river and gauge height (cm)\n\t   MDEV = Multiday evaporation total (tenths of mm; use with DAEV)\n\t   MDPR = Multiday precipitation total (tenths of mm; use with DAPR and \n\t          DWPR, if available)\n\t   MDSF = Multiday snowfall total \n\t   MDTN = Multiday minimum temperature (tenths of degrees C; use with \n\t          DATN)\n\t   MDTX = Multiday maximum temperature (tenths of degress C; use with \n\t          DATX)\n\t   MDWM = Multiday wind movement (km)\n           MNPN = Daily minimum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n           MXPN = Daily maximum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n\t   PGTM = Peak gust time (hours and minutes, i.e., HHMM)\n\t   PSUN = Daily percent of possible sunshine (percent)\n           RHAV = Average relative humidity for the day (percent)\n           RHMN = Minimum relative humidity for the day (percent)\n           RHMX = Maximum relative humidity for the day (percent)\n\t   SN*# = Minimum soil temperature (tenths of degrees C)\n\t          where * corresponds to a code\n\t          for ground cover and # corresponds to a code for soil \n\t\t  depth.  "
+    },
+    {
+      "id": "lines-215-224",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          215,
+          224
+        ]
+      },
+      "text": "\t\t  Ground cover codes include the following:\n\t\t  0 = unknown\n\t\t  1 = grass\n\t\t  2 = fallow\n\t\t  3 = bare ground\n\t\t  4 = brome grass\n\t\t  5 = sod\n\t\t  6 = straw multch\n\t\t  7 = grass muck\n\t\t  8 = bare muck"
+    },
+    {
+      "id": "lines-226-233",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          226,
+          233
+        ]
+      },
+      "text": "\t\t  Depth codes include the following:\n\t\t  1 = 5 cm\n\t\t  2 = 10 cm\n\t\t  3 = 20 cm\n\t\t  4 = 50 cm\n\t\t  5 = 100 cm\n\t\t  6 = 150 cm\n\t\t  7 = 180 cm"
+    },
+    {
+      "id": "lines-235-269",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          235,
+          269
+        ]
+      },
+      "text": "\t   SX*# = Maximum soil temperature (tenths of degrees C) \n\t          where * corresponds to a code for ground cover \n\t\t  and # corresponds to a code for soil depth. \n\t\t  See SN*# for ground cover and depth codes.\n           TAXN = Average daily temperature computed as \n                  (TMAX+TMIN)/2.0 (tenths of degrees C) \n           TAVG = Average daily temperature (tenths of degrees C)\n\t          [Note that TAVG from source 'S' corresponds\n\t\t   to an average of hourly readings for the period\n\t\t   ending at 2400 UTC rather than local midnight or other\n                   Local Standard Time according to a specific \n                   Met Service's protocol]\n                  [For sources other than 'S' TAVG is computed in a \n                   variety of ways including\n                   traditional fixed hours of the day whereas TAXN\n                  is solely computed as (TMAX+TMIN)/2.0]\n           THIC = Thickness of ice on water (tenths of mm)\t\n \t   TOBS = Temperature at the time of observation (tenths of degrees C)\n\t   TSUN = Daily total sunshine (minutes)\n\t   WDF1 = Direction of fastest 1-minute wind (degrees)\n\t   WDF2 = Direction of fastest 2-minute wind (degrees)\n\t   WDF5 = Direction of fastest 5-second wind (degrees)\n\t   WDFG = Direction of peak wind gust (degrees)\n\t   WDFI = Direction of highest instantaneous wind (degrees)\n\t   WDFM = Fastest mile wind direction (degrees)\n           WDMV = 24-hour wind movement (km)\t   \n           WESD = Water equivalent of snow on the ground (tenths of mm)\n\t   WESF = Water equivalent of snowfall (tenths of mm)\n\t   WSF1 = Fastest 1-minute wind speed (tenths of meters per second)\n\t   WSF2 = Fastest 2-minute wind speed (tenths of meters per second)\n\t   WSF5 = Fastest 5-second wind speed (tenths of meters per second)\n\t   WSFG = Peak gust wind speed (tenths of meters per second)\n\t   WSFI = Highest instantaneous wind speed (tenths of meters per second)\n\t   WSFM = Fastest mile wind speed (tenths of meters per second)\n\t   WT** = Weather Type where ** has one of the following values:"
+    },
+    {
+      "id": "lines-271-294",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          271,
+          294
+        ]
+      },
+      "text": "                  01 = Fog, ice fog, or freezing fog (may include heavy fog)\n                  02 = Heavy fog or heaving freezing fog (not always \n\t\t       distinquished from fog)\n                  03 = Thunder\n                  04 = Ice pellets, sleet, snow pellets, or small hail \n                  05 = Hail (may include small hail)\n                  06 = Glaze or rime \n                  07 = Dust, volcanic ash, blowing dust, blowing sand, or \n\t\t       blowing obstruction\n                  08 = Smoke or haze \n                  09 = Blowing or drifting snow\n                  10 = Tornado, waterspout, or funnel cloud \n                  11 = High or damaging winds\n                  12 = Blowing spray\n                  13 = Mist\n                  14 = Drizzle\n                  15 = Freezing drizzle \n                  16 = Rain (may include freezing rain, drizzle, and\n\t\t       freezing drizzle) \n                  17 = Freezing rain \n                  18 = Snow, snow pellets, snow grains, or ice crystals\n                  19 = Unknown source of precipitation \n                  21 = Ground fog \n                  22 = Ice fog or freezing fog"
+    },
+    {
+      "id": "lines-296-297",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          296,
+          297
+        ]
+      },
+      "text": "            WV** = Weather in the Vicinity where ** has one of the following \n\t           values:"
+    },
+    {
+      "id": "lines-299-303",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          299,
+          303
+        ]
+      },
+      "text": "\t\t   01 = Fog, ice fog, or freezing fog (may include heavy fog)\n\t\t   03 = Thunder\n\t\t   07 = Ash, dust, sand, or other blowing obstruction\n\t\t   18 = Snow or ice crystals\n\t\t   20 = Rain or snow shower"
+    },
+    {
+      "id": "lines-305-305",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          305,
+          305
+        ]
+      },
+      "text": "VALUE1     is the value on the first day of the month (missing = -9999)."
+    },
+    {
+      "id": "lines-307-308",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          307,
+          308
+        ]
+      },
+      "text": "MFLAG1     is the measurement flag for the first day of the month.  There are\n           ten possible values:"
+    },
+    {
+      "id": "lines-310-332",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          310,
+          332
+        ]
+      },
+      "text": "           Blank = no measurement information applicable\n           A     = precipitation total from one report of 6-hour precipitation amount\n           B     = precipitation total summed from two 12-hour totals\n           C     = precipitation total summed from 3 reports of 6-hour precipitation amount\n           D     = precipitation total summed from four six-hour totals\n           E     = precipitation total from 1 report of 12-hour precipitation amount\n           F     = precipitation total from the summation of 2 reports of 12-hour totals\n           G     = precipitation from 1 report of 24-hour precipitation amount\n\t   H     = for TMAX/TMIN/TAVG represents highest or lowest hourly temperature (TMAX or TMIN) \n\t           or the average of hourly values (TAVG)\n                   for PRCP Station reported '0' as the amount for the day (eg, from hourly, 6-hourly \n                   reports, etc.) or the amount could not be calculated, but at least one occurrence \n                   of precipitation was noted in the present weather observations. This could indicate \n                   that a trace occurred (or more if the value is missing).\n           I     = Station did not report any precipitation data for the day and did not report any \n                   occurrences of precipitation in its present weather observations\n\t   K     = converted from knots \n\t   L     = temperature appears to be lagged with respect to reported\n\t           hour of observation \n           O     = converted from oktas \n\t   P     = identified as \"missing presumed zero\" in DSI 3200 and 3206\n           T     = trace of precipitation, snowfall, or snow depth\n\t   W     = converted from 16-point WBAN code (for wind direction)"
+    },
+    {
+      "id": "lines-334-335",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          334,
+          335
+        ]
+      },
+      "text": "QFLAG1     is the quality flag for the first day of the month.  There are \n           fourteen possible values:"
+    },
+    {
+      "id": "lines-337-352",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          337,
+          352
+        ]
+      },
+      "text": "           Blank = did not fail any quality assurance check\n           D     = failed duplicate check\n           G     = failed gap check\n           I     = failed internal consistency check\n           K     = failed streak/frequent-value check\n\t   L     = failed check on length of multiday period \n           M     = failed megaconsistency check\n           N     = failed naught check\n           O     = failed climatological outlier check\n           R     = failed lagged range check\n           S     = failed spatial consistency check\n           T     = failed temporal consistency check\n           W     = temperature too warm for snow\n           X     = failed bounds check\n\t   Z     = flagged as a result of an official Datzilla \n\t           investigation"
+    },
+    {
+      "id": "lines-354-356",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          354,
+          356
+        ]
+      },
+      "text": "SFLAG1     is the source flag for the first day of the month.  There are \n           thirty possible values (including blank, upper and \n\t   lower case letters):"
+    },
+    {
+      "id": "lines-358-420",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          358,
+          420
+        ]
+      },
+      "text": "           Blank = No source (i.e., data value missing)\n           0     = U.S. Cooperative Summary of the Day (NCDC DSI-3200)\n           1     = CF6 (form F6) daily climate summaries from the U.S.\n                   National Weather Service\n           2     = Synoptic Summary of the Day (SSOD) \"version 2\", the \n                   successor to GSOD (source 'S')\n           6     = CDMP Cooperative Summary of the Day (NCDC DSI-3206)\n           7     = U.S. Cooperative Summary of the Day -- Transmitted \n\t           via WxCoder3 (NCDC DSI-3207)\n           A     = U.S. Automated Surface Observing System (ASOS) \n                   real-time data (since January 1, 2006)\n\t   a     = Australian data from the Australian Bureau of Meteorology\n           B     = U.S. ASOS data for October 2000-December 2005 (NCDC \n                   DSI-3211)\n\t   b     = Belarus update\n\t   C     = Environment Canada\n\t   D     = Short time delay US National Weather Service CF6 daily \n\t           summaries provided by the High Plains Regional Climate\n\t\t   Center\n           d     = Short time delay US National Weather Service Daily\n                   Summary Message (DSMs) provided by the High Plains \n                   Regional Climate Center\n\t   E     = European Climate Assessment and Dataset (Klein Tank \n\t           et al., 2002)\t   \n           F     = U.S. Fort data \n           G     = Official Global Climate Observing System (GCOS) or \n                   other government-supplied data\n           H     = High Plains Regional Climate Center real-time data\n           I     = International collection (non U.S. data received through\n\t           personal contacts)\n           K     = U.S. Cooperative Summary of the Day data digitized from\n\t           paper observer forms (from 2011 to present)\n           M     = Monthly METAR Extract (additional ASOS data)\n\t   f     = Data provided courtesy of the Fiji Met Service\n           m     = Data from the Mexican National Water Commission (Comision\n\t           National del Agua -- CONAGUA)\n\t   N     = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t   Q     = Data from several African countries that had been \n\t           \"quarantined\", that is, withheld from public release\n\t\t   until permission was granted from the respective \n\t           meteorological services\n           R     = NCEI Reference Network Database (Climate Reference Network\n\t           and Regional Climate Reference Network)\n\t   r     = All-Russian Research Institute of Hydrometeorological \n\t           Information-World Data Center\n           S     = Global Summary of the Day (NCDC DSI-9618)\n                   NOTE: \"S\" values are derived from hourly synoptic reports\n                   exchanged on the Global Telecommunications System (GTS).\n                   Daily values derived in this fashion may differ significantly\n                   from \"true\" daily data, particularly for precipitation\n                   (i.e., use with caution).\n\t   s     = China Meteorological Administration/National Meteorological Information Center/\n\t           Climatic Data Center (http://cdc.cma.gov.cn)\n           T     = SNOwpack TELemtry (SNOTEL) data obtained from the U.S. \n\t           Department of Agriculture's Natural Resources Conservation Service\n\t   U     = Remote Automatic Weather Station (RAWS) data obtained\n\t           from the Western Regional Climate Center\t   \n\t   u     = Ukraine update\t   \n\t   W     = WBAN/ASOS Summary of the Day from NCDC's Integrated \n\t           Surface Data (ISD).  \n           X     = U.S. First-Order Summary of the Day (NCDC DSI-3210)\n\t   Z     = Datzilla official additions or replacements \n\t   z     = Uzbekistan update"
+    },
+    {
+      "id": "lines-422-425",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          422,
+          425
+        ]
+      },
+      "text": "\t   When data are available for the same time from more than one source,\n\t   the highest priority source is chosen according to the following\n\t   priority order (from highest to lowest):\n\t   Z,R,W,D,d,1,0,6,C,X,K,7,F,B,M,f,m,r,E,z,u,b,s,a,G,Q,I,A,N,T,U,H,2,S"
+    },
+    {
+      "id": "lines-428-428",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          428,
+          428
+        ]
+      },
+      "text": "VALUE2     is the value on the second day of the month"
+    },
+    {
+      "id": "lines-430-430",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          430,
+          430
+        ]
+      },
+      "text": "MFLAG2     is the measurement flag for the second day of the month."
+    },
+    {
+      "id": "lines-432-432",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          432,
+          432
+        ]
+      },
+      "text": "QFLAG2     is the quality flag for the second day of the month."
+    },
+    {
+      "id": "lines-434-434",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          434,
+          434
+        ]
+      },
+      "text": "SFLAG2     is the source flag for the second day of the month."
+    },
+    {
+      "id": "lines-436-438",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          436,
+          438
+        ]
+      },
+      "text": "... and so on through the 31st day of the month.  Note: If the month has less \nthan 31 days, then the remaining variables are set to missing (e.g., for April, \nVALUE31 = -9999, MFLAG31 = blank, QFLAG31 = blank, SFLAG31 = blank)."
+    },
+    {
+      "id": "lines-440-441",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          440,
+          441
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-443-443",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          443,
+          443
+        ]
+      },
+      "text": "IV. FORMAT OF \"ghcnd-stations.txt\""
+    },
+    {
+      "id": "lines-445-457",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          445,
+          457
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEVATION    32-37   Real\nSTATE        39-40   Character\nNAME         42-71   Character\nGSN FLAG     73-75   Character\nHCN/CRN FLAG 77-79   Character\nWMO ID       81-85   Character\n------------------------------"
+    },
+    {
+      "id": "lines-459-459",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          459,
+          459
+        ]
+      },
+      "text": "These variables have the following definitions:"
+    },
+    {
+      "id": "lines-461-465",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          461,
+          465
+        ]
+      },
+      "text": "ID         is the station identification code.  Note that the first two\n           characters denote the FIPS  country code, the third character \n           is a network code that identifies the station numbering system \n           used, and the remaining eight characters contain the actual \n           station ID. "
+    },
+    {
+      "id": "lines-467-468",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          467,
+          468
+        ]
+      },
+      "text": "           See \"ghcnd-countries.txt\" for a complete list of country codes.\n\t   See \"ghcnd-states.txt\" for a list of state/province/territory codes."
+    },
+    {
+      "id": "lines-470-470",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          470,
+          470
+        ]
+      },
+      "text": "           The network code  has the following five values:"
+    },
+    {
+      "id": "lines-472-499",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          472,
+          499
+        ]
+      },
+      "text": "           0 = unspecified (station identified by up to eight \n\t       alphanumeric characters)\n\t   1 = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t       based identification number.  To ensure consistency with\n\t       with GHCN Daily, all numbers in the original CoCoRaHS IDs\n\t       have been left-filled to make them all four digits long. \n\t       In addition, the characters \"-\" and \"_\" have been removed \n\t       to ensure that the IDs do not exceed 11 characters when \n\t       preceded by \"US1\". For example, the CoCoRaHS ID \n\t       \"AZ-MR-156\" becomes \"US1AZMR0156\" in GHCN-Daily\n           C = U.S. Cooperative Network identification number (last six \n               characters of the GHCN-Daily ID)\n\t   E = Identification number used in the ECA&D non-blended\n\t       dataset\n\t   M = World Meteorological Organization ID (last five\n\t       characters of the GHCN-Daily ID)\n\t   N = Identification number used in data supplied by a \n\t       National Meteorological or Hydrological Center\n           P = \"Pre-Coop\" (an internal identifier assigned by NCEI for station\n               records collected prior to the establishment of the U.S. Weather\n               Bureau and their management of the U.S. Cooperative (Coop) \n               Observer Program\n\t   R = U.S. Interagency Remote Automatic Weather Station (RAWS)\n\t       identifier\n\t   S = U.S. Natural Resources Conservation Service SNOwpack\n\t       TELemtry (SNOTEL) station identifier\n           W = WBAN identification number (last five characters of the \n               GHCN-Daily ID)"
+    },
+    {
+      "id": "lines-501-501",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          501,
+          501
+        ]
+      },
+      "text": "LATITUDE   is latitude of the station (in decimal degrees)."
+    },
+    {
+      "id": "lines-503-503",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          503,
+          503
+        ]
+      },
+      "text": "LONGITUDE  is the longitude of the station (in decimal degrees)."
+    },
+    {
+      "id": "lines-505-505",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "text": "ELEVATION  is the elevation of the station (in meters, missing = -999.9)."
+    },
+    {
+      "id": "lines-508-508",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          508,
+          508
+        ]
+      },
+      "text": "STATE      is the U.S. postal code for the state (for U.S. stations only)."
+    },
+    {
+      "id": "lines-510-510",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          510,
+          510
+        ]
+      },
+      "text": "NAME       is the name of the station."
+    },
+    {
+      "id": "lines-512-515",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          512,
+          515
+        ]
+      },
+      "text": "GSN FLAG   is a flag that indicates whether the station is part of the GCOS\n           Surface Network (GSN). The flag is assigned by cross-referencing \n           the number in the WMOID field with the official list of GSN \n           stations. There are two possible values:"
+    },
+    {
+      "id": "lines-517-518",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          517,
+          518
+        ]
+      },
+      "text": "           Blank = non-GSN station or WMO Station number not available\n           GSN   = GSN station "
+    },
+    {
+      "id": "lines-520-522",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          520,
+          522
+        ]
+      },
+      "text": "HCN/      is a flag that indicates whether the station is part of the U.S.\nCRN FLAG  Historical Climatology Network (HCN) or U.S. Climate Refererence\n          Network (CRN).  There are three possible values:"
+    },
+    {
+      "id": "lines-524-528",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          524,
+          528
+        ]
+      },
+      "text": "           Blank = Not a member of the U.S. Historical Climatology \n\t           or U.S. Climate Reference Networks\n           HCN   = U.S. Historical Climatology Network station\n\t   CRN   = U.S. Climate Reference Network or U.S. Regional Climate \n\t           Network Station"
+    },
+    {
+      "id": "lines-530-532",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          530,
+          532
+        ]
+      },
+      "text": "WMO ID     is the World Meteorological Organization (WMO) number for the\n           station.  If the station has no WMO number (or one has not yet \n\t   been matched to this station), then the field is blank.  "
+    },
+    {
+      "id": "lines-534-535",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          534,
+          535
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-537-537",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "text": "V. FORMAT OF \"ghcnd-countries.txt\""
+    },
+    {
+      "id": "lines-539-544",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          539,
+          544
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME          4-64   Character\n------------------------------"
+    },
+    {
+      "id": "lines-546-546",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          546,
+          546
+        ]
+      },
+      "text": "These variables have the following definitions:"
+    },
+    {
+      "id": "lines-548-550",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          548,
+          550
+        ]
+      },
+      "text": "CODE       is the FIPS country code of the country where the station is \n           located (from FIPS Publication 10-4 at \n           www.cia.gov/cia/publications/factbook/appendix/appendix-d.html)."
+    },
+    {
+      "id": "lines-552-552",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          552,
+          552
+        ]
+      },
+      "text": "NAME       is the name of the country."
+    },
+    {
+      "id": "lines-554-555",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          554,
+          555
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-557-557",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          557,
+          557
+        ]
+      },
+      "text": "VI. FORMAT OF \"ghcnd-states.txt\""
+    },
+    {
+      "id": "lines-559-564",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          559,
+          564
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME         4-50    Character\n------------------------------"
+    },
+    {
+      "id": "lines-566-566",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          566,
+          566
+        ]
+      },
+      "text": "These variables have the following definitions:"
+    },
+    {
+      "id": "lines-568-569",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          568,
+          569
+        ]
+      },
+      "text": "CODE       is the POSTAL code of the U.S. state/territory or Canadian \n           province where the station is located "
+    },
+    {
+      "id": "lines-571-571",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "text": "NAME       is the name of the state, territory or province."
+    },
+    {
+      "id": "lines-573-574",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          573,
+          574
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-576-576",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          576,
+          576
+        ]
+      },
+      "text": "VII. FORMAT OF \"ghcnd-inventory.txt\""
+    },
+    {
+      "id": "lines-578-587",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          578,
+          587
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEMENT      32-35   Character\nFIRSTYEAR    37-40   Integer\nLASTYEAR     42-45   Integer\n------------------------------"
+    },
+    {
+      "id": "lines-589-589",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          589,
+          589
+        ]
+      },
+      "text": "These variables have the following definitions:"
+    },
+    {
+      "id": "lines-591-592",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          591,
+          592
+        ]
+      },
+      "text": "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata."
+    },
+    {
+      "id": "lines-594-594",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          594,
+          594
+        ]
+      },
+      "text": "LATITUDE   is the latitude of the station (in decimal degrees)."
+    },
+    {
+      "id": "lines-596-596",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          596,
+          596
+        ]
+      },
+      "text": "LONGITUDE  is the longitude of the station (in decimal degrees)."
+    },
+    {
+      "id": "lines-598-598",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          598,
+          598
+        ]
+      },
+      "text": "ELEMENT    is the element type.  See section III for a definition of elements."
+    },
+    {
+      "id": "lines-600-600",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          600,
+          600
+        ]
+      },
+      "text": "FIRSTYEAR  is the first year of unflagged data for the given element."
+    },
+    {
+      "id": "lines-602-602",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          602,
+          602
+        ]
+      },
+      "text": "LASTYEAR   is the last year of unflagged data for the given element."
+    },
+    {
+      "id": "lines-604-605",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          604,
+          605
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------"
+    },
+    {
+      "id": "lines-606-606",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          606,
+          606
+        ]
+      },
+      "text": "VIII. FORMAT OF \"mingle-list.txt\""
+    },
+    {
+      "id": "lines-608-621",
+      "kind": "verbatim",
+      "loc": {
+        "lines": [
+          608,
+          621
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\nVariable                                  Column(s)   Type\n--------------------------------------------------------------------------------\nGHCN-Daily Identifier (ID)                      1-11       Character\nNo of sources assoc. with the station (N)       13-14      Integer\nSource Code of lowest ranking source            16         Character\nSource Idenfier of lowest ranking source        18-28      Character\nSource Code of next lowest ranking source       30         Character\nSource Identifier of next lowest ranking source 32-42\n.\n.\n.\nUp to Nth (highest ranking) source code and source identifier'\n[See section III for a definition of source codes]"
+    },
+    {
+      "id": "lines-623-623",
+      "kind": "heading",
+      "loc": {
+        "lines": [
+          623,
+          623
+        ]
+      },
+      "text": "IX.  REFERENCES"
+    },
+    {
+      "id": "lines-625-628",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          625,
+          628
+        ]
+      },
+      "text": "The journal article describing GHCN-Daily is:\nMenne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview \nof the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric \nand Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1."
+    },
+    {
+      "id": "lines-630-635",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          630,
+          635
+        ]
+      },
+      "text": "To acknowledge the specific version of the dataset used, please cite:\nMenne, M.J., I. Durre, B. Korzeniewski, S. McNeal, K. Thomas, X. Yin, S. Anthony, R. Ray, \nR.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - \nDaily (GHCN-Daily), Version 3. [indicate subset used following decimal, \ne.g. Version 3.12]. \nNOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date]."
+    },
+    {
+      "id": "lines-637-640",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          637,
+          640
+        ]
+      },
+      "text": "Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface\nair temperature and precipitation series for the European Climate Assessment.\nInt. J. of Climatol., 22, 1441-1453.\nData and metadata available at http://eca.knmi.nl"
+    },
+    {
+      "id": "lines-644-644",
+      "kind": "paragraph",
+      "loc": {
+        "lines": [
+          644,
+          644
+        ]
+      },
+      "text": "For additional information, please send an e-mail to ncdc.ghcnd@noaa.gov."
+    }
+  ],
+  "id": "H02-noaa-fixed-width",
+  "family": "noaa_ghcnd_readme_family",
+  "split": "holdout",
+  "format": "TXT",
+  "source_path": "holdout/H02-noaa-fixed-width/ghcn-daily-readme.txt",
+  "gt_path": "holdout/H02-noaa-fixed-width/expected.md",
+  "gt_scope": "original whole text, with selected fixed-width segments and all numbered headings",
+  "source_sha256": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6"
+}

@@ -1,0 +1,365 @@
+{
+  "candidate": "8340c60e658391ec",
+  "fingerprint": {
+    "code": {
+      "docparse/__main__.py": "822403d86dbd7306620c814a7cdc9a8516c05fc7896dd9e38801c6b41e4ed06f",
+      "docparse/audio.py": "0c0fe84b9af9449b87ae5c4a67ca4b171b1882bc95b7338471f99c04b20f7be1",
+      "docparse/final_layout.py": "9ffc7dae55c957e9c8a7492d99863468552ff8ec412a752d347899c66493120d",
+      "docparse/model.py": "df43edab29cc92632138e74f2ae65d0a1d2fea5af4677ddf5667067016772eea",
+      "docparse/native_text.py": "6c57551dc9752506848f957a48c691979baca2238be6cb198a2e15646923fc84",
+      "docparse/ocr.py": "54569aa41a8356e604957edededecfcd36f9bc0bca04ba10ab1c401797093c18",
+      "docparse/page_layout.py": "55ad44eb80809d16ddfee96cab7dabe8e86bb063e323d8a94345df027eafb90c",
+      "docparse/pdf.py": "dbaad98b83718bb64e42c7c0ac9085584baf0f51f01909e2a16062672ff2d707",
+      "docparse/scanned_graphics.py": "9b64b5f6db610d6086dfba43cb92c307c6b05dc128736fbd2854c9c7caaf1a31",
+      "docparse/scanned_tables.py": "8967025ddb63d9c8f21c70857301fede7bd99e434841faa5ed6ad711d4e1b656",
+      "docparse/scanned_text.py": "ce263e35c63807ac5ece01e520695dcbdfd578cdda95e8b22fed2af95aa9e3cf",
+      "docparse/speech_numbers.py": "7ec91339cc75bb00fc1441db0730bf568a6613c0c72c9941c7aa0e8be569e839",
+      "docparse/text_formats.py": "a285041de31f87083891595a59b36215247ee451b50ebc8d58cd27df5da94969",
+      "docparse/word.py": "b89cb531b47438590688d667e98f5e66460318fe0092b364b358dc0a94aefc7b",
+      "docparse/xlsx.py": "502bbb5e3b4c510c092288b62ee53d3adf7eabf7c145b72c813450b2f1a27f13",
+      "review/format_benchmark.py": "581b566ae02666da10d300c56daaef30469fdddef3e1b4c39f0e7724f15fe5d4",
+      "review/evaluate_formats.py": "fce7157e123976eea7bb099e4db037ed529e738d4bdad0bf0c5a25f39f3af5c7",
+      "review/audio_benchmark.py": "c23e7642c737e53201b82053ef376fefbb1dd030bbd5d26e0ceb90a87ca81d4f",
+      "review/audio_metrics.py": "6570abc4a4baea903fd590f4d457e03f8f100e006a86e1d48410240dfb1c12bd"
+    },
+    "manifest": "652f38775f19345ebbbfc02ba3d48dc6b7ab767acda53c767a0d32886351aaae",
+    "python": "3.12.16",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.4",
+      "av": "19.1.0",
+      "onnxruntime": "1.32.0",
+      "numpy": "2.5.5",
+      "tokenizers": "0.23.3",
+      "markdown-it-py": "4.0.0",
+      "mdit-py-plugins": "0.5.0",
+      "PyYAML": "6.0.5",
+      "opencc-python-reimplemented": "0.1.7",
+      "sherpa-onnx": "1.13.8",
+      "sherpa-onnx-core": "1.13.8"
+    },
+    "audio_workers": 4,
+    "model": {
+      "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    "diarization": {
+      "segmentation.onnx": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+      "embedding.onnx": "6928c40c3b5c695352998c261cb6f2250c4e52a991e324c0f63c2e10fe7c31f8"
+    }
+  },
+  "results": [
+    {
+      "id": "D05-warehouse-radio",
+      "source": "warehouse-radio.wav",
+      "source_path": "dev/D05-warehouse-radio/warehouse-radio.wav",
+      "gt_path": "dev/D05-warehouse-radio/expected.md",
+      "gt_scope": "speaker activity boundaries from the mix schedule; pauses within turns are retained",
+      "split": "dev",
+      "format": "Audio",
+      "family": "synthetic_bilingual_radio_session01",
+      "profiles": {
+        "baseline": {
+          "assessment": "dev/D05-warehouse-radio/baseline/assessment.json",
+          "markdown": "dev/D05-warehouse-radio/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "中文 CER（原始）",
+              "value": 0.3103448275862069,
+              "num": 18,
+              "den": 58,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中文 CER（数字归一）",
+              "value": 0.037037037037037035,
+              "num": 2,
+              "den": 54,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.3333333333333333,
+              "num": 12,
+              "den": 36,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.03333333333333333,
+              "num": 1,
+              "den": 30,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 0.9411764705882353,
+              "num": 16,
+              "den": 17,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 8,
+              "predicted": 8,
+              "expected": 9
+            }
+          ],
+          "differences": 7
+        },
+        "bilingual": {
+          "assessment": "dev/D05-warehouse-radio/bilingual/assessment.json",
+          "markdown": "dev/D05-warehouse-radio/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "中文 CER（原始）",
+              "value": 0.2413793103448276,
+              "num": 14,
+              "den": 58,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中文 CER（数字归一）",
+              "value": 0.018518518518518517,
+              "num": 1,
+              "den": 54,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.3333333333333333,
+              "num": 12,
+              "den": 36,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.03333333333333333,
+              "num": 1,
+              "den": 30,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 1.0,
+              "num": 18,
+              "den": 18,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 9,
+              "predicted": 9,
+              "expected": 9
+            }
+          ],
+          "differences": 5
+        }
+      },
+      "provenance": null,
+      "gt_overlap": null
+    },
+    {
+      "id": "D05-warehouse-radio-2",
+      "source": "warehouse-radio.m4a",
+      "source_path": "dev/D05-warehouse-radio/warehouse-radio.m4a",
+      "gt_path": "dev/D05-warehouse-radio/expected.md",
+      "gt_scope": "speaker activity boundaries from the mix schedule; pauses within turns are retained",
+      "split": "dev",
+      "format": "Audio",
+      "family": "synthetic_bilingual_radio_session01",
+      "profiles": {
+        "baseline": {
+          "assessment": "dev/D05-warehouse-radio-2/baseline/assessment.json",
+          "markdown": "dev/D05-warehouse-radio-2/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "中文 CER（原始）",
+              "value": 0.3793103448275862,
+              "num": 22,
+              "den": 58,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中文 CER（数字归一）",
+              "value": 0.1111111111111111,
+              "num": 6,
+              "den": 54,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.3055555555555556,
+              "num": 11,
+              "den": 36,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.0,
+              "num": 0,
+              "den": 30,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 0.9411764705882353,
+              "num": 16,
+              "den": 17,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 8,
+              "predicted": 8,
+              "expected": 9
+            }
+          ],
+          "differences": 8
+        },
+        "bilingual": {
+          "assessment": "dev/D05-warehouse-radio-2/bilingual/assessment.json",
+          "markdown": "dev/D05-warehouse-radio-2/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "中文 CER（原始）",
+              "value": 0.27586206896551724,
+              "num": 16,
+              "den": 58,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中文 CER（数字归一）",
+              "value": 0.05555555555555555,
+              "num": 3,
+              "den": 54,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.3055555555555556,
+              "num": 11,
+              "den": 36,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.0,
+              "num": 0,
+              "den": 30,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 1.0,
+              "num": 18,
+              "den": 18,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 9,
+              "predicted": 9,
+              "expected": 9
+            }
+          ],
+          "differences": 5
+        }
+      },
+      "provenance": null,
+      "gt_overlap": null
+    },
+    {
+      "id": "D06-manual-mode",
+      "source": "manual-mode-mixed.wav",
+      "source_path": "dev/D06-manual-mode/manual-mode-mixed.wav",
+      "gt_path": "dev/D06-manual-mode/expected.md",
+      "gt_scope": "three single-speaker Mandarin/English intra-turn switches",
+      "split": "dev",
+      "format": "Audio",
+      "family": "synthetic_tidal_console_single_mixed_voice",
+      "profiles": {
+        "baseline": {
+          "assessment": "dev/D06-manual-mode/baseline/assessment.json",
+          "markdown": "dev/D06-manual-mode/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "中英混读 MER（原始）",
+              "value": 0.5208333333333334,
+              "num": 25,
+              "den": 48,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中英混读 MER（数字归一）",
+              "value": 0.22857142857142856,
+              "num": 8,
+              "den": 35,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 1.0,
+              "num": 10,
+              "den": 10,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 5,
+              "predicted": 5,
+              "expected": 5
+            }
+          ],
+          "differences": 3
+        },
+        "bilingual": {
+          "assessment": "dev/D06-manual-mode/bilingual/assessment.json",
+          "markdown": "dev/D06-manual-mode/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "中英混读 MER（原始）",
+              "value": 0.4791666666666667,
+              "num": 23,
+              "den": 48,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "中英混读 MER（数字归一）",
+              "value": 0.17142857142857143,
+              "num": 6,
+              "den": 35,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "数字值 F1",
+              "value": 1.0,
+              "num": 10,
+              "den": 10,
+              "unit": "%",
+              "detail": "按片段核对小数、正负号、前导零及字母编号",
+              "matched": 5,
+              "predicted": 5,
+              "expected": 5
+            }
+          ],
+          "differences": 3
+        }
+      },
+      "provenance": null,
+      "gt_overlap": null
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "labels": "reviewed_source_structure",
+  "scope": "all native tables; no header inferred from an unmarked row",
+  "source": "https://github.com/python-openxml/python-docx/blob/e45454602b53e8e572b179ccf1c91093ec9f4ed7/features/steps/test_files/tbl-cell-access.docx",
+  "tables": [
+    {
+      "body_table": 1,
+      "rows": [
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "4",
+          "5",
+          "6"
+        ],
+        [
+          "7",
+          "8",
+          "9"
+        ]
+      ],
+      "spans": []
+    },
+    {
+      "body_table": 2,
+      "rows": [
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "4",
+          null,
+          "6"
+        ],
+        [
+          "7",
+          "8",
+          "9"
+        ]
+      ],
+      "spans": [
+        {
+          "row": 2,
+          "col": 1,
+          "colspan": 2
+        }
+      ]
+    },
+    {
+      "body_table": 3,
+      "rows": [
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "4",
+          "5",
+          "6"
+        ],
+        [
+          "7",
+          null,
+          "9"
+        ]
+      ],
+      "spans": [
+        {
+          "row": 2,
+          "col": 2,
+          "rowspan": 2
+        }
+      ]
+    },
+    {
+      "body_table": 4,
+      "rows": [
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "4",
+          null,
+          "6"
+        ],
+        [
+          null,
+          null,
+          "9"
+        ]
+      ],
+      "spans": [
+        {
+          "row": 2,
+          "col": 1,
+          "rowspan": 2,
+          "colspan": 2
+        }
+      ]
+    }
+  ]
+}

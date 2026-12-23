@@ -1,0 +1,545 @@
+{
+  "metrics": [
+    {
+      "label": "英文 WER（原始）",
+      "value": 0.42,
+      "num": 21,
+      "den": 50,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "英文 WER（数字归一）",
+      "value": 0.42,
+      "num": 21,
+      "den": 50,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "说话人错误率 DER",
+      "value": 0.2977094004218138,
+      "num": 7.90478,
+      "den": 26.552,
+      "unit": "%",
+      "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+    },
+    {
+      "label": "重叠检测 F1",
+      "value": 0.6017969288576774,
+      "num": 3.17756,
+      "den": 5.28012,
+      "unit": "%",
+      "detail": "GT 重叠 3.68 s，预测 1.60 s，命中 1.59 s"
+    },
+    {
+      "label": "重叠召回",
+      "value": 0.43208593962469405,
+      "num": 1.58878,
+      "den": 3.677,
+      "unit": "%",
+      "detail": "按双人或多人同时讲话的时长计"
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · A",
+      "expected": "good morning . I see you all find your places . Is everybody sitting on the right place ? Yeah ? I guess so . So",
+      "actual": "Good morning. and see you all find your places. Everybody's sitting on the right place. I guess so.",
+      "loc": {
+        "time": [
+          0,
+          13.181
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "Good morning. and see you all find your places. Everybody's sitting on the right place. I guess so.",
+      "normalized_expected": "good morning . I see you all find your places . Is everybody sitting on the right place ? Yeah ? I guess so . So"
+    },
+    {
+      "title": "转写 · D",
+      "expected": "Morning .",
+      "actual": null,
+      "loc": {
+        "time": [
+          1.055,
+          1.856
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Morning ."
+    },
+    {
+      "title": "转写 · B",
+      "expected": "Morning .",
+      "actual": null,
+      "loc": {
+        "time": [
+          1.344,
+          1.568
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Morning ."
+    },
+    {
+      "title": "转写 · C",
+      "expected": "Morning .",
+      "actual": null,
+      "loc": {
+        "time": [
+          2.304,
+          2.736
+        ],
+        "speaker": "C"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Morning ."
+    },
+    {
+      "title": "转写 · D",
+      "expected": "Yep .",
+      "actual": null,
+      "loc": {
+        "time": [
+          5.605,
+          6.197
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yep ."
+    },
+    {
+      "title": "转写 · A",
+      "expected": "Let's see .",
+      "actual": null,
+      "loc": {
+        "time": [
+          18.351,
+          19.44
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Let's see ."
+    },
+    {
+      "title": "转写 · A",
+      "expected": "First I will introduce myself . I don't know if uh if everybody knows me , so I'm Bart , hello . Hello .",
+      "actual": "First I'll introduce myself, I don't know if everybody knows me, so, I'm Barth, hello, hello, Barth.",
+      "loc": {
+        "time": [
+          21.619,
+          30
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": "speech-5",
+      "raw_actual": "First I'll introduce myself, I don't know if everybody knows me, so, I'm Barth, hello, hello, Barth.",
+      "normalized_expected": "First I will introduce myself . I don't know if uh if everybody knows me , so I'm Bart , hello . Hello ."
+    },
+    {
+      "title": "转写 · D",
+      "expected": "My name's Frank .",
+      "actual": null,
+      "loc": {
+        "time": [
+          26.527,
+          27.563
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "My name's Frank ."
+    },
+    {
+      "title": "转写 · B",
+      "expected": "I'm .",
+      "actual": null,
+      "loc": {
+        "time": [
+          28.944,
+          29.76
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "I'm ."
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.43 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          2.304,
+          2.736
+        ],
+        "speaker": "A/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.59 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          5.605,
+          6.197
+        ],
+        "speaker": "A/D"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.82 s",
+      "actual": "覆盖 0.40 s",
+      "loc": {
+        "time": [
+          28.944,
+          29.76
+        ],
+        "speaker": "A/B"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    }
+  ],
+  "regions": [
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          0.36,
+          0.984
+        ],
+        "speaker": "S1"
+      },
+      "text": "Good morning."
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          1.576,
+          5.08
+        ],
+        "speaker": "S1"
+      },
+      "text": "and see you all find your places."
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          5.544,
+          7.768
+        ],
+        "speaker": "S1"
+      },
+      "text": "Everybody's sitting on the right place."
+    },
+    {
+      "id": "speech-4",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          9.416,
+          10.2
+        ],
+        "speaker": "S1"
+      },
+      "text": "I guess so."
+    },
+    {
+      "id": "speech-5",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          22.152,
+          30.0
+        ],
+        "speaker": "S1"
+      },
+      "text": "First I'll introduce myself, I don't know if everybody knows me, so, I'm Barth, hello, hello, Barth."
+    },
+    {
+      "id": "activity-1",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.03096874989569187,
+          8.097219467163086
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-2",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          1.3640937805175781,
+          1.870343804359436
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-3",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          9.362844467163086,
+          10.780344009399414
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-4",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          12.282218933105469,
+          13.092219352722168
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-5",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          18.61034393310547,
+          19.200969696044922
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-6",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          22.069719314575195,
+          29.37659454345703
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-7",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          26.72722053527832,
+          27.41909408569336
+        ],
+        "speaker": "S3"
+      },
+      "text": "S3 活动区间"
+    },
+    {
+      "id": "activity-8",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          28.971595764160156,
+          29.967220306396484
+        ],
+        "speaker": "S3"
+      },
+      "text": "S3 活动区间"
+    }
+  ],
+  "source_view": {
+    "reference_segments": [
+      {
+        "loc": {
+          "time": [
+            0,
+            13.181
+          ],
+          "speaker": "A"
+        },
+        "text": "good morning . I see you all find your places . Is everybody sitting on the right place ? Yeah ? I guess so . So"
+      },
+      {
+        "loc": {
+          "time": [
+            1.055,
+            1.856
+          ],
+          "speaker": "D"
+        },
+        "text": "Morning ."
+      },
+      {
+        "loc": {
+          "time": [
+            1.344,
+            1.568
+          ],
+          "speaker": "B"
+        },
+        "text": "Morning ."
+      },
+      {
+        "loc": {
+          "time": [
+            2.304,
+            2.736
+          ],
+          "speaker": "C"
+        },
+        "text": "Morning ."
+      },
+      {
+        "loc": {
+          "time": [
+            5.605,
+            6.197
+          ],
+          "speaker": "D"
+        },
+        "text": "Yep ."
+      },
+      {
+        "loc": {
+          "time": [
+            18.351,
+            19.44
+          ],
+          "speaker": "A"
+        },
+        "text": "Let's see ."
+      },
+      {
+        "loc": {
+          "time": [
+            21.619,
+            30
+          ],
+          "speaker": "A"
+        },
+        "text": "First I will introduce myself . I don't know if uh if everybody knows me , so I'm Bart , hello . Hello ."
+      },
+      {
+        "loc": {
+          "time": [
+            26.527,
+            27.563
+          ],
+          "speaker": "D"
+        },
+        "text": "My name's Frank ."
+      },
+      {
+        "loc": {
+          "time": [
+            28.944,
+            29.76
+          ],
+          "speaker": "B"
+        },
+        "text": "I'm ."
+      }
+    ],
+    "overlap": [
+      {
+        "start": 1.055,
+        "end": 1.344,
+        "speakers": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "start": 1.344,
+        "end": 1.568,
+        "speakers": [
+          "A",
+          "B",
+          "D"
+        ]
+      },
+      {
+        "start": 1.568,
+        "end": 1.856,
+        "speakers": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "start": 2.304,
+        "end": 2.736,
+        "speakers": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "start": 5.605,
+        "end": 6.197,
+        "speakers": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "start": 26.527,
+        "end": 27.563,
+        "speakers": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "start": 28.944,
+        "end": 29.76,
+        "speakers": [
+          "A",
+          "B"
+        ]
+      }
+    ]
+  },
+  "seconds": 29.255,
+  "warnings": []
+}

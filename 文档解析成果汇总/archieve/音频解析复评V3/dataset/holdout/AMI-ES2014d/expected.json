@@ -1,0 +1,171 @@
+{
+  "scope": "timestamped multi-speaker reference, including overlapping speech",
+  "duration": 30,
+  "case_type": "meeting",
+  "segments": [
+    {
+      "speaker": "spk_02",
+      "start": 5.872,
+      "end": 6.505,
+      "text": "Mm-hmm",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_04",
+      "start": 9.76,
+      "end": 16.459,
+      "text": "We also have a apple slash cherry design at the top",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_02",
+      "start": 9.904,
+      "end": 10.336,
+      "text": "Mm-hmm",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_02",
+      "start": 13.986,
+      "end": 17.278,
+      "text": "So it is yeah Cherry would be alright actually Yeah",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_03",
+      "start": 17.283,
+      "end": 23.811,
+      "text": "Yeah it's a bit more fun isn't it And it's kinda not really at a kind of you think apple you think computers like Apple Mac",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_04",
+      "start": 23.04,
+      "end": 25.411,
+      "text": "Yeah yeah we might get a",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "spk_02",
+      "start": 24.164,
+      "end": 29.343,
+      "text": "Mm-hmm Copyright yeah What's this this one What's that one there",
+      "language": "en",
+      "upstream_id": null
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "spk_03",
+      "start": 0,
+      "end": 9.689
+    },
+    {
+      "speaker": "spk_02",
+      "start": 5.872,
+      "end": 6.505
+    },
+    {
+      "speaker": "spk_04",
+      "start": 9.76,
+      "end": 16.459
+    },
+    {
+      "speaker": "spk_02",
+      "start": 9.904,
+      "end": 10.336
+    },
+    {
+      "speaker": "spk_02",
+      "start": 13.986,
+      "end": 17.278
+    },
+    {
+      "speaker": "spk_03",
+      "start": 17.283,
+      "end": 23.811
+    },
+    {
+      "speaker": "spk_04",
+      "start": 23.04,
+      "end": 25.411
+    },
+    {
+      "speaker": "spk_02",
+      "start": 24.164,
+      "end": 29.343
+    },
+    {
+      "speaker": "spk_03",
+      "start": 26.552,
+      "end": 30
+    }
+  ],
+  "overlap": [
+    {
+      "start": 5.872,
+      "end": 6.505,
+      "speakers": [
+        "spk_02",
+        "spk_03"
+      ]
+    },
+    {
+      "start": 9.904,
+      "end": 10.336,
+      "speakers": [
+        "spk_02",
+        "spk_04"
+      ]
+    },
+    {
+      "start": 13.986,
+      "end": 16.459,
+      "speakers": [
+        "spk_02",
+        "spk_04"
+      ]
+    },
+    {
+      "start": 23.04,
+      "end": 23.811,
+      "speakers": [
+        "spk_03",
+        "spk_04"
+      ]
+    },
+    {
+      "start": 24.164,
+      "end": 25.411,
+      "speakers": [
+        "spk_02",
+        "spk_04"
+      ]
+    },
+    {
+      "start": 26.552,
+      "end": 29.343,
+      "speakers": [
+        "spk_02",
+        "spk_03"
+      ]
+    }
+  ],
+  "unscored_clipped_turns": 2,
+  "provenance": {
+    "corpus": "AMI Meeting Corpus",
+    "recording": "ES2014d",
+    "license": "CC BY 4.0",
+    "audio": "https://github.com/ASLP-lab/MS-Bench/blob/d014c77c407f39d0c362c051dc7a45228ff145dd/assets/audio/ES2014d.mp3",
+    "labels": "https://github.com/ASLP-lab/MS-Bench/blob/d014c77c407f39d0c362c051dc7a45228ff145dd/demo-data/representative_examples.json",
+    "changes": "decoded MP3, mono 16 kHz PCM, 30-second excerpt and rebased timestamps",
+    "original_start": 94,
+    "original_end": 124
+  }
+}

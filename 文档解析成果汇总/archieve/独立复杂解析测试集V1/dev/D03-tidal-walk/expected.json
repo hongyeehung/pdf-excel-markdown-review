@@ -1,0 +1,147 @@
+{
+  "labels": "authored_fixture",
+  "dialect": "GFM plus front matter and footnotes",
+  "scope": "preserve visible content and portable source syntax; front matter in metadata",
+  "blocks": [
+    {
+      "kind": "front_matter",
+      "lines": [
+        1,
+        8
+      ]
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        10,
+        10
+      ]
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        12,
+        12
+      ]
+    },
+    {
+      "kind": "list",
+      "lines": [
+        14,
+        27
+      ]
+    },
+    {
+      "kind": "table",
+      "lines": [
+        29,
+        32
+      ]
+    },
+    {
+      "kind": "html_distribution_note",
+      "lines": [
+        34,
+        43
+      ]
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        45,
+        45
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        47,
+        47
+      ]
+    },
+    {
+      "kind": "image",
+      "lines": [
+        49,
+        49
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        51,
+        52
+      ]
+    },
+    {
+      "kind": "html_table",
+      "lines": [
+        54,
+        58
+      ]
+    },
+    {
+      "kind": "definitions",
+      "lines": [
+        60,
+        64
+      ]
+    }
+  ],
+  "front_matter": {
+    "title": "潮间带徒步手册",
+    "tags": [
+      "field",
+      "tide:west"
+    ],
+    "route": {
+      "caution": "雨后绕北岸。\n查验木板。\n"
+    }
+  },
+  "expected_anchors": [
+    "观测点",
+    "观测点-1"
+  ],
+  "links": [
+    {
+      "label": "海况",
+      "target": "https://example.org/tides"
+    },
+    {
+      "label": "路线示意",
+      "target": "assets/trail map.png"
+    }
+  ],
+  "gfm_table": {
+    "header": [
+      "区域",
+      "标记",
+      "含义"
+    ],
+    "rows": [
+      [
+        "东侧 | 西侧",
+        "A|B",
+        "001"
+      ],
+      [
+        "户外",
+        "取消",
+        "≤0.25"
+      ]
+    ]
+  },
+  "table_spans": [
+    {
+      "row": 1,
+      "col": 1,
+      "rowspan": 2
+    },
+    {
+      "row": 1,
+      "col": 2,
+      "colspan": 2
+    }
+  ],
+  "list_start": 3
+}

@@ -1,0 +1,113 @@
+{
+  "labels": "authored_fixture",
+  "encoding": "utf-16le",
+  "bom": true,
+  "line_numbering": "CRLF, lone CR and LF count as physical line ends",
+  "scope": "semantics plus lossless text for aligned and literal blocks",
+  "blocks": [
+    {
+      "kind": "heading",
+      "lines": [
+        1,
+        1
+      ],
+      "source_text": "北岸剧场灯光值班记录 2026-10-07"
+    },
+    {
+      "kind": "field_group",
+      "lines": [
+        3,
+        5
+      ],
+      "source_text": "值班\tA 组／Nuit\n模式\t演练\n校验\tCafé / Café / 🎭"
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        7,
+        7
+      ],
+      "source_text": "一、换景与标注"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        9,
+        10
+      ],
+      "source_text": "从侧台收到重新开场确认后，按左侧通道再检查一次灯架，\n软换行延续同一段。观众进场前不要把白板上的重复行当作新指令。"
+    },
+    {
+      "kind": "verbatim",
+      "lines": [
+        12,
+        16
+      ],
+      "source_text": "回路       开场读数       复核读数   状态\n0007       −0.25 A        0.00 A    HOLD\n0010       ≤0.53 A        0.53 A    READY\n0010       ≤0.53 A                  空值\n     注：读数保留原始符号与前导零。"
+    },
+    {
+      "kind": "verbatim",
+      "lines": [
+        18,
+        19
+      ],
+      "source_text": "\tLIGHTS> cue 003\n\t  group=[A, B]"
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        21,
+        21
+      ],
+      "source_text": "二、再次确认"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        23,
+        23
+      ],
+      "source_text": "同一回路的两条记录来自不同时间，均应保留。"
+    },
+    {
+      "kind": "verbatim",
+      "lines": [
+        25,
+        25
+      ],
+      "source_text": "    备用回路:ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / END"
+    },
+    {
+      "kind": "verbatim",
+      "lines": [
+        27,
+        28
+      ],
+      "source_text": "[02:18] 报幕前两分钟\n[02:18] 报幕前两分钟"
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        30,
+        30
+      ],
+      "source_text": "附录：舞监交接"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        32,
+        33
+      ],
+      "source_text": "附录对应下一张纸档。\n交接时另查右侧柜的备份记录。"
+    }
+  ],
+  "key_strings": [
+    "−0.25 A",
+    "≤0.53 A",
+    "0007",
+    "Café",
+    "Café",
+    "🎭"
+  ]
+}

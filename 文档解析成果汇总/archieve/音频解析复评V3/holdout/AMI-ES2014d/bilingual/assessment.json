@@ -1,0 +1,640 @@
+{
+  "metrics": [
+    {
+      "label": "英文 WER（原始）",
+      "value": 0.8985507246376812,
+      "num": 62,
+      "den": 69,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "英文 WER（数字归一）",
+      "value": 0.8985507246376812,
+      "num": 62,
+      "den": 69,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "说话人错误率 DER",
+      "value": 0.2680954247341329,
+      "num": 10.26028,
+      "den": 38.271,
+      "unit": "%",
+      "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+    },
+    {
+      "label": "重叠检测 F1",
+      "value": 0.5292601810453054,
+      "num": 6.0075,
+      "den": 11.35075,
+      "unit": "%",
+      "detail": "GT 重叠 8.35 s，预测 3.00 s，命中 3.00 s"
+    },
+    {
+      "label": "重叠召回",
+      "value": 0.3598598298789985,
+      "num": 3.00375,
+      "den": 8.347,
+      "unit": "%",
+      "detail": "按双人或多人同时讲话的时长计"
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · spk_02",
+      "expected": "Mm-hmm",
+      "actual": "yn y llyfr hwn.",
+      "loc": {
+        "time": [
+          5.872,
+          6.505
+        ],
+        "speaker": "spk_02"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "yn y llyfr hwn.",
+      "normalized_expected": "Mm-hmm"
+    },
+    {
+      "title": "转写 · spk_04",
+      "expected": "We also have a apple slash cherry design at the top",
+      "actual": "Mae'r bobl yn ogymell o hanfodolig bwysig iawn o bobl",
+      "loc": {
+        "time": [
+          9.76,
+          16.459
+        ],
+        "speaker": "spk_04"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "Mae'r bobl yn ogymell o hanfodolig bwysig iawn o bobl",
+      "normalized_expected": "We also have a apple slash cherry design at the top"
+    },
+    {
+      "title": "转写 · spk_02",
+      "expected": "Mm-hmm",
+      "actual": null,
+      "loc": {
+        "time": [
+          9.904,
+          10.336
+        ],
+        "speaker": "spk_02"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Mm-hmm"
+    },
+    {
+      "title": "转写 · spk_02",
+      "expected": "So it is yeah Cherry would be alright actually Yeah",
+      "actual": "Yeah,",
+      "loc": {
+        "time": [
+          13.986,
+          17.278
+        ],
+        "speaker": "spk_02"
+      },
+      "kind": "转写差异",
+      "node": "speech-2",
+      "raw_actual": "Yeah,",
+      "normalized_expected": "So it is yeah Cherry would be alright actually Yeah"
+    },
+    {
+      "title": "转写 · spk_03",
+      "expected": "Yeah it's a bit more fun isn't it And it's kinda not really at a kind of you think apple you think computers like Apple Mac",
+      "actual": "it's a bit more fun, isn't it? And it's kind of normally at the end of... You think Apple, you think computers, like Apple work? yeah, we",
+      "loc": {
+        "time": [
+          17.283,
+          23.811
+        ],
+        "speaker": "spk_03"
+      },
+      "kind": "转写差异",
+      "node": "speech-2",
+      "raw_actual": "it's a bit more fun, isn't it? And it's kind of normally at the end of... You think Apple, you think computers, like Apple work? yeah, we",
+      "normalized_expected": "Yeah it's a bit more fun isn't it And it's kinda not really at a kind of you think apple you think computers like Apple Mac"
+    },
+    {
+      "title": "转写 · spk_04",
+      "expected": "Yeah yeah we might get a",
+      "actual": "might get it.",
+      "loc": {
+        "time": [
+          23.04,
+          25.411
+        ],
+        "speaker": "spk_04"
+      },
+      "kind": "转写差异",
+      "node": "speech-3",
+      "raw_actual": "might get it.",
+      "normalized_expected": "Yeah yeah we might get a"
+    },
+    {
+      "title": "转写 · spk_02",
+      "expected": "Mm-hmm Copyright yeah What's this this one What's that one there",
+      "actual": "What's this? This chair is a fun summary. That's the mute.",
+      "loc": {
+        "time": [
+          24.164,
+          29.343
+        ],
+        "speaker": "spk_02"
+      },
+      "kind": "转写差异",
+      "node": "speech-4",
+      "raw_actual": "What's this? This chair is a fun summary. That's the mute.",
+      "normalized_expected": "Mm-hmm Copyright yeah What's this this one What's that one there"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": "'r",
+      "loc": {
+        "time": [
+          0.172,
+          0.172
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " pwysig",
+      "loc": {
+        "time": [
+          0.172,
+          0.172
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": "'r",
+      "loc": {
+        "time": [
+          8.591999999999999,
+          8.591999999999999
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " pwysig",
+      "loc": {
+        "time": [
+          8.591999999999999,
+          8.591999999999999
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " iawn",
+      "loc": {
+        "time": [
+          8.591999999999999,
+          8.591999999999999
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " i",
+      "loc": {
+        "time": [
+          12.372,
+          12.372
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": "'r",
+      "loc": {
+        "time": [
+          15.771999999999998,
+          15.771999999999998
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " yn",
+      "loc": {
+        "time": [
+          16.412,
+          16.412
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " y",
+      "loc": {
+        "time": [
+          16.412,
+          16.412
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " cwymru.",
+      "loc": {
+        "time": [
+          16.412,
+          16.412
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " Yeah,",
+      "loc": {
+        "time": [
+          23.492,
+          23.492
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-3"
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.43 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          9.904,
+          10.336
+        ],
+        "speaker": "spk_02/spk_04"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 2.47 s",
+      "actual": "覆盖 0.71 s",
+      "loc": {
+        "time": [
+          13.986,
+          16.459
+        ],
+        "speaker": "spk_02/spk_04"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.77 s",
+      "actual": "覆盖 0.37 s",
+      "loc": {
+        "time": [
+          23.04,
+          23.811
+        ],
+        "speaker": "spk_03/spk_04"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 1.25 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          24.164,
+          25.411
+        ],
+        "speaker": "spk_02/spk_04"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    }
+  ],
+  "regions": [
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          0.072,
+          16.44
+        ],
+        "speaker": "S1"
+      },
+      "text": "Mae'r pwysig iawn y bwysig, y paneletta chi'n gweld i bwysig ac y cl 음악 yn cy wyddsig y pwysig iawn roedd y panl yn y llyfr hwn. Foda, mae'r bobl yn y sefyllfa o'r pwysig iawn ar y cael hwn. Mae'r bobl yn ogymell o hanfodolig i bwysig iawn o'r bobl yn y cwymru."
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          16.936,
+          20.984
+        ],
+        "speaker": "S1"
+      },
+      "text": "Yeah, it's a bit more fun, isn't it? And it's kind of normally at the end of..."
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          21.512,
+          24.76
+        ],
+        "speaker": "S1"
+      },
+      "text": "You think Apple, you think computers, like Apple work? Yeah, yeah, we might get it."
+    },
+    {
+      "id": "speech-4",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          25.448,
+          30.0
+        ],
+        "speaker": "S1"
+      },
+      "text": "What's this? This chair is a fun summary. That's the mute."
+    },
+    {
+      "id": "activity-1",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.03096874989569187,
+          9.64971923828125
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-2",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          5.903469085693359,
+          6.308468818664551
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-3",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          10.037843704223633,
+          15.066594123840332
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-4",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          14.357844352722168,
+          16.82159423828125
+        ],
+        "speaker": "S3"
+      },
+      "text": "S3 活动区间"
+    },
+    {
+      "id": "activity-5",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          16.82159423828125,
+          17.12534523010254
+        ],
+        "speaker": "S5"
+      },
+      "text": "S5 活动区间"
+    },
+    {
+      "id": "activity-6",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          17.395343780517578,
+          23.436594009399414
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-7",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          23.065343856811523,
+          28.195344924926758
+        ],
+        "speaker": "S6"
+      },
+      "text": "S6 活动区间"
+    },
+    {
+      "id": "activity-8",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          26.67659568786621,
+          29.967220306396484
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    }
+  ],
+  "source_view": {
+    "reference_segments": [
+      {
+        "loc": {
+          "time": [
+            5.872,
+            6.505
+          ],
+          "speaker": "spk_02"
+        },
+        "text": "Mm-hmm"
+      },
+      {
+        "loc": {
+          "time": [
+            9.76,
+            16.459
+          ],
+          "speaker": "spk_04"
+        },
+        "text": "We also have a apple slash cherry design at the top"
+      },
+      {
+        "loc": {
+          "time": [
+            9.904,
+            10.336
+          ],
+          "speaker": "spk_02"
+        },
+        "text": "Mm-hmm"
+      },
+      {
+        "loc": {
+          "time": [
+            13.986,
+            17.278
+          ],
+          "speaker": "spk_02"
+        },
+        "text": "So it is yeah Cherry would be alright actually Yeah"
+      },
+      {
+        "loc": {
+          "time": [
+            17.283,
+            23.811
+          ],
+          "speaker": "spk_03"
+        },
+        "text": "Yeah it's a bit more fun isn't it And it's kinda not really at a kind of you think apple you think computers like Apple Mac"
+      },
+      {
+        "loc": {
+          "time": [
+            23.04,
+            25.411
+          ],
+          "speaker": "spk_04"
+        },
+        "text": "Yeah yeah we might get a"
+      },
+      {
+        "loc": {
+          "time": [
+            24.164,
+            29.343
+          ],
+          "speaker": "spk_02"
+        },
+        "text": "Mm-hmm Copyright yeah What's this this one What's that one there"
+      }
+    ],
+    "overlap": [
+      {
+        "start": 5.872,
+        "end": 6.505,
+        "speakers": [
+          "spk_02",
+          "spk_03"
+        ]
+      },
+      {
+        "start": 9.904,
+        "end": 10.336,
+        "speakers": [
+          "spk_02",
+          "spk_04"
+        ]
+      },
+      {
+        "start": 13.986,
+        "end": 16.459,
+        "speakers": [
+          "spk_02",
+          "spk_04"
+        ]
+      },
+      {
+        "start": 23.04,
+        "end": 23.811,
+        "speakers": [
+          "spk_03",
+          "spk_04"
+        ]
+      },
+      {
+        "start": 24.164,
+        "end": 25.411,
+        "speakers": [
+          "spk_02",
+          "spk_04"
+        ]
+      },
+      {
+        "start": 26.552,
+        "end": 29.343,
+        "speakers": [
+          "spk_02",
+          "spk_03"
+        ]
+      }
+    ]
+  },
+  "seconds": 68.851,
+  "warnings": []
+}

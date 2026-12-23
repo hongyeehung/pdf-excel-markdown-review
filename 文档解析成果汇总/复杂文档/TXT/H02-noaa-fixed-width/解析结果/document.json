@@ -1,0 +1,3021 @@
+{
+  "schema_version": 1,
+  "source": "ghcn-daily-readme.txt",
+  "sections": [
+    "text"
+  ],
+  "nodes": [
+    {
+      "id": "text",
+      "kind": "document",
+      "source": {
+        "file": "ghcn-daily-readme.txt"
+      },
+      "text": "ghcn-daily-readme",
+      "data": {
+        "reading_order": [
+          "lines-1-2",
+          "lines-4-5",
+          "lines-7-9",
+          "lines-11-14",
+          "lines-16-22",
+          "lines-24-24",
+          "lines-26-26",
+          "lines-28-28",
+          "lines-30-33",
+          "lines-35-36",
+          "lines-38-38",
+          "lines-40-41",
+          "lines-43-43",
+          "lines-45-49",
+          "lines-51-52",
+          "lines-54-54",
+          "lines-56-81",
+          "lines-83-85",
+          "lines-87-95",
+          "lines-97-98",
+          "lines-100-101",
+          "lines-103-103",
+          "lines-105-107",
+          "lines-109-110",
+          "lines-112-134",
+          "lines-136-136",
+          "lines-138-140",
+          "lines-142-142",
+          "lines-144-145",
+          "lines-147-147",
+          "lines-149-153",
+          "lines-155-155",
+          "lines-157-213",
+          "lines-215-224",
+          "lines-226-233",
+          "lines-235-269",
+          "lines-271-294",
+          "lines-296-297",
+          "lines-299-303",
+          "lines-305-305",
+          "lines-307-308",
+          "lines-310-332",
+          "lines-334-335",
+          "lines-337-352",
+          "lines-354-356",
+          "lines-358-420",
+          "lines-422-425",
+          "lines-428-428",
+          "lines-430-430",
+          "lines-432-432",
+          "lines-434-434",
+          "lines-436-438",
+          "lines-440-441",
+          "lines-443-443",
+          "lines-445-457",
+          "lines-459-459",
+          "lines-461-465",
+          "lines-467-468",
+          "lines-470-470",
+          "lines-472-499",
+          "lines-501-501",
+          "lines-503-503",
+          "lines-505-505",
+          "lines-508-508",
+          "lines-510-510",
+          "lines-512-515",
+          "lines-517-518",
+          "lines-520-522",
+          "lines-524-528",
+          "lines-530-532",
+          "lines-534-535",
+          "lines-537-537",
+          "lines-539-544",
+          "lines-546-546",
+          "lines-548-550",
+          "lines-552-552",
+          "lines-554-555",
+          "lines-557-557",
+          "lines-559-564",
+          "lines-566-566",
+          "lines-568-569",
+          "lines-571-571",
+          "lines-573-574",
+          "lines-576-576",
+          "lines-578-587",
+          "lines-589-589",
+          "lines-591-592",
+          "lines-594-594",
+          "lines-596-596",
+          "lines-598-598",
+          "lines-600-600",
+          "lines-602-602",
+          "lines-604-605",
+          "lines-606-606",
+          "lines-608-621",
+          "lines-623-623",
+          "lines-625-628",
+          "lines-630-635",
+          "lines-637-640",
+          "lines-644-644"
+        ]
+      }
+    },
+    {
+      "id": "lines-1-2",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          1,
+          2
+        ]
+      },
+      "text": "README FILE FOR DAILY GLOBAL HISTORICAL CLIMATOLOGY NETWORK (GHCN-DAILY) \nVersion 3.35",
+      "data": {
+        "role": "paragraph",
+        "markdown": "README FILE FOR DAILY GLOBAL HISTORICAL CLIMATOLOGY NETWORK (GHCN-DAILY)  Version 3.35"
+      }
+    },
+    {
+      "id": "lines-4-5",
+      "kind": "code",
+      "source": {
+        "lines": [
+          4,
+          5
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\nHow to cite:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\nHow to cite:\n```"
+      }
+    },
+    {
+      "id": "lines-7-9",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          7,
+          9
+        ]
+      },
+      "text": "Note that the GHCN-Daily dataset itself now has a DOI (Digital Object Identifier)\nso it may be relevant to cite both the methods/overview journal article as well \nas the specific version of the dataset used.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Note that the GHCN-Daily dataset itself now has a DOI (Digital Object Identifier) so it may be relevant to cite both the methods/overview journal article as well  as the specific version of the dataset used."
+      }
+    },
+    {
+      "id": "lines-11-14",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          11,
+          14
+        ]
+      },
+      "text": "The journal article describing GHCN-Daily is:\nMenne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview \nof the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric \nand Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "The journal article describing GHCN-Daily is: Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview  of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric  and Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1."
+      }
+    },
+    {
+      "id": "lines-16-22",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          16,
+          22
+        ]
+      },
+      "text": "To acknowledge the specific version of the dataset used, please cite:\nMenne, M.J., I. Durre, B. Korzeniewski, S. McNeill, K. Thomas, X. Yin, S. Anthony, R. Ray, \nR.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - \nDaily (GHCN-Daily), Version 3. [indicate subset used following decimal, \ne.g. Version 3.12]. \nNOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "paragraph",
+        "markdown": "To acknowledge the specific version of the dataset used, please cite: Menne, M.J., I. Durre, B. Korzeniewski, S. McNeill, K. Thomas, X. Yin, S. Anthony, R. Ray,  R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network -  Daily (GHCN-Daily), Version 3. \\[indicate subset used following decimal,  e.g. Version 3.12\\].  NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ \\[access date\\]. --------------------------------------------------------------------------------"
+      }
+    },
+    {
+      "id": "lines-24-24",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          24,
+          24
+        ]
+      },
+      "text": "I. DOWNLOAD QUICK START",
+      "data": {
+        "role": "heading",
+        "markdown": "## I. DOWNLOAD QUICK START"
+      }
+    },
+    {
+      "id": "lines-26-26",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          26,
+          26
+        ]
+      },
+      "text": "Start by downloading \"ghcnd-stations.txt,\" which has metadata for all stations.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Start by downloading \"ghcnd-stations.txt,\" which has metadata for all stations."
+      }
+    },
+    {
+      "id": "lines-28-28",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          28,
+          28
+        ]
+      },
+      "text": "Then download one of the following TAR files:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Then download one of the following TAR files:"
+      }
+    },
+    {
+      "id": "lines-30-33",
+      "kind": "code",
+      "source": {
+        "lines": [
+          30,
+          33
+        ]
+      },
+      "text": "  - \"ghcnd-all.tar.gz\" if you want all of GHCN-Daily, OR\n  - \"ghcnd-gsn.tar.gz\" if you only want the GCOS Surface Network (GSN), OR\n  - \"ghcnd-hcn.tar.gz\" if you only want the U.S. Historical Climatology Network \n    (U.S. HCN).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n  - \"ghcnd-all.tar.gz\" if you want all of GHCN-Daily, OR\n  - \"ghcnd-gsn.tar.gz\" if you only want the GCOS Surface Network (GSN), OR\n  - \"ghcnd-hcn.tar.gz\" if you only want the U.S. Historical Climatology Network \n    (U.S. HCN).\n```"
+      }
+    },
+    {
+      "id": "lines-35-36",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          35,
+          36
+        ]
+      },
+      "text": "Then uncompress and untar the contents of the tar file, \ne.g., by using the following Linux command:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Then uncompress and untar the contents of the tar file,  e.g., by using the following Linux command:"
+      }
+    },
+    {
+      "id": "lines-38-38",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          38,
+          38
+        ]
+      },
+      "text": "tar xzvf ghcnd_xxx.tar.gz",
+      "data": {
+        "role": "paragraph",
+        "markdown": "tar xzvf ghcnd\\_xxx.tar.gz"
+      }
+    },
+    {
+      "id": "lines-40-41",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          40,
+          41
+        ]
+      },
+      "text": "Where \"xxx\" stands for \"all\", \"hcn\", or \"gsn\" as applicable. The files will be \nextracted into a subdirectory under the directory where the command is issued.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Where \"xxx\" stands for \"all\", \"hcn\", or \"gsn\" as applicable. The files will be  extracted into a subdirectory under the directory where the command is issued."
+      }
+    },
+    {
+      "id": "lines-43-43",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "text": "ALTERNATIVELY, if you only need data for one station:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "ALTERNATIVELY, if you only need data for one station:"
+      }
+    },
+    {
+      "id": "lines-45-49",
+      "kind": "code",
+      "source": {
+        "lines": [
+          45,
+          49
+        ]
+      },
+      "text": "  - Find the station's name in \"ghcnd-stations.txt\" and note its station\n    identification code (e.g., PHOENIX AP (Airport) is \"USW00023183\"); and\n  - Download the data file (i.e., \".dly\" file) that corresponds to this code\n    (e.g., \"USW00023183.dly\" has the data for PHOENIX AP).  \n    Note that the \".dly\" file is located in the \"all\" subdirectory.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n  - Find the station's name in \"ghcnd-stations.txt\" and note its station\n    identification code (e.g., PHOENIX AP (Airport) is \"USW00023183\"); and\n  - Download the data file (i.e., \".dly\" file) that corresponds to this code\n    (e.g., \"USW00023183.dly\" has the data for PHOENIX AP).  \n    Note that the \".dly\" file is located in the \"all\" subdirectory.\n```"
+      }
+    },
+    {
+      "id": "lines-51-52",
+      "kind": "code",
+      "source": {
+        "lines": [
+          51,
+          52
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-54-54",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          54,
+          54
+        ]
+      },
+      "text": "II. CONTENTS OF ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily",
+      "data": {
+        "role": "heading",
+        "markdown": "## II. CONTENTS OF ftp://ftp.ncdc.noaa.gov/pub/data/ghcn/daily"
+      }
+    },
+    {
+      "id": "lines-56-81",
+      "kind": "code",
+      "source": {
+        "lines": [
+          56,
+          81
+        ]
+      },
+      "text": "all:                  Directory with \".dly\" files for all of GHCN-Daily\ngsn:                  Directory with \".dly\" files for the GCOS Surface Network \n                      (GSN)\nhcn:                  Directory with \".dly\" files for U.S. HCN\nby_year:              Directory with GHCN Daily files parsed into yearly\n                      subsets with observation times where available.  See the\n\t\t      /by_year/readme.txt and \n\t\t      /by_year/ghcn-daily-by_year-format.rtf \n\t\t      files for further details\nby_station:           Directory of GHCN daily station data in period of record\n                      comma separate (csv) files.  See readme-by_station.txt\n                      for additional details\ngrid:\t              Directory with the GHCN-Daily gridded dataset known \n                      as HadGHCND\npapers:\t\t      Directory with pdf versions of journal articles relevant \n                      to the GHCN-Daily dataset\nfigures:\t      Directory containing figures that summarize the inventory \n                      and processing of GHCN-Daily station records\nsuperghcnd:\t      Directory containing a comma delimited format of GHCN-Daily\n                      with station metadata integrated into the data.  Two files \n\t\t      are provided each day.  The superghcnd_full file contains\n\t\t      all GHCN-Daily data in comma delimited format and the \n\t\t      superghcnd_diff file which contains the differences in\n\t\t      the dataset between two successive update runs.  See\n\t\t      the readme.txt file in the superghcnd directory for more\n\t\t      details.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nall:                  Directory with \".dly\" files for all of GHCN-Daily\ngsn:                  Directory with \".dly\" files for the GCOS Surface Network \n                      (GSN)\nhcn:                  Directory with \".dly\" files for U.S. HCN\nby_year:              Directory with GHCN Daily files parsed into yearly\n                      subsets with observation times where available.  See the\n\t\t      /by_year/readme.txt and \n\t\t      /by_year/ghcn-daily-by_year-format.rtf \n\t\t      files for further details\nby_station:           Directory of GHCN daily station data in period of record\n                      comma separate (csv) files.  See readme-by_station.txt\n                      for additional details\ngrid:\t              Directory with the GHCN-Daily gridded dataset known \n                      as HadGHCND\npapers:\t\t      Directory with pdf versions of journal articles relevant \n                      to the GHCN-Daily dataset\nfigures:\t      Directory containing figures that summarize the inventory \n                      and processing of GHCN-Daily station records\nsuperghcnd:\t      Directory containing a comma delimited format of GHCN-Daily\n                      with station metadata integrated into the data.  Two files \n\t\t      are provided each day.  The superghcnd_full file contains\n\t\t      all GHCN-Daily data in comma delimited format and the \n\t\t      superghcnd_diff file which contains the differences in\n\t\t      the dataset between two successive update runs.  See\n\t\t      the readme.txt file in the superghcnd directory for more\n\t\t      details.\n```"
+      }
+    },
+    {
+      "id": "lines-83-85",
+      "kind": "code",
+      "source": {
+        "lines": [
+          83,
+          85
+        ]
+      },
+      "text": "ghcnd-all.tar.gz:  TAR file of the GZIP-compressed files in the \"all\" directory\nghcnd-gsn.tar.gz:  TAR file of the GZIP-compressed \"gsn\" directory\nghcnd-hcn.tar.gz:  TAR file of the GZIP-compressed \"hcn\" directory",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nghcnd-all.tar.gz:  TAR file of the GZIP-compressed files in the \"all\" directory\nghcnd-gsn.tar.gz:  TAR file of the GZIP-compressed \"gsn\" directory\nghcnd-hcn.tar.gz:  TAR file of the GZIP-compressed \"hcn\" directory\n```"
+      }
+    },
+    {
+      "id": "lines-87-95",
+      "kind": "code",
+      "source": {
+        "lines": [
+          87,
+          95
+        ]
+      },
+      "text": "ghcnd-countries.txt:  List of country codes (FIPS) and names\nghcnd-inventory.txt:  File listing the periods of record for each station and \n                      element\nghcnd-stations.txt:   List of stations and their metadata (e.g., coordinates)\nghcnd-states.txt:     List of U.S. state and Canadian Province codes \n                      used in ghcnd-stations.txt\nghcnd-version.txt:    File that specifies the current version of GHCN Daily\nmingle-list.txt:      File that provides a list of each source and source identifiers\n  \t              associated with each GHCN-Daily station.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nghcnd-countries.txt:  List of country codes (FIPS) and names\nghcnd-inventory.txt:  File listing the periods of record for each station and \n                      element\nghcnd-stations.txt:   List of stations and their metadata (e.g., coordinates)\nghcnd-states.txt:     List of U.S. state and Canadian Province codes \n                      used in ghcnd-stations.txt\nghcnd-version.txt:    File that specifies the current version of GHCN Daily\nmingle-list.txt:      File that provides a list of each source and source identifiers\n  \t              associated with each GHCN-Daily station.\n```"
+      }
+    },
+    {
+      "id": "lines-97-98",
+      "kind": "code",
+      "source": {
+        "lines": [
+          97,
+          98
+        ]
+      },
+      "text": "readme.txt:           This file\nstatus.txt:           Notes on the current status of GHCN-Daily",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nreadme.txt:           This file\nstatus.txt:           Notes on the current status of GHCN-Daily\n```"
+      }
+    },
+    {
+      "id": "lines-100-101",
+      "kind": "code",
+      "source": {
+        "lines": [
+          100,
+          101
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-103-103",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "text": "III. FORMAT OF DATA FILES (\".dly\" FILES)",
+      "data": {
+        "role": "heading",
+        "markdown": "## III. FORMAT OF DATA FILES (\".dly\" FILES)"
+      }
+    },
+    {
+      "id": "lines-105-107",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          105,
+          107
+        ]
+      },
+      "text": "Each \".dly\" file contains data for one station.  The name of the file\ncorresponds to a station's identification code.  For example, \"USC00026481.dly\"\ncontains the data for the station with the identification code USC00026481).",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Each \".dly\" file contains data for one station.  The name of the file corresponds to a station's identification code.  For example, \"USC00026481.dly\" contains the data for the station with the identification code USC00026481)."
+      }
+    },
+    {
+      "id": "lines-109-110",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          109,
+          110
+        ]
+      },
+      "text": "Each record in a file contains one month of daily data.  The variables on each\nline include the following:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Each record in a file contains one month of daily data.  The variables on each line include the following:"
+      }
+    },
+    {
+      "id": "lines-112-134",
+      "kind": "code",
+      "source": {
+        "lines": [
+          112,
+          134
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nYEAR         12-15   Integer\nMONTH        16-17   Integer\nELEMENT      18-21   Character\nVALUE1       22-26   Integer\nMFLAG1       27-27   Character\nQFLAG1       28-28   Character\nSFLAG1       29-29   Character\nVALUE2       30-34   Integer\nMFLAG2       35-35   Character\nQFLAG2       36-36   Character\nSFLAG2       37-37   Character\n  .           .          .\n  .           .          .\n  .           .          .\nVALUE31    262-266   Integer\nMFLAG31    267-267   Character\nQFLAG31    268-268   Character\nSFLAG31    269-269   Character\n------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nYEAR         12-15   Integer\nMONTH        16-17   Integer\nELEMENT      18-21   Character\nVALUE1       22-26   Integer\nMFLAG1       27-27   Character\nQFLAG1       28-28   Character\nSFLAG1       29-29   Character\nVALUE2       30-34   Integer\nMFLAG2       35-35   Character\nQFLAG2       36-36   Character\nSFLAG2       37-37   Character\n  .           .          .\n  .           .          .\n  .           .          .\nVALUE31    262-266   Integer\nMFLAG31    267-267   Character\nQFLAG31    268-268   Character\nSFLAG31    269-269   Character\n------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-136-136",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          136,
+          136
+        ]
+      },
+      "text": "These variables have the following definitions:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "These variables have the following definitions:"
+      }
+    },
+    {
+      "id": "lines-138-140",
+      "kind": "code",
+      "source": {
+        "lines": [
+          138,
+          140
+        ]
+      },
+      "text": "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata.\nYEAR       is the year of the record.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata.\nYEAR       is the year of the record.\n```"
+      }
+    },
+    {
+      "id": "lines-142-142",
+      "kind": "code",
+      "source": {
+        "lines": [
+          142,
+          142
+        ]
+      },
+      "text": "MONTH      is the month of the record.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nMONTH      is the month of the record.\n```"
+      }
+    },
+    {
+      "id": "lines-144-145",
+      "kind": "code",
+      "source": {
+        "lines": [
+          144,
+          145
+        ]
+      },
+      "text": "ELEMENT    is the element type.   There are five core elements as well as a number\n           of addition elements.  ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nELEMENT    is the element type.   There are five core elements as well as a number\n           of addition elements.  \n```"
+      }
+    },
+    {
+      "id": "lines-147-147",
+      "kind": "code",
+      "source": {
+        "lines": [
+          147,
+          147
+        ]
+      },
+      "text": "\t   The five core elements are:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t   The five core elements are:\n```"
+      }
+    },
+    {
+      "id": "lines-149-153",
+      "kind": "code",
+      "source": {
+        "lines": [
+          149,
+          153
+        ]
+      },
+      "text": "           PRCP = Precipitation (tenths of mm)\n   \t   SNOW = Snowfall (mm)\n\t   SNWD = Snow depth (mm)\n           TMAX = Maximum temperature (tenths of degrees C)\n           TMIN = Minimum temperature (tenths of degrees C)",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           PRCP = Precipitation (tenths of mm)\n   \t   SNOW = Snowfall (mm)\n\t   SNWD = Snow depth (mm)\n           TMAX = Maximum temperature (tenths of degrees C)\n           TMIN = Minimum temperature (tenths of degrees C)\n```"
+      }
+    },
+    {
+      "id": "lines-155-155",
+      "kind": "code",
+      "source": {
+        "lines": [
+          155,
+          155
+        ]
+      },
+      "text": "\t   The other elements are:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t   The other elements are:\n```"
+      }
+    },
+    {
+      "id": "lines-157-213",
+      "kind": "code",
+      "source": {
+        "lines": [
+          157,
+          213
+        ]
+      },
+      "text": "\t   ACMC = Average cloudiness midnight to midnight from 30-second \n\t          ceilometer data (percent)\n\t   ACMH = Average cloudiness midnight to midnight from \n\t          manual observations (percent)\n           ACSC = Average cloudiness sunrise to sunset from 30-second \n\t          ceilometer data (percent)\n\t   ACSH = Average cloudiness sunrise to sunset from manual \n\t          observations (percent)\n           ADPT = Average Dew Point Temperature for the day (tenths of degrees C)\n           ASLP = Average Sea Level Pressure for the day (hPa * 10)\n           ASTP = Average Station Level Pressure for the day (hPa * 10)\n           AWBT = Average Wet Bulb Temperature for the day (tenths of degrees C)\n           AWDR = Average daily wind direction (degrees)\n\t   AWND = Average daily wind speed (tenths of meters per second)\n\t   DAEV = Number of days included in the multiday evaporation\n\t          total (MDEV)\n\t   DAPR = Number of days included in the multiday precipiation \n\t          total (MDPR)\n           DASF = Number of days included in the multiday snowfall \n\t          total (MDSF)\t\t  \n\t   DATN = Number of days included in the multiday minimum temperature \n\t         (MDTN)\n\t   DATX = Number of days included in the multiday maximum temperature \n\t          (MDTX)\n           DAWM = Number of days included in the multiday wind movement\n\t          (MDWM)\n\t   DWPR = Number of days with non-zero precipitation included in \n\t          multiday precipitation total (MDPR)\n\t   EVAP = Evaporation of water from evaporation pan (tenths of mm)\n\t   FMTM = Time of fastest mile or fastest 1-minute wind \n\t          (hours and minutes, i.e., HHMM)\n\t   FRGB = Base of frozen ground layer (cm)\n\t   FRGT = Top of frozen ground layer (cm)\n\t   FRTH = Thickness of frozen ground layer (cm)\n\t   GAHT = Difference between river and gauge height (cm)\n\t   MDEV = Multiday evaporation total (tenths of mm; use with DAEV)\n\t   MDPR = Multiday precipitation total (tenths of mm; use with DAPR and \n\t          DWPR, if available)\n\t   MDSF = Multiday snowfall total \n\t   MDTN = Multiday minimum temperature (tenths of degrees C; use with \n\t          DATN)\n\t   MDTX = Multiday maximum temperature (tenths of degress C; use with \n\t          DATX)\n\t   MDWM = Multiday wind movement (km)\n           MNPN = Daily minimum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n           MXPN = Daily maximum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n\t   PGTM = Peak gust time (hours and minutes, i.e., HHMM)\n\t   PSUN = Daily percent of possible sunshine (percent)\n           RHAV = Average relative humidity for the day (percent)\n           RHMN = Minimum relative humidity for the day (percent)\n           RHMX = Maximum relative humidity for the day (percent)\n\t   SN*# = Minimum soil temperature (tenths of degrees C)\n\t          where * corresponds to a code\n\t          for ground cover and # corresponds to a code for soil \n\t\t  depth.  ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t   ACMC = Average cloudiness midnight to midnight from 30-second \n\t          ceilometer data (percent)\n\t   ACMH = Average cloudiness midnight to midnight from \n\t          manual observations (percent)\n           ACSC = Average cloudiness sunrise to sunset from 30-second \n\t          ceilometer data (percent)\n\t   ACSH = Average cloudiness sunrise to sunset from manual \n\t          observations (percent)\n           ADPT = Average Dew Point Temperature for the day (tenths of degrees C)\n           ASLP = Average Sea Level Pressure for the day (hPa * 10)\n           ASTP = Average Station Level Pressure for the day (hPa * 10)\n           AWBT = Average Wet Bulb Temperature for the day (tenths of degrees C)\n           AWDR = Average daily wind direction (degrees)\n\t   AWND = Average daily wind speed (tenths of meters per second)\n\t   DAEV = Number of days included in the multiday evaporation\n\t          total (MDEV)\n\t   DAPR = Number of days included in the multiday precipiation \n\t          total (MDPR)\n           DASF = Number of days included in the multiday snowfall \n\t          total (MDSF)\t\t  \n\t   DATN = Number of days included in the multiday minimum temperature \n\t         (MDTN)\n\t   DATX = Number of days included in the multiday maximum temperature \n\t          (MDTX)\n           DAWM = Number of days included in the multiday wind movement\n\t          (MDWM)\n\t   DWPR = Number of days with non-zero precipitation included in \n\t          multiday precipitation total (MDPR)\n\t   EVAP = Evaporation of water from evaporation pan (tenths of mm)\n\t   FMTM = Time of fastest mile or fastest 1-minute wind \n\t          (hours and minutes, i.e., HHMM)\n\t   FRGB = Base of frozen ground layer (cm)\n\t   FRGT = Top of frozen ground layer (cm)\n\t   FRTH = Thickness of frozen ground layer (cm)\n\t   GAHT = Difference between river and gauge height (cm)\n\t   MDEV = Multiday evaporation total (tenths of mm; use with DAEV)\n\t   MDPR = Multiday precipitation total (tenths of mm; use with DAPR and \n\t          DWPR, if available)\n\t   MDSF = Multiday snowfall total \n\t   MDTN = Multiday minimum temperature (tenths of degrees C; use with \n\t          DATN)\n\t   MDTX = Multiday maximum temperature (tenths of degress C; use with \n\t          DATX)\n\t   MDWM = Multiday wind movement (km)\n           MNPN = Daily minimum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n           MXPN = Daily maximum temperature of water in an evaporation pan \n\t         (tenths of degrees C)\n\t   PGTM = Peak gust time (hours and minutes, i.e., HHMM)\n\t   PSUN = Daily percent of possible sunshine (percent)\n           RHAV = Average relative humidity for the day (percent)\n           RHMN = Minimum relative humidity for the day (percent)\n           RHMX = Maximum relative humidity for the day (percent)\n\t   SN*# = Minimum soil temperature (tenths of degrees C)\n\t          where * corresponds to a code\n\t          for ground cover and # corresponds to a code for soil \n\t\t  depth.  \n```"
+      }
+    },
+    {
+      "id": "lines-215-224",
+      "kind": "code",
+      "source": {
+        "lines": [
+          215,
+          224
+        ]
+      },
+      "text": "\t\t  Ground cover codes include the following:\n\t\t  0 = unknown\n\t\t  1 = grass\n\t\t  2 = fallow\n\t\t  3 = bare ground\n\t\t  4 = brome grass\n\t\t  5 = sod\n\t\t  6 = straw multch\n\t\t  7 = grass muck\n\t\t  8 = bare muck",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t\t  Ground cover codes include the following:\n\t\t  0 = unknown\n\t\t  1 = grass\n\t\t  2 = fallow\n\t\t  3 = bare ground\n\t\t  4 = brome grass\n\t\t  5 = sod\n\t\t  6 = straw multch\n\t\t  7 = grass muck\n\t\t  8 = bare muck\n```"
+      }
+    },
+    {
+      "id": "lines-226-233",
+      "kind": "code",
+      "source": {
+        "lines": [
+          226,
+          233
+        ]
+      },
+      "text": "\t\t  Depth codes include the following:\n\t\t  1 = 5 cm\n\t\t  2 = 10 cm\n\t\t  3 = 20 cm\n\t\t  4 = 50 cm\n\t\t  5 = 100 cm\n\t\t  6 = 150 cm\n\t\t  7 = 180 cm",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t\t  Depth codes include the following:\n\t\t  1 = 5 cm\n\t\t  2 = 10 cm\n\t\t  3 = 20 cm\n\t\t  4 = 50 cm\n\t\t  5 = 100 cm\n\t\t  6 = 150 cm\n\t\t  7 = 180 cm\n```"
+      }
+    },
+    {
+      "id": "lines-235-269",
+      "kind": "code",
+      "source": {
+        "lines": [
+          235,
+          269
+        ]
+      },
+      "text": "\t   SX*# = Maximum soil temperature (tenths of degrees C) \n\t          where * corresponds to a code for ground cover \n\t\t  and # corresponds to a code for soil depth. \n\t\t  See SN*# for ground cover and depth codes.\n           TAXN = Average daily temperature computed as \n                  (TMAX+TMIN)/2.0 (tenths of degrees C) \n           TAVG = Average daily temperature (tenths of degrees C)\n\t          [Note that TAVG from source 'S' corresponds\n\t\t   to an average of hourly readings for the period\n\t\t   ending at 2400 UTC rather than local midnight or other\n                   Local Standard Time according to a specific \n                   Met Service's protocol]\n                  [For sources other than 'S' TAVG is computed in a \n                   variety of ways including\n                   traditional fixed hours of the day whereas TAXN\n                  is solely computed as (TMAX+TMIN)/2.0]\n           THIC = Thickness of ice on water (tenths of mm)\t\n \t   TOBS = Temperature at the time of observation (tenths of degrees C)\n\t   TSUN = Daily total sunshine (minutes)\n\t   WDF1 = Direction of fastest 1-minute wind (degrees)\n\t   WDF2 = Direction of fastest 2-minute wind (degrees)\n\t   WDF5 = Direction of fastest 5-second wind (degrees)\n\t   WDFG = Direction of peak wind gust (degrees)\n\t   WDFI = Direction of highest instantaneous wind (degrees)\n\t   WDFM = Fastest mile wind direction (degrees)\n           WDMV = 24-hour wind movement (km)\t   \n           WESD = Water equivalent of snow on the ground (tenths of mm)\n\t   WESF = Water equivalent of snowfall (tenths of mm)\n\t   WSF1 = Fastest 1-minute wind speed (tenths of meters per second)\n\t   WSF2 = Fastest 2-minute wind speed (tenths of meters per second)\n\t   WSF5 = Fastest 5-second wind speed (tenths of meters per second)\n\t   WSFG = Peak gust wind speed (tenths of meters per second)\n\t   WSFI = Highest instantaneous wind speed (tenths of meters per second)\n\t   WSFM = Fastest mile wind speed (tenths of meters per second)\n\t   WT** = Weather Type where ** has one of the following values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t   SX*# = Maximum soil temperature (tenths of degrees C) \n\t          where * corresponds to a code for ground cover \n\t\t  and # corresponds to a code for soil depth. \n\t\t  See SN*# for ground cover and depth codes.\n           TAXN = Average daily temperature computed as \n                  (TMAX+TMIN)/2.0 (tenths of degrees C) \n           TAVG = Average daily temperature (tenths of degrees C)\n\t          [Note that TAVG from source 'S' corresponds\n\t\t   to an average of hourly readings for the period\n\t\t   ending at 2400 UTC rather than local midnight or other\n                   Local Standard Time according to a specific \n                   Met Service's protocol]\n                  [For sources other than 'S' TAVG is computed in a \n                   variety of ways including\n                   traditional fixed hours of the day whereas TAXN\n                  is solely computed as (TMAX+TMIN)/2.0]\n           THIC = Thickness of ice on water (tenths of mm)\t\n \t   TOBS = Temperature at the time of observation (tenths of degrees C)\n\t   TSUN = Daily total sunshine (minutes)\n\t   WDF1 = Direction of fastest 1-minute wind (degrees)\n\t   WDF2 = Direction of fastest 2-minute wind (degrees)\n\t   WDF5 = Direction of fastest 5-second wind (degrees)\n\t   WDFG = Direction of peak wind gust (degrees)\n\t   WDFI = Direction of highest instantaneous wind (degrees)\n\t   WDFM = Fastest mile wind direction (degrees)\n           WDMV = 24-hour wind movement (km)\t   \n           WESD = Water equivalent of snow on the ground (tenths of mm)\n\t   WESF = Water equivalent of snowfall (tenths of mm)\n\t   WSF1 = Fastest 1-minute wind speed (tenths of meters per second)\n\t   WSF2 = Fastest 2-minute wind speed (tenths of meters per second)\n\t   WSF5 = Fastest 5-second wind speed (tenths of meters per second)\n\t   WSFG = Peak gust wind speed (tenths of meters per second)\n\t   WSFI = Highest instantaneous wind speed (tenths of meters per second)\n\t   WSFM = Fastest mile wind speed (tenths of meters per second)\n\t   WT** = Weather Type where ** has one of the following values:\n```"
+      }
+    },
+    {
+      "id": "lines-271-294",
+      "kind": "code",
+      "source": {
+        "lines": [
+          271,
+          294
+        ]
+      },
+      "text": "                  01 = Fog, ice fog, or freezing fog (may include heavy fog)\n                  02 = Heavy fog or heaving freezing fog (not always \n\t\t       distinquished from fog)\n                  03 = Thunder\n                  04 = Ice pellets, sleet, snow pellets, or small hail \n                  05 = Hail (may include small hail)\n                  06 = Glaze or rime \n                  07 = Dust, volcanic ash, blowing dust, blowing sand, or \n\t\t       blowing obstruction\n                  08 = Smoke or haze \n                  09 = Blowing or drifting snow\n                  10 = Tornado, waterspout, or funnel cloud \n                  11 = High or damaging winds\n                  12 = Blowing spray\n                  13 = Mist\n                  14 = Drizzle\n                  15 = Freezing drizzle \n                  16 = Rain (may include freezing rain, drizzle, and\n\t\t       freezing drizzle) \n                  17 = Freezing rain \n                  18 = Snow, snow pellets, snow grains, or ice crystals\n                  19 = Unknown source of precipitation \n                  21 = Ground fog \n                  22 = Ice fog or freezing fog",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n                  01 = Fog, ice fog, or freezing fog (may include heavy fog)\n                  02 = Heavy fog or heaving freezing fog (not always \n\t\t       distinquished from fog)\n                  03 = Thunder\n                  04 = Ice pellets, sleet, snow pellets, or small hail \n                  05 = Hail (may include small hail)\n                  06 = Glaze or rime \n                  07 = Dust, volcanic ash, blowing dust, blowing sand, or \n\t\t       blowing obstruction\n                  08 = Smoke or haze \n                  09 = Blowing or drifting snow\n                  10 = Tornado, waterspout, or funnel cloud \n                  11 = High or damaging winds\n                  12 = Blowing spray\n                  13 = Mist\n                  14 = Drizzle\n                  15 = Freezing drizzle \n                  16 = Rain (may include freezing rain, drizzle, and\n\t\t       freezing drizzle) \n                  17 = Freezing rain \n                  18 = Snow, snow pellets, snow grains, or ice crystals\n                  19 = Unknown source of precipitation \n                  21 = Ground fog \n                  22 = Ice fog or freezing fog\n```"
+      }
+    },
+    {
+      "id": "lines-296-297",
+      "kind": "code",
+      "source": {
+        "lines": [
+          296,
+          297
+        ]
+      },
+      "text": "            WV** = Weather in the Vicinity where ** has one of the following \n\t           values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n            WV** = Weather in the Vicinity where ** has one of the following \n\t           values:\n```"
+      }
+    },
+    {
+      "id": "lines-299-303",
+      "kind": "code",
+      "source": {
+        "lines": [
+          299,
+          303
+        ]
+      },
+      "text": "\t\t   01 = Fog, ice fog, or freezing fog (may include heavy fog)\n\t\t   03 = Thunder\n\t\t   07 = Ash, dust, sand, or other blowing obstruction\n\t\t   18 = Snow or ice crystals\n\t\t   20 = Rain or snow shower",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t\t   01 = Fog, ice fog, or freezing fog (may include heavy fog)\n\t\t   03 = Thunder\n\t\t   07 = Ash, dust, sand, or other blowing obstruction\n\t\t   18 = Snow or ice crystals\n\t\t   20 = Rain or snow shower\n```"
+      }
+    },
+    {
+      "id": "lines-305-305",
+      "kind": "code",
+      "source": {
+        "lines": [
+          305,
+          305
+        ]
+      },
+      "text": "VALUE1     is the value on the first day of the month (missing = -9999).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nVALUE1     is the value on the first day of the month (missing = -9999).\n```"
+      }
+    },
+    {
+      "id": "lines-307-308",
+      "kind": "code",
+      "source": {
+        "lines": [
+          307,
+          308
+        ]
+      },
+      "text": "MFLAG1     is the measurement flag for the first day of the month.  There are\n           ten possible values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nMFLAG1     is the measurement flag for the first day of the month.  There are\n           ten possible values:\n```"
+      }
+    },
+    {
+      "id": "lines-310-332",
+      "kind": "code",
+      "source": {
+        "lines": [
+          310,
+          332
+        ]
+      },
+      "text": "           Blank = no measurement information applicable\n           A     = precipitation total from one report of 6-hour precipitation amount\n           B     = precipitation total summed from two 12-hour totals\n           C     = precipitation total summed from 3 reports of 6-hour precipitation amount\n           D     = precipitation total summed from four six-hour totals\n           E     = precipitation total from 1 report of 12-hour precipitation amount\n           F     = precipitation total from the summation of 2 reports of 12-hour totals\n           G     = precipitation from 1 report of 24-hour precipitation amount\n\t   H     = for TMAX/TMIN/TAVG represents highest or lowest hourly temperature (TMAX or TMIN) \n\t           or the average of hourly values (TAVG)\n                   for PRCP Station reported '0' as the amount for the day (eg, from hourly, 6-hourly \n                   reports, etc.) or the amount could not be calculated, but at least one occurrence \n                   of precipitation was noted in the present weather observations. This could indicate \n                   that a trace occurred (or more if the value is missing).\n           I     = Station did not report any precipitation data for the day and did not report any \n                   occurrences of precipitation in its present weather observations\n\t   K     = converted from knots \n\t   L     = temperature appears to be lagged with respect to reported\n\t           hour of observation \n           O     = converted from oktas \n\t   P     = identified as \"missing presumed zero\" in DSI 3200 and 3206\n           T     = trace of precipitation, snowfall, or snow depth\n\t   W     = converted from 16-point WBAN code (for wind direction)",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           Blank = no measurement information applicable\n           A     = precipitation total from one report of 6-hour precipitation amount\n           B     = precipitation total summed from two 12-hour totals\n           C     = precipitation total summed from 3 reports of 6-hour precipitation amount\n           D     = precipitation total summed from four six-hour totals\n           E     = precipitation total from 1 report of 12-hour precipitation amount\n           F     = precipitation total from the summation of 2 reports of 12-hour totals\n           G     = precipitation from 1 report of 24-hour precipitation amount\n\t   H     = for TMAX/TMIN/TAVG represents highest or lowest hourly temperature (TMAX or TMIN) \n\t           or the average of hourly values (TAVG)\n                   for PRCP Station reported '0' as the amount for the day (eg, from hourly, 6-hourly \n                   reports, etc.) or the amount could not be calculated, but at least one occurrence \n                   of precipitation was noted in the present weather observations. This could indicate \n                   that a trace occurred (or more if the value is missing).\n           I     = Station did not report any precipitation data for the day and did not report any \n                   occurrences of precipitation in its present weather observations\n\t   K     = converted from knots \n\t   L     = temperature appears to be lagged with respect to reported\n\t           hour of observation \n           O     = converted from oktas \n\t   P     = identified as \"missing presumed zero\" in DSI 3200 and 3206\n           T     = trace of precipitation, snowfall, or snow depth\n\t   W     = converted from 16-point WBAN code (for wind direction)\n```"
+      }
+    },
+    {
+      "id": "lines-334-335",
+      "kind": "code",
+      "source": {
+        "lines": [
+          334,
+          335
+        ]
+      },
+      "text": "QFLAG1     is the quality flag for the first day of the month.  There are \n           fourteen possible values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nQFLAG1     is the quality flag for the first day of the month.  There are \n           fourteen possible values:\n```"
+      }
+    },
+    {
+      "id": "lines-337-352",
+      "kind": "code",
+      "source": {
+        "lines": [
+          337,
+          352
+        ]
+      },
+      "text": "           Blank = did not fail any quality assurance check\n           D     = failed duplicate check\n           G     = failed gap check\n           I     = failed internal consistency check\n           K     = failed streak/frequent-value check\n\t   L     = failed check on length of multiday period \n           M     = failed megaconsistency check\n           N     = failed naught check\n           O     = failed climatological outlier check\n           R     = failed lagged range check\n           S     = failed spatial consistency check\n           T     = failed temporal consistency check\n           W     = temperature too warm for snow\n           X     = failed bounds check\n\t   Z     = flagged as a result of an official Datzilla \n\t           investigation",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           Blank = did not fail any quality assurance check\n           D     = failed duplicate check\n           G     = failed gap check\n           I     = failed internal consistency check\n           K     = failed streak/frequent-value check\n\t   L     = failed check on length of multiday period \n           M     = failed megaconsistency check\n           N     = failed naught check\n           O     = failed climatological outlier check\n           R     = failed lagged range check\n           S     = failed spatial consistency check\n           T     = failed temporal consistency check\n           W     = temperature too warm for snow\n           X     = failed bounds check\n\t   Z     = flagged as a result of an official Datzilla \n\t           investigation\n```"
+      }
+    },
+    {
+      "id": "lines-354-356",
+      "kind": "code",
+      "source": {
+        "lines": [
+          354,
+          356
+        ]
+      },
+      "text": "SFLAG1     is the source flag for the first day of the month.  There are \n           thirty possible values (including blank, upper and \n\t   lower case letters):",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nSFLAG1     is the source flag for the first day of the month.  There are \n           thirty possible values (including blank, upper and \n\t   lower case letters):\n```"
+      }
+    },
+    {
+      "id": "lines-358-420",
+      "kind": "code",
+      "source": {
+        "lines": [
+          358,
+          420
+        ]
+      },
+      "text": "           Blank = No source (i.e., data value missing)\n           0     = U.S. Cooperative Summary of the Day (NCDC DSI-3200)\n           1     = CF6 (form F6) daily climate summaries from the U.S.\n                   National Weather Service\n           2     = Synoptic Summary of the Day (SSOD) \"version 2\", the \n                   successor to GSOD (source 'S')\n           6     = CDMP Cooperative Summary of the Day (NCDC DSI-3206)\n           7     = U.S. Cooperative Summary of the Day -- Transmitted \n\t           via WxCoder3 (NCDC DSI-3207)\n           A     = U.S. Automated Surface Observing System (ASOS) \n                   real-time data (since January 1, 2006)\n\t   a     = Australian data from the Australian Bureau of Meteorology\n           B     = U.S. ASOS data for October 2000-December 2005 (NCDC \n                   DSI-3211)\n\t   b     = Belarus update\n\t   C     = Environment Canada\n\t   D     = Short time delay US National Weather Service CF6 daily \n\t           summaries provided by the High Plains Regional Climate\n\t\t   Center\n           d     = Short time delay US National Weather Service Daily\n                   Summary Message (DSMs) provided by the High Plains \n                   Regional Climate Center\n\t   E     = European Climate Assessment and Dataset (Klein Tank \n\t           et al., 2002)\t   \n           F     = U.S. Fort data \n           G     = Official Global Climate Observing System (GCOS) or \n                   other government-supplied data\n           H     = High Plains Regional Climate Center real-time data\n           I     = International collection (non U.S. data received through\n\t           personal contacts)\n           K     = U.S. Cooperative Summary of the Day data digitized from\n\t           paper observer forms (from 2011 to present)\n           M     = Monthly METAR Extract (additional ASOS data)\n\t   f     = Data provided courtesy of the Fiji Met Service\n           m     = Data from the Mexican National Water Commission (Comision\n\t           National del Agua -- CONAGUA)\n\t   N     = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t   Q     = Data from several African countries that had been \n\t           \"quarantined\", that is, withheld from public release\n\t\t   until permission was granted from the respective \n\t           meteorological services\n           R     = NCEI Reference Network Database (Climate Reference Network\n\t           and Regional Climate Reference Network)\n\t   r     = All-Russian Research Institute of Hydrometeorological \n\t           Information-World Data Center\n           S     = Global Summary of the Day (NCDC DSI-9618)\n                   NOTE: \"S\" values are derived from hourly synoptic reports\n                   exchanged on the Global Telecommunications System (GTS).\n                   Daily values derived in this fashion may differ significantly\n                   from \"true\" daily data, particularly for precipitation\n                   (i.e., use with caution).\n\t   s     = China Meteorological Administration/National Meteorological Information Center/\n\t           Climatic Data Center (http://cdc.cma.gov.cn)\n           T     = SNOwpack TELemtry (SNOTEL) data obtained from the U.S. \n\t           Department of Agriculture's Natural Resources Conservation Service\n\t   U     = Remote Automatic Weather Station (RAWS) data obtained\n\t           from the Western Regional Climate Center\t   \n\t   u     = Ukraine update\t   \n\t   W     = WBAN/ASOS Summary of the Day from NCDC's Integrated \n\t           Surface Data (ISD).  \n           X     = U.S. First-Order Summary of the Day (NCDC DSI-3210)\n\t   Z     = Datzilla official additions or replacements \n\t   z     = Uzbekistan update",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           Blank = No source (i.e., data value missing)\n           0     = U.S. Cooperative Summary of the Day (NCDC DSI-3200)\n           1     = CF6 (form F6) daily climate summaries from the U.S.\n                   National Weather Service\n           2     = Synoptic Summary of the Day (SSOD) \"version 2\", the \n                   successor to GSOD (source 'S')\n           6     = CDMP Cooperative Summary of the Day (NCDC DSI-3206)\n           7     = U.S. Cooperative Summary of the Day -- Transmitted \n\t           via WxCoder3 (NCDC DSI-3207)\n           A     = U.S. Automated Surface Observing System (ASOS) \n                   real-time data (since January 1, 2006)\n\t   a     = Australian data from the Australian Bureau of Meteorology\n           B     = U.S. ASOS data for October 2000-December 2005 (NCDC \n                   DSI-3211)\n\t   b     = Belarus update\n\t   C     = Environment Canada\n\t   D     = Short time delay US National Weather Service CF6 daily \n\t           summaries provided by the High Plains Regional Climate\n\t\t   Center\n           d     = Short time delay US National Weather Service Daily\n                   Summary Message (DSMs) provided by the High Plains \n                   Regional Climate Center\n\t   E     = European Climate Assessment and Dataset (Klein Tank \n\t           et al., 2002)\t   \n           F     = U.S. Fort data \n           G     = Official Global Climate Observing System (GCOS) or \n                   other government-supplied data\n           H     = High Plains Regional Climate Center real-time data\n           I     = International collection (non U.S. data received through\n\t           personal contacts)\n           K     = U.S. Cooperative Summary of the Day data digitized from\n\t           paper observer forms (from 2011 to present)\n           M     = Monthly METAR Extract (additional ASOS data)\n\t   f     = Data provided courtesy of the Fiji Met Service\n           m     = Data from the Mexican National Water Commission (Comision\n\t           National del Agua -- CONAGUA)\n\t   N     = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t   Q     = Data from several African countries that had been \n\t           \"quarantined\", that is, withheld from public release\n\t\t   until permission was granted from the respective \n\t           meteorological services\n           R     = NCEI Reference Network Database (Climate Reference Network\n\t           and Regional Climate Reference Network)\n\t   r     = All-Russian Research Institute of Hydrometeorological \n\t           Information-World Data Center\n           S     = Global Summary of the Day (NCDC DSI-9618)\n                   NOTE: \"S\" values are derived from hourly synoptic reports\n                   exchanged on the Global Telecommunications System (GTS).\n                   Daily values derived in this fashion may differ significantly\n                   from \"true\" daily data, particularly for precipitation\n                   (i.e., use with caution).\n\t   s     = China Meteorological Administration/National Meteorological Information Center/\n\t           Climatic Data Center (http://cdc.cma.gov.cn)\n           T     = SNOwpack TELemtry (SNOTEL) data obtained from the U.S. \n\t           Department of Agriculture's Natural Resources Conservation Service\n\t   U     = Remote Automatic Weather Station (RAWS) data obtained\n\t           from the Western Regional Climate Center\t   \n\t   u     = Ukraine update\t   \n\t   W     = WBAN/ASOS Summary of the Day from NCDC's Integrated \n\t           Surface Data (ISD).  \n           X     = U.S. First-Order Summary of the Day (NCDC DSI-3210)\n\t   Z     = Datzilla official additions or replacements \n\t   z     = Uzbekistan update\n```"
+      }
+    },
+    {
+      "id": "lines-422-425",
+      "kind": "code",
+      "source": {
+        "lines": [
+          422,
+          425
+        ]
+      },
+      "text": "\t   When data are available for the same time from more than one source,\n\t   the highest priority source is chosen according to the following\n\t   priority order (from highest to lowest):\n\t   Z,R,W,D,d,1,0,6,C,X,K,7,F,B,M,f,m,r,E,z,u,b,s,a,G,Q,I,A,N,T,U,H,2,S",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\t   When data are available for the same time from more than one source,\n\t   the highest priority source is chosen according to the following\n\t   priority order (from highest to lowest):\n\t   Z,R,W,D,d,1,0,6,C,X,K,7,F,B,M,f,m,r,E,z,u,b,s,a,G,Q,I,A,N,T,U,H,2,S\n```"
+      }
+    },
+    {
+      "id": "lines-428-428",
+      "kind": "code",
+      "source": {
+        "lines": [
+          428,
+          428
+        ]
+      },
+      "text": "VALUE2     is the value on the second day of the month",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nVALUE2     is the value on the second day of the month\n```"
+      }
+    },
+    {
+      "id": "lines-430-430",
+      "kind": "code",
+      "source": {
+        "lines": [
+          430,
+          430
+        ]
+      },
+      "text": "MFLAG2     is the measurement flag for the second day of the month.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nMFLAG2     is the measurement flag for the second day of the month.\n```"
+      }
+    },
+    {
+      "id": "lines-432-432",
+      "kind": "code",
+      "source": {
+        "lines": [
+          432,
+          432
+        ]
+      },
+      "text": "QFLAG2     is the quality flag for the second day of the month.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nQFLAG2     is the quality flag for the second day of the month.\n```"
+      }
+    },
+    {
+      "id": "lines-434-434",
+      "kind": "code",
+      "source": {
+        "lines": [
+          434,
+          434
+        ]
+      },
+      "text": "SFLAG2     is the source flag for the second day of the month.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nSFLAG2     is the source flag for the second day of the month.\n```"
+      }
+    },
+    {
+      "id": "lines-436-438",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          436,
+          438
+        ]
+      },
+      "text": "... and so on through the 31st day of the month.  Note: If the month has less \nthan 31 days, then the remaining variables are set to missing (e.g., for April, \nVALUE31 = -9999, MFLAG31 = blank, QFLAG31 = blank, SFLAG31 = blank).",
+      "data": {
+        "role": "paragraph",
+        "markdown": "... and so on through the 31st day of the month.  Note: If the month has less  than 31 days, then the remaining variables are set to missing (e.g., for April,  VALUE31 = -9999, MFLAG31 = blank, QFLAG31 = blank, SFLAG31 = blank)."
+      }
+    },
+    {
+      "id": "lines-440-441",
+      "kind": "code",
+      "source": {
+        "lines": [
+          440,
+          441
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-443-443",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          443,
+          443
+        ]
+      },
+      "text": "IV. FORMAT OF \"ghcnd-stations.txt\"",
+      "data": {
+        "role": "heading",
+        "markdown": "## IV. FORMAT OF \"ghcnd-stations.txt\""
+      }
+    },
+    {
+      "id": "lines-445-457",
+      "kind": "code",
+      "source": {
+        "lines": [
+          445,
+          457
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEVATION    32-37   Real\nSTATE        39-40   Character\nNAME         42-71   Character\nGSN FLAG     73-75   Character\nHCN/CRN FLAG 77-79   Character\nWMO ID       81-85   Character\n------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEVATION    32-37   Real\nSTATE        39-40   Character\nNAME         42-71   Character\nGSN FLAG     73-75   Character\nHCN/CRN FLAG 77-79   Character\nWMO ID       81-85   Character\n------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-459-459",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          459,
+          459
+        ]
+      },
+      "text": "These variables have the following definitions:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "These variables have the following definitions:"
+      }
+    },
+    {
+      "id": "lines-461-465",
+      "kind": "code",
+      "source": {
+        "lines": [
+          461,
+          465
+        ]
+      },
+      "text": "ID         is the station identification code.  Note that the first two\n           characters denote the FIPS  country code, the third character \n           is a network code that identifies the station numbering system \n           used, and the remaining eight characters contain the actual \n           station ID. ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nID         is the station identification code.  Note that the first two\n           characters denote the FIPS  country code, the third character \n           is a network code that identifies the station numbering system \n           used, and the remaining eight characters contain the actual \n           station ID. \n```"
+      }
+    },
+    {
+      "id": "lines-467-468",
+      "kind": "code",
+      "source": {
+        "lines": [
+          467,
+          468
+        ]
+      },
+      "text": "           See \"ghcnd-countries.txt\" for a complete list of country codes.\n\t   See \"ghcnd-states.txt\" for a list of state/province/territory codes.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           See \"ghcnd-countries.txt\" for a complete list of country codes.\n\t   See \"ghcnd-states.txt\" for a list of state/province/territory codes.\n```"
+      }
+    },
+    {
+      "id": "lines-470-470",
+      "kind": "code",
+      "source": {
+        "lines": [
+          470,
+          470
+        ]
+      },
+      "text": "           The network code  has the following five values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           The network code  has the following five values:\n```"
+      }
+    },
+    {
+      "id": "lines-472-499",
+      "kind": "code",
+      "source": {
+        "lines": [
+          472,
+          499
+        ]
+      },
+      "text": "           0 = unspecified (station identified by up to eight \n\t       alphanumeric characters)\n\t   1 = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t       based identification number.  To ensure consistency with\n\t       with GHCN Daily, all numbers in the original CoCoRaHS IDs\n\t       have been left-filled to make them all four digits long. \n\t       In addition, the characters \"-\" and \"_\" have been removed \n\t       to ensure that the IDs do not exceed 11 characters when \n\t       preceded by \"US1\". For example, the CoCoRaHS ID \n\t       \"AZ-MR-156\" becomes \"US1AZMR0156\" in GHCN-Daily\n           C = U.S. Cooperative Network identification number (last six \n               characters of the GHCN-Daily ID)\n\t   E = Identification number used in the ECA&D non-blended\n\t       dataset\n\t   M = World Meteorological Organization ID (last five\n\t       characters of the GHCN-Daily ID)\n\t   N = Identification number used in data supplied by a \n\t       National Meteorological or Hydrological Center\n           P = \"Pre-Coop\" (an internal identifier assigned by NCEI for station\n               records collected prior to the establishment of the U.S. Weather\n               Bureau and their management of the U.S. Cooperative (Coop) \n               Observer Program\n\t   R = U.S. Interagency Remote Automatic Weather Station (RAWS)\n\t       identifier\n\t   S = U.S. Natural Resources Conservation Service SNOwpack\n\t       TELemtry (SNOTEL) station identifier\n           W = WBAN identification number (last five characters of the \n               GHCN-Daily ID)",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           0 = unspecified (station identified by up to eight \n\t       alphanumeric characters)\n\t   1 = Community Collaborative Rain, Hail,and Snow (CoCoRaHS)\n\t       based identification number.  To ensure consistency with\n\t       with GHCN Daily, all numbers in the original CoCoRaHS IDs\n\t       have been left-filled to make them all four digits long. \n\t       In addition, the characters \"-\" and \"_\" have been removed \n\t       to ensure that the IDs do not exceed 11 characters when \n\t       preceded by \"US1\". For example, the CoCoRaHS ID \n\t       \"AZ-MR-156\" becomes \"US1AZMR0156\" in GHCN-Daily\n           C = U.S. Cooperative Network identification number (last six \n               characters of the GHCN-Daily ID)\n\t   E = Identification number used in the ECA&D non-blended\n\t       dataset\n\t   M = World Meteorological Organization ID (last five\n\t       characters of the GHCN-Daily ID)\n\t   N = Identification number used in data supplied by a \n\t       National Meteorological or Hydrological Center\n           P = \"Pre-Coop\" (an internal identifier assigned by NCEI for station\n               records collected prior to the establishment of the U.S. Weather\n               Bureau and their management of the U.S. Cooperative (Coop) \n               Observer Program\n\t   R = U.S. Interagency Remote Automatic Weather Station (RAWS)\n\t       identifier\n\t   S = U.S. Natural Resources Conservation Service SNOwpack\n\t       TELemtry (SNOTEL) station identifier\n           W = WBAN identification number (last five characters of the \n               GHCN-Daily ID)\n```"
+      }
+    },
+    {
+      "id": "lines-501-501",
+      "kind": "code",
+      "source": {
+        "lines": [
+          501,
+          501
+        ]
+      },
+      "text": "LATITUDE   is latitude of the station (in decimal degrees).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nLATITUDE   is latitude of the station (in decimal degrees).\n```"
+      }
+    },
+    {
+      "id": "lines-503-503",
+      "kind": "code",
+      "source": {
+        "lines": [
+          503,
+          503
+        ]
+      },
+      "text": "LONGITUDE  is the longitude of the station (in decimal degrees).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nLONGITUDE  is the longitude of the station (in decimal degrees).\n```"
+      }
+    },
+    {
+      "id": "lines-505-505",
+      "kind": "code",
+      "source": {
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "text": "ELEVATION  is the elevation of the station (in meters, missing = -999.9).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nELEVATION  is the elevation of the station (in meters, missing = -999.9).\n```"
+      }
+    },
+    {
+      "id": "lines-508-508",
+      "kind": "code",
+      "source": {
+        "lines": [
+          508,
+          508
+        ]
+      },
+      "text": "STATE      is the U.S. postal code for the state (for U.S. stations only).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nSTATE      is the U.S. postal code for the state (for U.S. stations only).\n```"
+      }
+    },
+    {
+      "id": "lines-510-510",
+      "kind": "code",
+      "source": {
+        "lines": [
+          510,
+          510
+        ]
+      },
+      "text": "NAME       is the name of the station.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nNAME       is the name of the station.\n```"
+      }
+    },
+    {
+      "id": "lines-512-515",
+      "kind": "code",
+      "source": {
+        "lines": [
+          512,
+          515
+        ]
+      },
+      "text": "GSN FLAG   is a flag that indicates whether the station is part of the GCOS\n           Surface Network (GSN). The flag is assigned by cross-referencing \n           the number in the WMOID field with the official list of GSN \n           stations. There are two possible values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nGSN FLAG   is a flag that indicates whether the station is part of the GCOS\n           Surface Network (GSN). The flag is assigned by cross-referencing \n           the number in the WMOID field with the official list of GSN \n           stations. There are two possible values:\n```"
+      }
+    },
+    {
+      "id": "lines-517-518",
+      "kind": "code",
+      "source": {
+        "lines": [
+          517,
+          518
+        ]
+      },
+      "text": "           Blank = non-GSN station or WMO Station number not available\n           GSN   = GSN station ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           Blank = non-GSN station or WMO Station number not available\n           GSN   = GSN station \n```"
+      }
+    },
+    {
+      "id": "lines-520-522",
+      "kind": "code",
+      "source": {
+        "lines": [
+          520,
+          522
+        ]
+      },
+      "text": "HCN/      is a flag that indicates whether the station is part of the U.S.\nCRN FLAG  Historical Climatology Network (HCN) or U.S. Climate Refererence\n          Network (CRN).  There are three possible values:",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nHCN/      is a flag that indicates whether the station is part of the U.S.\nCRN FLAG  Historical Climatology Network (HCN) or U.S. Climate Refererence\n          Network (CRN).  There are three possible values:\n```"
+      }
+    },
+    {
+      "id": "lines-524-528",
+      "kind": "code",
+      "source": {
+        "lines": [
+          524,
+          528
+        ]
+      },
+      "text": "           Blank = Not a member of the U.S. Historical Climatology \n\t           or U.S. Climate Reference Networks\n           HCN   = U.S. Historical Climatology Network station\n\t   CRN   = U.S. Climate Reference Network or U.S. Regional Climate \n\t           Network Station",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n           Blank = Not a member of the U.S. Historical Climatology \n\t           or U.S. Climate Reference Networks\n           HCN   = U.S. Historical Climatology Network station\n\t   CRN   = U.S. Climate Reference Network or U.S. Regional Climate \n\t           Network Station\n```"
+      }
+    },
+    {
+      "id": "lines-530-532",
+      "kind": "code",
+      "source": {
+        "lines": [
+          530,
+          532
+        ]
+      },
+      "text": "WMO ID     is the World Meteorological Organization (WMO) number for the\n           station.  If the station has no WMO number (or one has not yet \n\t   been matched to this station), then the field is blank.  ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nWMO ID     is the World Meteorological Organization (WMO) number for the\n           station.  If the station has no WMO number (or one has not yet \n\t   been matched to this station), then the field is blank.  \n```"
+      }
+    },
+    {
+      "id": "lines-534-535",
+      "kind": "code",
+      "source": {
+        "lines": [
+          534,
+          535
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-537-537",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          537,
+          537
+        ]
+      },
+      "text": "V. FORMAT OF \"ghcnd-countries.txt\"",
+      "data": {
+        "role": "heading",
+        "markdown": "## V. FORMAT OF \"ghcnd-countries.txt\""
+      }
+    },
+    {
+      "id": "lines-539-544",
+      "kind": "code",
+      "source": {
+        "lines": [
+          539,
+          544
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME          4-64   Character\n------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME          4-64   Character\n------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-546-546",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          546,
+          546
+        ]
+      },
+      "text": "These variables have the following definitions:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "These variables have the following definitions:"
+      }
+    },
+    {
+      "id": "lines-548-550",
+      "kind": "code",
+      "source": {
+        "lines": [
+          548,
+          550
+        ]
+      },
+      "text": "CODE       is the FIPS country code of the country where the station is \n           located (from FIPS Publication 10-4 at \n           www.cia.gov/cia/publications/factbook/appendix/appendix-d.html).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nCODE       is the FIPS country code of the country where the station is \n           located (from FIPS Publication 10-4 at \n           www.cia.gov/cia/publications/factbook/appendix/appendix-d.html).\n```"
+      }
+    },
+    {
+      "id": "lines-552-552",
+      "kind": "code",
+      "source": {
+        "lines": [
+          552,
+          552
+        ]
+      },
+      "text": "NAME       is the name of the country.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nNAME       is the name of the country.\n```"
+      }
+    },
+    {
+      "id": "lines-554-555",
+      "kind": "code",
+      "source": {
+        "lines": [
+          554,
+          555
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-557-557",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          557,
+          557
+        ]
+      },
+      "text": "VI. FORMAT OF \"ghcnd-states.txt\"",
+      "data": {
+        "role": "heading",
+        "markdown": "## VI. FORMAT OF \"ghcnd-states.txt\""
+      }
+    },
+    {
+      "id": "lines-559-564",
+      "kind": "code",
+      "source": {
+        "lines": [
+          559,
+          564
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME         4-50    Character\n------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n------------------------------\nVariable   Columns   Type\n------------------------------\nCODE          1-2    Character\nNAME         4-50    Character\n------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-566-566",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          566,
+          566
+        ]
+      },
+      "text": "These variables have the following definitions:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "These variables have the following definitions:"
+      }
+    },
+    {
+      "id": "lines-568-569",
+      "kind": "code",
+      "source": {
+        "lines": [
+          568,
+          569
+        ]
+      },
+      "text": "CODE       is the POSTAL code of the U.S. state/territory or Canadian \n           province where the station is located ",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nCODE       is the POSTAL code of the U.S. state/territory or Canadian \n           province where the station is located \n```"
+      }
+    },
+    {
+      "id": "lines-571-571",
+      "kind": "code",
+      "source": {
+        "lines": [
+          571,
+          571
+        ]
+      },
+      "text": "NAME       is the name of the state, territory or province.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nNAME       is the name of the state, territory or province.\n```"
+      }
+    },
+    {
+      "id": "lines-573-574",
+      "kind": "code",
+      "source": {
+        "lines": [
+          573,
+          574
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-576-576",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          576,
+          576
+        ]
+      },
+      "text": "VII. FORMAT OF \"ghcnd-inventory.txt\"",
+      "data": {
+        "role": "heading",
+        "markdown": "## VII. FORMAT OF \"ghcnd-inventory.txt\""
+      }
+    },
+    {
+      "id": "lines-578-587",
+      "kind": "code",
+      "source": {
+        "lines": [
+          578,
+          587
+        ]
+      },
+      "text": "------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEMENT      32-35   Character\nFIRSTYEAR    37-40   Integer\nLASTYEAR     42-45   Integer\n------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n------------------------------\nVariable   Columns   Type\n------------------------------\nID            1-11   Character\nLATITUDE     13-20   Real\nLONGITUDE    22-30   Real\nELEMENT      32-35   Character\nFIRSTYEAR    37-40   Integer\nLASTYEAR     42-45   Integer\n------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-589-589",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          589,
+          589
+        ]
+      },
+      "text": "These variables have the following definitions:",
+      "data": {
+        "role": "paragraph",
+        "markdown": "These variables have the following definitions:"
+      }
+    },
+    {
+      "id": "lines-591-592",
+      "kind": "code",
+      "source": {
+        "lines": [
+          591,
+          592
+        ]
+      },
+      "text": "ID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nID         is the station identification code.  Please see \"ghcnd-stations.txt\"\n           for a complete list of stations and their metadata.\n```"
+      }
+    },
+    {
+      "id": "lines-594-594",
+      "kind": "code",
+      "source": {
+        "lines": [
+          594,
+          594
+        ]
+      },
+      "text": "LATITUDE   is the latitude of the station (in decimal degrees).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nLATITUDE   is the latitude of the station (in decimal degrees).\n```"
+      }
+    },
+    {
+      "id": "lines-596-596",
+      "kind": "code",
+      "source": {
+        "lines": [
+          596,
+          596
+        ]
+      },
+      "text": "LONGITUDE  is the longitude of the station (in decimal degrees).",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nLONGITUDE  is the longitude of the station (in decimal degrees).\n```"
+      }
+    },
+    {
+      "id": "lines-598-598",
+      "kind": "code",
+      "source": {
+        "lines": [
+          598,
+          598
+        ]
+      },
+      "text": "ELEMENT    is the element type.  See section III for a definition of elements.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nELEMENT    is the element type.  See section III for a definition of elements.\n```"
+      }
+    },
+    {
+      "id": "lines-600-600",
+      "kind": "code",
+      "source": {
+        "lines": [
+          600,
+          600
+        ]
+      },
+      "text": "FIRSTYEAR  is the first year of unflagged data for the given element.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nFIRSTYEAR  is the first year of unflagged data for the given element.\n```"
+      }
+    },
+    {
+      "id": "lines-602-602",
+      "kind": "code",
+      "source": {
+        "lines": [
+          602,
+          602
+        ]
+      },
+      "text": "LASTYEAR   is the last year of unflagged data for the given element.",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nLASTYEAR   is the last year of unflagged data for the given element.\n```"
+      }
+    },
+    {
+      "id": "lines-604-605",
+      "kind": "code",
+      "source": {
+        "lines": [
+          604,
+          605
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\n--------------------------------------------------------------------------------\n```"
+      }
+    },
+    {
+      "id": "lines-606-606",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          606,
+          606
+        ]
+      },
+      "text": "VIII. FORMAT OF \"mingle-list.txt\"",
+      "data": {
+        "role": "heading",
+        "markdown": "## VIII. FORMAT OF \"mingle-list.txt\""
+      }
+    },
+    {
+      "id": "lines-608-621",
+      "kind": "code",
+      "source": {
+        "lines": [
+          608,
+          621
+        ]
+      },
+      "text": "--------------------------------------------------------------------------------\nVariable                                  Column(s)   Type\n--------------------------------------------------------------------------------\nGHCN-Daily Identifier (ID)                      1-11       Character\nNo of sources assoc. with the station (N)       13-14      Integer\nSource Code of lowest ranking source            16         Character\nSource Idenfier of lowest ranking source        18-28      Character\nSource Code of next lowest ranking source       30         Character\nSource Identifier of next lowest ranking source 32-42\n.\n.\n.\nUp to Nth (highest ranking) source code and source identifier'\n[See section III for a definition of source codes]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n--------------------------------------------------------------------------------\nVariable                                  Column(s)   Type\n--------------------------------------------------------------------------------\nGHCN-Daily Identifier (ID)                      1-11       Character\nNo of sources assoc. with the station (N)       13-14      Integer\nSource Code of lowest ranking source            16         Character\nSource Idenfier of lowest ranking source        18-28      Character\nSource Code of next lowest ranking source       30         Character\nSource Identifier of next lowest ranking source 32-42\n.\n.\n.\nUp to Nth (highest ranking) source code and source identifier'\n[See section III for a definition of source codes]\n```"
+      }
+    },
+    {
+      "id": "lines-623-623",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          623,
+          623
+        ]
+      },
+      "text": "IX.  REFERENCES",
+      "data": {
+        "role": "heading",
+        "markdown": "## IX.  REFERENCES"
+      }
+    },
+    {
+      "id": "lines-625-628",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          625,
+          628
+        ]
+      },
+      "text": "The journal article describing GHCN-Daily is:\nMenne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview \nof the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric \nand Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "The journal article describing GHCN-Daily is: Menne, M.J., I. Durre, R.S. Vose, B.E. Gleason, and T.G. Houston, 2012:  An overview  of the Global Historical Climatology Network-Daily Database.  Journal of Atmospheric  and Oceanic Technology, 29, 897-910, doi:10.1175/JTECH-D-11-00103.1."
+      }
+    },
+    {
+      "id": "lines-630-635",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          630,
+          635
+        ]
+      },
+      "text": "To acknowledge the specific version of the dataset used, please cite:\nMenne, M.J., I. Durre, B. Korzeniewski, S. McNeal, K. Thomas, X. Yin, S. Anthony, R. Ray, \nR.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network - \nDaily (GHCN-Daily), Version 3. [indicate subset used following decimal, \ne.g. Version 3.12]. \nNOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ [access date].",
+      "data": {
+        "role": "paragraph",
+        "markdown": "To acknowledge the specific version of the dataset used, please cite: Menne, M.J., I. Durre, B. Korzeniewski, S. McNeal, K. Thomas, X. Yin, S. Anthony, R. Ray,  R.S. Vose, B.E.Gleason, and T.G. Houston, 2012: Global Historical Climatology Network -  Daily (GHCN-Daily), Version 3. \\[indicate subset used following decimal,  e.g. Version 3.12\\].  NOAA National Climatic Data Center. http://doi.org/10.7289/V5D21VHZ \\[access date\\]."
+      }
+    },
+    {
+      "id": "lines-637-640",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          637,
+          640
+        ]
+      },
+      "text": "Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface\nair temperature and precipitation series for the European Climate Assessment.\nInt. J. of Climatol., 22, 1441-1453.\nData and metadata available at http://eca.knmi.nl",
+      "data": {
+        "role": "paragraph",
+        "markdown": "Klein Tank, A.M.G. and Coauthors, 2002. Daily dataset of 20th-century surface air temperature and precipitation series for the European Climate Assessment. Int. J. of Climatol., 22, 1441-1453. Data and metadata available at http://eca.knmi.nl"
+      }
+    },
+    {
+      "id": "lines-644-644",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          644,
+          644
+        ]
+      },
+      "text": "For additional information, please send an e-mail to ncdc.ghcnd@noaa.gov.",
+      "data": {
+        "role": "paragraph",
+        "markdown": "For additional information, please send an e-mail to ncdc.ghcnd@noaa.gov."
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-1-2",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-4-5",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-7-9",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-11-14",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-16-22",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-24-24",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-26-26",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-28-28",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-30-33",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-35-36",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-38-38",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-40-41",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-43-43",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-45-49",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-51-52",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-54-54",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-56-81",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-83-85",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-87-95",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-97-98",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-100-101",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-103-103",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-105-107",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-109-110",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-112-134",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-136-136",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-138-140",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-142-142",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-144-145",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-147-147",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-149-153",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-155-155",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-157-213",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-215-224",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-226-233",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-235-269",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-271-294",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-296-297",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-299-303",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-305-305",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-307-308",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-310-332",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-334-335",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-337-352",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-354-356",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-358-420",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-422-425",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-428-428",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-430-430",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-432-432",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-434-434",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-436-438",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-440-441",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-443-443",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-445-457",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-459-459",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-461-465",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-467-468",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-470-470",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-472-499",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-501-501",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-503-503",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-505-505",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-508-508",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-510-510",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-512-515",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-517-518",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-520-522",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-524-528",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-530-532",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-534-535",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-537-537",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-539-544",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-546-546",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-548-550",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-552-552",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-554-555",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-557-557",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-559-564",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-566-566",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-568-569",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-571-571",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-573-574",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-576-576",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-578-587",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-589-589",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-591-592",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-594-594",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-596-596",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-598-598",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-600-600",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-602-602",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-604-605",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-606-606",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-608-621",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-623-623",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-625-628",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-630-635",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-637-640",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-644-644",
+      "evidence": {}
+    },
+    {
+      "from": "lines-1-2",
+      "type": "precedes",
+      "to": "lines-4-5",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-4-5",
+      "type": "precedes",
+      "to": "lines-7-9",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-7-9",
+      "type": "precedes",
+      "to": "lines-11-14",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-11-14",
+      "type": "precedes",
+      "to": "lines-16-22",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-16-22",
+      "type": "precedes",
+      "to": "lines-24-24",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-24-24",
+      "type": "precedes",
+      "to": "lines-26-26",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-26-26",
+      "type": "precedes",
+      "to": "lines-28-28",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-28-28",
+      "type": "precedes",
+      "to": "lines-30-33",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-30-33",
+      "type": "precedes",
+      "to": "lines-35-36",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-35-36",
+      "type": "precedes",
+      "to": "lines-38-38",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-38-38",
+      "type": "precedes",
+      "to": "lines-40-41",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-40-41",
+      "type": "precedes",
+      "to": "lines-43-43",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-43-43",
+      "type": "precedes",
+      "to": "lines-45-49",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-45-49",
+      "type": "precedes",
+      "to": "lines-51-52",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-51-52",
+      "type": "precedes",
+      "to": "lines-54-54",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-54-54",
+      "type": "precedes",
+      "to": "lines-56-81",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-56-81",
+      "type": "precedes",
+      "to": "lines-83-85",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-83-85",
+      "type": "precedes",
+      "to": "lines-87-95",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-87-95",
+      "type": "precedes",
+      "to": "lines-97-98",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-97-98",
+      "type": "precedes",
+      "to": "lines-100-101",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-100-101",
+      "type": "precedes",
+      "to": "lines-103-103",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-103-103",
+      "type": "precedes",
+      "to": "lines-105-107",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-105-107",
+      "type": "precedes",
+      "to": "lines-109-110",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-109-110",
+      "type": "precedes",
+      "to": "lines-112-134",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-112-134",
+      "type": "precedes",
+      "to": "lines-136-136",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-136-136",
+      "type": "precedes",
+      "to": "lines-138-140",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-138-140",
+      "type": "precedes",
+      "to": "lines-142-142",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-142-142",
+      "type": "precedes",
+      "to": "lines-144-145",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-144-145",
+      "type": "precedes",
+      "to": "lines-147-147",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-147-147",
+      "type": "precedes",
+      "to": "lines-149-153",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-149-153",
+      "type": "precedes",
+      "to": "lines-155-155",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-155-155",
+      "type": "precedes",
+      "to": "lines-157-213",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-157-213",
+      "type": "precedes",
+      "to": "lines-215-224",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-215-224",
+      "type": "precedes",
+      "to": "lines-226-233",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-226-233",
+      "type": "precedes",
+      "to": "lines-235-269",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-235-269",
+      "type": "precedes",
+      "to": "lines-271-294",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-271-294",
+      "type": "precedes",
+      "to": "lines-296-297",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-296-297",
+      "type": "precedes",
+      "to": "lines-299-303",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-299-303",
+      "type": "precedes",
+      "to": "lines-305-305",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-305-305",
+      "type": "precedes",
+      "to": "lines-307-308",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-307-308",
+      "type": "precedes",
+      "to": "lines-310-332",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-310-332",
+      "type": "precedes",
+      "to": "lines-334-335",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-334-335",
+      "type": "precedes",
+      "to": "lines-337-352",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-337-352",
+      "type": "precedes",
+      "to": "lines-354-356",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-354-356",
+      "type": "precedes",
+      "to": "lines-358-420",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-358-420",
+      "type": "precedes",
+      "to": "lines-422-425",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-422-425",
+      "type": "precedes",
+      "to": "lines-428-428",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-428-428",
+      "type": "precedes",
+      "to": "lines-430-430",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-430-430",
+      "type": "precedes",
+      "to": "lines-432-432",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-432-432",
+      "type": "precedes",
+      "to": "lines-434-434",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-434-434",
+      "type": "precedes",
+      "to": "lines-436-438",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-436-438",
+      "type": "precedes",
+      "to": "lines-440-441",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-440-441",
+      "type": "precedes",
+      "to": "lines-443-443",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-443-443",
+      "type": "precedes",
+      "to": "lines-445-457",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-445-457",
+      "type": "precedes",
+      "to": "lines-459-459",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-459-459",
+      "type": "precedes",
+      "to": "lines-461-465",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-461-465",
+      "type": "precedes",
+      "to": "lines-467-468",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-467-468",
+      "type": "precedes",
+      "to": "lines-470-470",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-470-470",
+      "type": "precedes",
+      "to": "lines-472-499",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-472-499",
+      "type": "precedes",
+      "to": "lines-501-501",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-501-501",
+      "type": "precedes",
+      "to": "lines-503-503",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-503-503",
+      "type": "precedes",
+      "to": "lines-505-505",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-505-505",
+      "type": "precedes",
+      "to": "lines-508-508",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-508-508",
+      "type": "precedes",
+      "to": "lines-510-510",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-510-510",
+      "type": "precedes",
+      "to": "lines-512-515",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-512-515",
+      "type": "precedes",
+      "to": "lines-517-518",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-517-518",
+      "type": "precedes",
+      "to": "lines-520-522",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-520-522",
+      "type": "precedes",
+      "to": "lines-524-528",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-524-528",
+      "type": "precedes",
+      "to": "lines-530-532",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-530-532",
+      "type": "precedes",
+      "to": "lines-534-535",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-534-535",
+      "type": "precedes",
+      "to": "lines-537-537",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-537-537",
+      "type": "precedes",
+      "to": "lines-539-544",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-539-544",
+      "type": "precedes",
+      "to": "lines-546-546",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-546-546",
+      "type": "precedes",
+      "to": "lines-548-550",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-548-550",
+      "type": "precedes",
+      "to": "lines-552-552",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-552-552",
+      "type": "precedes",
+      "to": "lines-554-555",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-554-555",
+      "type": "precedes",
+      "to": "lines-557-557",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-557-557",
+      "type": "precedes",
+      "to": "lines-559-564",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-559-564",
+      "type": "precedes",
+      "to": "lines-566-566",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-566-566",
+      "type": "precedes",
+      "to": "lines-568-569",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-568-569",
+      "type": "precedes",
+      "to": "lines-571-571",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-571-571",
+      "type": "precedes",
+      "to": "lines-573-574",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-573-574",
+      "type": "precedes",
+      "to": "lines-576-576",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-576-576",
+      "type": "precedes",
+      "to": "lines-578-587",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-578-587",
+      "type": "precedes",
+      "to": "lines-589-589",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-589-589",
+      "type": "precedes",
+      "to": "lines-591-592",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-591-592",
+      "type": "precedes",
+      "to": "lines-594-594",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-594-594",
+      "type": "precedes",
+      "to": "lines-596-596",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-596-596",
+      "type": "precedes",
+      "to": "lines-598-598",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-598-598",
+      "type": "precedes",
+      "to": "lines-600-600",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-600-600",
+      "type": "precedes",
+      "to": "lines-602-602",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-602-602",
+      "type": "precedes",
+      "to": "lines-604-605",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-604-605",
+      "type": "precedes",
+      "to": "lines-606-606",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-606-606",
+      "type": "precedes",
+      "to": "lines-608-621",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-608-621",
+      "type": "precedes",
+      "to": "lines-623-623",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-623-623",
+      "type": "precedes",
+      "to": "lines-625-628",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-625-628",
+      "type": "precedes",
+      "to": "lines-630-635",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-630-635",
+      "type": "precedes",
+      "to": "lines-637-640",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-637-640",
+      "type": "precedes",
+      "to": "lines-644-644",
+      "evidence": {
+        "scope": "text"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "TXT",
+    "encoding": "utf-8",
+    "physical_lines": 644
+  }
+}

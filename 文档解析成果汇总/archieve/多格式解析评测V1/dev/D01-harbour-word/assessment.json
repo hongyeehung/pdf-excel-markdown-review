@@ -1,0 +1,2973 @@
+{
+  "source": "harbour-collection-move.docx",
+  "sections": 1,
+  "nodes": {
+    "document": 1,
+    "heading": 5,
+    "paragraph": 263,
+    "figure": 1,
+    "caption": 1,
+    "table": 3,
+    "cell": 256,
+    "comment": 1
+  },
+  "relations": {
+    "contains": 530,
+    "caption_of": 1,
+    "note_for": 1,
+    "precedes": 15
+  },
+  "warnings": 0,
+  "seconds": 0.027,
+  "metrics": [
+    {
+      "label": "表格单元格 F1",
+      "value": 1.0,
+      "num": 512,
+      "den": 512,
+      "unit": "%",
+      "detail": "文字、行列位置与跨度均匹配",
+      "matched": 256,
+      "predicted": 256,
+      "expected": 256
+    },
+    {
+      "label": "合并跨度",
+      "value": 1.0,
+      "num": 4,
+      "den": 4,
+      "unit": "%",
+      "detail": ""
+    },
+    {
+      "label": "重复表头标注",
+      "value": 1.0,
+      "num": 1,
+      "den": 1,
+      "unit": "%",
+      "detail": ""
+    },
+    {
+      "label": "正文字符错误率",
+      "value": 0.0,
+      "num": 0,
+      "den": 509,
+      "unit": "%",
+      "detail": "只忽略空白，越低越好"
+    },
+    {
+      "label": "语义锚点",
+      "value": 1.0,
+      "num": 5,
+      "den": 5,
+      "unit": "%",
+      "detail": "删改、隐藏文字、内容控件、公式、批注范围"
+    }
+  ],
+  "issues": [],
+  "source_view": {
+    "entries": [
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 1
+        },
+        "text": "Harbour Museum Collection Move"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 2
+        },
+        "text": "1. Handoff decision"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 3
+        },
+        "text": "The east lift is available after 09:20. Use Dock B− Use Dock A during the first handoff."
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 4
+        },
+        "text": "Check the portable ramp against item M-0004."
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 5
+        },
+        "text": "Only entries marked Ready may move to the lift lobby. STAGING-SCRATCH-ONLY"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 6
+        },
+        "text": "Handoff owner: Overnight Collections"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 7
+        },
+        "text": "2. Transfer route"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 8
+        },
+        "text": "[图 · Route joining collection store, lift, lobby and dock]"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 9
+        },
+        "text": "Figure 1. Route from collection store to Dock B."
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 10
+        },
+        "text": "Use the measured difference ΔT = T₂ − T₁ at the lift lobby."
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 12
+        },
+        "text": "3. Transport register"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 1
+        },
+        "text": "Crate",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 2
+        },
+        "text": "Item description",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 3
+        },
+        "text": "Before movement",
+        "span": 2
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 5
+        },
+        "text": "Dock status",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 1
+        },
+        "text": "",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 2
+        },
+        "text": "",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 3
+        },
+        "text": "Temperature (°C)",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 4
+        },
+        "text": "Relative humidity (%)",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 5
+        },
+        "text": "",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 1
+        },
+        "text": "M-0001",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 3
+        },
+        "text": "18.3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 4,
+          "column": 1
+        },
+        "text": "M-0002",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 4,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 4,
+          "column": 3
+        },
+        "text": "19.6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 4,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 4,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 5,
+          "column": 1
+        },
+        "text": "M-0003",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 5,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 5,
+          "column": 3
+        },
+        "text": "20.9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 5,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 5,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 6,
+          "column": 1
+        },
+        "text": "M-0004",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 6,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 6,
+          "column": 3
+        },
+        "text": "17.2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 6,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 6,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 7,
+          "column": 1
+        },
+        "text": "M-0005",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 7,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 7,
+          "column": 3
+        },
+        "text": "18.5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 7,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 7,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 8,
+          "column": 1
+        },
+        "text": "M-0006",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 8,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 8,
+          "column": 3
+        },
+        "text": "19.8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 8,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 8,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 9,
+          "column": 1
+        },
+        "text": "M-0007",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 9,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 9,
+          "column": 3
+        },
+        "text": "20.1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 9,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 9,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 10,
+          "column": 1
+        },
+        "text": "M-0008",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 10,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 10,
+          "column": 3
+        },
+        "text": "17.4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 10,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 10,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 11,
+          "column": 1
+        },
+        "text": "M-0009",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 11,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 11,
+          "column": 3
+        },
+        "text": "18.7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 11,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 11,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 12,
+          "column": 1
+        },
+        "text": "M-0010",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 12,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 12,
+          "column": 3
+        },
+        "text": "19.0",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 12,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 12,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 13,
+          "column": 1
+        },
+        "text": "M-0011",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 13,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 13,
+          "column": 3
+        },
+        "text": "20.3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 13,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 13,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 14,
+          "column": 1
+        },
+        "text": "M-0012",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 14,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 14,
+          "column": 3
+        },
+        "text": "17.6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 14,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 14,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 15,
+          "column": 1
+        },
+        "text": "M-0013",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 15,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 15,
+          "column": 3
+        },
+        "text": "18.9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 15,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 15,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 16,
+          "column": 1
+        },
+        "text": "M-0014",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 16,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 16,
+          "column": 3
+        },
+        "text": "19.2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 16,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 16,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 17,
+          "column": 1
+        },
+        "text": "M-0015",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 17,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 17,
+          "column": 3
+        },
+        "text": "20.5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 17,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 17,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 18,
+          "column": 1
+        },
+        "text": "M-0016",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 18,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 18,
+          "column": 3
+        },
+        "text": "17.8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 18,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 18,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 19,
+          "column": 1
+        },
+        "text": "M-0017",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 19,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 19,
+          "column": 3
+        },
+        "text": "18.1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 19,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 19,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 20,
+          "column": 1
+        },
+        "text": "M-0018",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 20,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 20,
+          "column": 3
+        },
+        "text": "19.4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 20,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 20,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 21,
+          "column": 1
+        },
+        "text": "M-0019",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 21,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 21,
+          "column": 3
+        },
+        "text": "20.7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 21,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 21,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 22,
+          "column": 1
+        },
+        "text": "M-0020",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 22,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 22,
+          "column": 3
+        },
+        "text": "17.0",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 22,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 22,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 23,
+          "column": 1
+        },
+        "text": "M-0021",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 23,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 23,
+          "column": 3
+        },
+        "text": "18.3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 23,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 23,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 24,
+          "column": 1
+        },
+        "text": "M-0022",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 24,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 24,
+          "column": 3
+        },
+        "text": "19.6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 24,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 24,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 25,
+          "column": 1
+        },
+        "text": "M-0023",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 25,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 25,
+          "column": 3
+        },
+        "text": "20.9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 25,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 25,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 26,
+          "column": 1
+        },
+        "text": "M-0024",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 26,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 26,
+          "column": 3
+        },
+        "text": "17.2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 26,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 26,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 27,
+          "column": 1
+        },
+        "text": "M-0025",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 27,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 27,
+          "column": 3
+        },
+        "text": "18.5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 27,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 27,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 28,
+          "column": 1
+        },
+        "text": "M-0026",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 28,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 28,
+          "column": 3
+        },
+        "text": "19.8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 28,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 28,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 29,
+          "column": 1
+        },
+        "text": "M-0027",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 29,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 29,
+          "column": 3
+        },
+        "text": "20.1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 29,
+          "column": 4
+        },
+        "text": "0",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 29,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 30,
+          "column": 1
+        },
+        "text": "M-0028",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 30,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 30,
+          "column": 3
+        },
+        "text": "17.4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 30,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 30,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 31,
+          "column": 1
+        },
+        "text": "M-0029",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 31,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 31,
+          "column": 3
+        },
+        "text": "18.7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 31,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 31,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 32,
+          "column": 1
+        },
+        "text": "M-0030",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 32,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 32,
+          "column": 3
+        },
+        "text": "19.0",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 32,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 32,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 33,
+          "column": 1
+        },
+        "text": "M-0031",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 33,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 33,
+          "column": 3
+        },
+        "text": "20.3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 33,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 33,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 34,
+          "column": 1
+        },
+        "text": "M-0032",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 34,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 34,
+          "column": 3
+        },
+        "text": "17.6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 34,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 34,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 35,
+          "column": 1
+        },
+        "text": "M-0033",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 35,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 35,
+          "column": 3
+        },
+        "text": "18.9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 35,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 35,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 36,
+          "column": 1
+        },
+        "text": "M-0034",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 36,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 36,
+          "column": 3
+        },
+        "text": "19.2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 36,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 36,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 37,
+          "column": 1
+        },
+        "text": "M-0035",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 37,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 37,
+          "column": 3
+        },
+        "text": "20.5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 37,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 37,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 38,
+          "column": 1
+        },
+        "text": "M-0036",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 38,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 38,
+          "column": 3
+        },
+        "text": "17.8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 38,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 38,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 39,
+          "column": 1
+        },
+        "text": "M-0037",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 39,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 39,
+          "column": 3
+        },
+        "text": "18.1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 39,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 39,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 40,
+          "column": 1
+        },
+        "text": "M-0038",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 40,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 40,
+          "column": 3
+        },
+        "text": "19.4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 40,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 40,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 41,
+          "column": 1
+        },
+        "text": "M-0039",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 41,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 41,
+          "column": 3
+        },
+        "text": "20.7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 41,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 41,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 42,
+          "column": 1
+        },
+        "text": "M-0040",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 42,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 42,
+          "column": 3
+        },
+        "text": "17.0",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 42,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 42,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 43,
+          "column": 1
+        },
+        "text": "M-0041",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 43,
+          "column": 2
+        },
+        "text": "Coastal survey print, unframed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 43,
+          "column": 3
+        },
+        "text": "18.3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 43,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 43,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 44,
+          "column": 1
+        },
+        "text": "M-0042",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 44,
+          "column": 2
+        },
+        "text": "Linen backing from storage sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 44,
+          "column": 3
+        },
+        "text": "19.6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 44,
+          "column": 4
+        },
+        "text": "39",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 44,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 45,
+          "column": 1
+        },
+        "text": "M-0043",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 45,
+          "column": 2
+        },
+        "text": "Hinged instrument case with empty insert",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 45,
+          "column": 3
+        },
+        "text": "20.9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 45,
+          "column": 4
+        },
+        "text": "40",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 45,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 46,
+          "column": 1
+        },
+        "text": "M-0044",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 46,
+          "column": 2
+        },
+        "text": "Portable ramp for the second trolley",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 46,
+          "column": 3
+        },
+        "text": "17.2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 46,
+          "column": 4
+        },
+        "text": "41",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 46,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 47,
+          "column": 1
+        },
+        "text": "M-0045",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 47,
+          "column": 2
+        },
+        "text": "Folded 1936 harbour tariff map",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 47,
+          "column": 3
+        },
+        "text": "18.5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 47,
+          "column": 4
+        },
+        "text": "42",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 47,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 48,
+          "column": 1
+        },
+        "text": "M-0046",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 48,
+          "column": 2
+        },
+        "text": "Unnumbered pigment card and sleeve",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 48,
+          "column": 3
+        },
+        "text": "19.8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 48,
+          "column": 4
+        },
+        "text": "43",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 48,
+          "column": 5
+        },
+        "text": "Hold for inspection",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 49,
+          "column": 1
+        },
+        "text": "M-0047",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 49,
+          "column": 2
+        },
+        "text": "Framed contact print, glass removed",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 49,
+          "column": 3
+        },
+        "text": "20.1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 49,
+          "column": 4
+        },
+        "text": "44",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 49,
+          "column": 5
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 50,
+          "column": 1
+        },
+        "text": "M-0048",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 50,
+          "column": 2
+        },
+        "text": "Tapered cedar drawer with brass pull",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 50,
+          "column": 3
+        },
+        "text": "17.4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 50,
+          "column": 4
+        },
+        "text": "45",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 50,
+          "column": 5
+        },
+        "text": "Check amber tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 263
+        },
+        "text": "4. Exceptions and release"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 264
+        },
+        "text": "The register uses one logical row per crate. The table below is a separate dispatch form."
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 1,
+          "column": 1
+        },
+        "text": "Dispatch code",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 1,
+          "column": 2
+        },
+        "text": "Gate checks",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 2,
+          "column": 1
+        },
+        "text": "000074",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 2,
+          "column": 2
+        },
+        "text": "Verify in order",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 1,
+          "column": 1
+        },
+        "text": "Check",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 1,
+          "column": 2
+        },
+        "text": "Result",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 2,
+          "column": 1
+        },
+        "text": "Seal",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 2,
+          "column": 2
+        },
+        "text": "Pending",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 3,
+          "column": 1
+        },
+        "text": "Dock tag",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 3,
+          "column": 2
+        },
+        "text": "Ready",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "paragraph": 276
+        },
+        "text": "A reported zero is a recorded observation. An empty box means the check was skipped."
+      },
+      {
+        "loc": {
+          "part": "word/comments.xml",
+          "annotation": "0"
+        },
+        "text": "Confirm the portable ramp is on the second trolley."
+      }
+    ],
+    "reference_regions": [
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "body_table": 1
+        },
+        "text": "Crate | Item description | Before movement |  | Dock status\n |  | Temperature (°C) | Relative humidity (%) | \nM-0001 | Coastal survey print, unframed | 18.3 | 40 | Ready\nM-0002 | Linen backing from storage sleeve | 19.6 | 41 | Hold for inspection\nM-0003 | Hinged instrument case with empty insert | 20.9 | 42 | Ready\nM-0004 | Portable ramp for the second trolley | 17.2 | 43 | Check amber tag\nM-0005 | Folded 1936 harbour tariff map | 18.5 | 44 | Ready\nM-0006 | Unnumbered pigment card and sleeve | 19.8 | 45 | Hold for inspection\nM-0007 | Framed contact print, glass removed | 20.1 | 39 | Ready\nM-0008 | Tapered cedar drawer with brass pull | 17.4 | 40 | Check amber tag\nM-0009 | Coastal survey print, unframed | 18.7 | 41 | Ready\nM-0010 | Linen backing from storage sleeve | 19.0 | 42 | Hold for inspection\nM-0011 | Hinged instrument case with empty insert | 20.3 | 43 | Ready\nM-0012 | Portable ramp for the second trolley | 17.6 | 44 | Check amber tag\nM-0013 | Folded 1936 harbour tariff map | 18.9 | 45 | Ready\nM-0014 | Unnumbered pigment card and sleeve | 19.2 | 39 | Hold for inspection\nM-0015 | Framed contact print, glass removed | 20.5 | 40 | Ready\nM-0016 | Tapered cedar drawer with brass pull | 17.8 | 41 | Check amber tag\nM-0017 | Coastal survey print, unframed | 18.1 | 42 | Ready\nM-0018 | Linen backing from storage sleeve | 19.4 | 43 | Hold for inspection\nM-0019 | Hinged instrument case with empty insert | 20.7 | 44 | Ready\nM-0020 | Portable ramp for the second trolley | 17.0 | 45 | Check amber tag\nM-0021 | Folded 1936 harbour tariff map | 18.3 | 39 | Ready\nM-0022 | Unnumbered pigment card and sleeve | 19.6 | 40 | Hold for inspection\nM-0023 | Framed contact print, glass removed | 20.9 | 41 | Ready\nM-0024 | Tapered cedar drawer with brass pull | 17.2 | 42 | Check amber tag\nM-0025 | Coastal survey print, unframed | 18.5 | 43 | Ready\nM-0026 | Linen backing from storage sleeve | 19.8 | 44 | Hold for inspection\nM-0027 | Hinged instrument case with empty insert | 20.1 | 0 | Ready\nM-0028 | Portable ramp for the second trolley | 17.4 | 39 | Check amber tag\nM-0029 | Folded 1936 harbour tariff map | 18.7 | 40 | Ready\nM-0030 | Unnumbered pigment card and sleeve | 19.0 | 41 | Hold for inspection\nM-0031 | Framed contact print, glass removed | 20.3 | 42 | Ready\nM-0032 | Tapered cedar drawer with brass pull | 17.6 | 43 | Check amber tag\nM-0033 | Coastal survey print, unframed | 18.9 | 44 | Ready\nM-0034 | Linen backing from storage sleeve | 19.2 | 45 | Hold for inspection\nM-0035 | Hinged instrument case with empty insert | 20.5 | 39 | Ready\nM-0036 | Portable ramp for the second trolley | 17.8 | 40 | Check amber tag\nM-0037 | Folded 1936 harbour tariff map | 18.1 | 41 | Ready\nM-0038 | Unnumbered pigment card and sleeve | 19.4 | 42 | Hold for inspection\nM-0039 | Framed contact print, glass removed | 20.7 | 43 | Ready\nM-0040 | Tapered cedar drawer with brass pull | 17.0 | 44 | Check amber tag\nM-0041 | Coastal survey print, unframed | 18.3 | 45 | Ready\nM-0042 | Linen backing from storage sleeve | 19.6 | 39 | Hold for inspection\nM-0043 | Hinged instrument case with empty insert | 20.9 | 40 | Ready\nM-0044 | Portable ramp for the second trolley | 17.2 | 41 | Check amber tag\nM-0045 | Folded 1936 harbour tariff map | 18.5 | 42 | Ready\nM-0046 | Unnumbered pigment card and sleeve | 19.8 | 43 | Hold for inspection\nM-0047 | Framed contact print, glass removed | 20.1 | 44 | Ready\nM-0048 | Tapered cedar drawer with brass pull | 17.4 | 45 | Check amber tag"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "body_table": 2
+        },
+        "text": "Dispatch code | Gate checks\n000074 | Verify in order"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "parent_table": 2,
+          "parent_row": 2,
+          "parent_column": 2
+        },
+        "text": "Check | Result\nSeal | Pending\nDock tag | Ready"
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "p1",
+      "kind": "heading",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 1
+      },
+      "text": "Harbour Museum Collection Move"
+    },
+    {
+      "id": "p2",
+      "kind": "heading",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 2
+      },
+      "text": "1. Handoff decision"
+    },
+    {
+      "id": "p3",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 3
+      },
+      "text": "The east lift is available after 09:20. Use Dock B during the first handoff."
+    },
+    {
+      "id": "p4",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 4
+      },
+      "text": "Check the portable ramp against item M-0004."
+    },
+    {
+      "id": "p5",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 5
+      },
+      "text": "Only entries marked Ready may move to the lift lobby."
+    },
+    {
+      "id": "p6",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 6
+      },
+      "text": "Handoff owner: Overnight Collections"
+    },
+    {
+      "id": "p7",
+      "kind": "heading",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 7
+      },
+      "text": "2. Transfer route"
+    },
+    {
+      "id": "p8-figure-1",
+      "kind": "figure",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 8,
+        "media_part": "word/media/image1.png"
+      },
+      "text": ""
+    },
+    {
+      "id": "p9",
+      "kind": "caption",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 9
+      },
+      "text": "Figure 1. Route from collection store to Dock B."
+    },
+    {
+      "id": "p10",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 10
+      },
+      "text": "Use the measured difference ΔT = T₂ − T₁ at the lift lobby."
+    },
+    {
+      "id": "p12",
+      "kind": "heading",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 12
+      },
+      "text": "3. Transport register"
+    },
+    {
+      "id": "table-1",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1
+      },
+      "text": ""
+    },
+    {
+      "id": "p263",
+      "kind": "heading",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 263
+      },
+      "text": "4. Exceptions and release"
+    },
+    {
+      "id": "p264",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 264
+      },
+      "text": "The register uses one logical row per crate. The table below is a separate dispatch form."
+    },
+    {
+      "id": "table-2",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2
+      },
+      "text": ""
+    },
+    {
+      "id": "table-3",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 3,
+        "parent_table": 2,
+        "parent_row": 2,
+        "parent_column": 2
+      },
+      "text": ""
+    },
+    {
+      "id": "p276",
+      "kind": "paragraph",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 276
+      },
+      "text": "A reported zero is a recorded observation. An empty box means the check was skipped."
+    },
+    {
+      "id": "comment-0",
+      "kind": "comment",
+      "loc": {
+        "part": "word/comments.xml",
+        "annotation": "0"
+      },
+      "text": "Confirm the portable ramp is on the second trolley."
+    }
+  ],
+  "id": "D01-harbour-word",
+  "family": "synthetic_harbour_museum",
+  "split": "dev",
+  "format": "DOCX",
+  "source_path": "dev/D01-harbour-word/harbour-collection-move.docx",
+  "gt_path": "dev/D01-harbour-word/expected.md",
+  "gt_scope": "final_visible_body",
+  "source_sha256": "5802ca3709f23cce6a2ba788666a35a13b127feb1bb33727ac0070bff03ac6cd"
+}

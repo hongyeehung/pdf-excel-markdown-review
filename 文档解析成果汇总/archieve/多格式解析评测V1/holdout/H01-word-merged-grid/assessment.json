@@ -1,0 +1,456 @@
+{
+  "source": "tbl-cell-access.docx",
+  "sections": 1,
+  "nodes": {
+    "document": 1,
+    "table": 4,
+    "cell": 31,
+    "paragraph": 31
+  },
+  "relations": {
+    "contains": 66,
+    "precedes": 3
+  },
+  "warnings": 0,
+  "seconds": 0.007,
+  "metrics": [
+    {
+      "label": "表格单元格 F1",
+      "value": 1.0,
+      "num": 62,
+      "den": 62,
+      "unit": "%",
+      "detail": "文字、行列位置与跨度均匹配",
+      "matched": 31,
+      "predicted": 31,
+      "expected": 31
+    },
+    {
+      "label": "合并跨度",
+      "value": 1.0,
+      "num": 3,
+      "den": 3,
+      "unit": "%",
+      "detail": ""
+    }
+  ],
+  "issues": [],
+  "source_view": {
+    "entries": [
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 1
+        },
+        "text": "1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 2
+        },
+        "text": "2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "column": 3
+        },
+        "text": "3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 1
+        },
+        "text": "4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 2
+        },
+        "text": "5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "column": 3
+        },
+        "text": "6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 1
+        },
+        "text": "7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 2
+        },
+        "text": "8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 3,
+          "column": 3
+        },
+        "text": "9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 1,
+          "column": 1
+        },
+        "text": "1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 1,
+          "column": 2
+        },
+        "text": "2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 1,
+          "column": 3
+        },
+        "text": "3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 2,
+          "column": 1
+        },
+        "text": "4",
+        "span": 2
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 2,
+          "column": 3
+        },
+        "text": "6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 3,
+          "column": 1
+        },
+        "text": "7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 3,
+          "column": 2
+        },
+        "text": "8",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "row": 3,
+          "column": 3
+        },
+        "text": "9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 1,
+          "column": 1
+        },
+        "text": "1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 1,
+          "column": 2
+        },
+        "text": "2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 1,
+          "column": 3
+        },
+        "text": "3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 2,
+          "column": 1
+        },
+        "text": "4",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 2,
+          "column": 2
+        },
+        "text": "5",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 2,
+          "column": 3
+        },
+        "text": "6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 3,
+          "column": 1
+        },
+        "text": "7",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 3,
+          "column": 2
+        },
+        "text": "",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "row": 3,
+          "column": 3
+        },
+        "text": "9",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 1,
+          "column": 1
+        },
+        "text": "1",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 1,
+          "column": 2
+        },
+        "text": "2",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 1,
+          "column": 3
+        },
+        "text": "3",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 2,
+          "column": 1
+        },
+        "text": "4",
+        "span": 2
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 2,
+          "column": 3
+        },
+        "text": "6",
+        "span": 1
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 3,
+          "column": 1
+        },
+        "text": "",
+        "span": 2
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "row": 3,
+          "column": 3
+        },
+        "text": "9",
+        "span": 1
+      }
+    ],
+    "reference_regions": [
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 1,
+          "body_table": 1
+        },
+        "text": "1 | 2 | 3\n4 | 5 | 6\n7 | 8 | 9"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 2,
+          "body_table": 2
+        },
+        "text": "1 | 2 | 3\n4 |  | 6\n7 | 8 | 9"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 3,
+          "body_table": 3
+        },
+        "text": "1 | 2 | 3\n4 | 5 | 6\n7 |  | 9"
+      },
+      {
+        "loc": {
+          "part": "word/document.xml",
+          "table": 4,
+          "body_table": 4
+        },
+        "text": "1 | 2 | 3\n4 |  | 6\n |  | 9"
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "table-1",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1
+      },
+      "text": ""
+    },
+    {
+      "id": "table-2",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2
+      },
+      "text": ""
+    },
+    {
+      "id": "table-3",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3
+      },
+      "text": ""
+    },
+    {
+      "id": "table-4",
+      "kind": "table",
+      "loc": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4
+      },
+      "text": ""
+    }
+  ],
+  "id": "H01-word-merged-grid",
+  "family": "python_docx_v1_2_0_fixture_family",
+  "split": "holdout",
+  "format": "DOCX",
+  "source_path": "holdout/H01-word-merged-grid/tbl-cell-access.docx",
+  "gt_path": "holdout/H01-word-merged-grid/expected.md",
+  "gt_scope": "all native tables; no header inferred from an unmarked row",
+  "source_sha256": "dc01708a24c5e940c94b99b7ee496606e5f17152bc41cec211c9f8c72334cb22"
+}

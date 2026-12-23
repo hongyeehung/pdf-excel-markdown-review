@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "source": "stage-shift.txt",
+  "sections": [
+    "text"
+  ],
+  "nodes": [
+    {
+      "id": "text",
+      "kind": "document",
+      "source": {
+        "file": "stage-shift.txt"
+      },
+      "text": "stage-shift",
+      "data": {
+        "reading_order": [
+          "lines-1-1",
+          "lines-3-5",
+          "lines-7-7",
+          "lines-9-10",
+          "lines-12-16",
+          "lines-18-19",
+          "lines-21-21",
+          "lines-23-23",
+          "lines-25-25",
+          "lines-27-28",
+          "lines-29-29",
+          "lines-30-30",
+          "lines-32-33"
+        ]
+      }
+    },
+    {
+      "id": "lines-1-1",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "text": "北岸剧场灯光值班记录 2026-10-07",
+      "data": {
+        "role": "heading",
+        "markdown": "## 北岸剧场灯光值班记录 2026-10-07"
+      }
+    },
+    {
+      "id": "lines-3-5",
+      "kind": "code",
+      "source": {
+        "lines": [
+          3,
+          5
+        ]
+      },
+      "text": "值班\tA 组／Nuit\n模式\t演练\n校验\tCafé / Café / 🎭",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n值班\tA 组／Nuit\n模式\t演练\n校验\tCafé / Café / 🎭\n```"
+      }
+    },
+    {
+      "id": "lines-7-7",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "text": "一、换景与标注",
+      "data": {
+        "role": "heading",
+        "markdown": "## 一、换景与标注"
+      }
+    },
+    {
+      "id": "lines-9-10",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          9,
+          10
+        ]
+      },
+      "text": "从侧台收到重新开场确认后，按左侧通道再检查一次灯架，\n软换行延续同一段。观众进场前不要把白板上的重复行当作新指令。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "从侧台收到重新开场确认后，按左侧通道再检查一次灯架，软换行延续同一段。观众进场前不要把白板上的重复行当作新指令。"
+      }
+    },
+    {
+      "id": "lines-12-16",
+      "kind": "code",
+      "source": {
+        "lines": [
+          12,
+          16
+        ]
+      },
+      "text": "回路       开场读数       复核读数   状态\n0007       −0.25 A        0.00 A    HOLD\n0010       ≤0.53 A        0.53 A    READY\n0010       ≤0.53 A                  空值\n     注：读数保留原始符号与前导零。",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n回路       开场读数       复核读数   状态\n0007       −0.25 A        0.00 A    HOLD\n0010       ≤0.53 A        0.53 A    READY\n0010       ≤0.53 A                  空值\n     注：读数保留原始符号与前导零。\n```"
+      }
+    },
+    {
+      "id": "lines-18-19",
+      "kind": "code",
+      "source": {
+        "lines": [
+          18,
+          19
+        ]
+      },
+      "text": "\tLIGHTS> cue 003\n\t  group=[A, B]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n\tLIGHTS> cue 003\n\t  group=[A, B]\n```"
+      }
+    },
+    {
+      "id": "lines-21-21",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          21,
+          21
+        ]
+      },
+      "text": "二、再次确认",
+      "data": {
+        "role": "heading",
+        "markdown": "## 二、再次确认"
+      }
+    },
+    {
+      "id": "lines-23-23",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "text": "同一回路的两条记录来自不同时间，均应保留。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "同一回路的两条记录来自不同时间，均应保留。"
+      }
+    },
+    {
+      "id": "lines-25-25",
+      "kind": "code",
+      "source": {
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "text": "    备用回路:ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / END",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n    备用回路:ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / ch-004 / 预约,暂停 / END\n```"
+      }
+    },
+    {
+      "id": "lines-27-28",
+      "kind": "code",
+      "source": {
+        "lines": [
+          27,
+          28
+        ]
+      },
+      "text": "[02:18] 报幕前两分钟\n[02:18] 报幕前两分钟",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n[02:18] 报幕前两分钟\n[02:18] 报幕前两分钟\n```"
+      }
+    },
+    {
+      "id": "lines-29-29",
+      "kind": "break",
+      "source": {
+        "lines": [
+          29,
+          29
+        ]
+      },
+      "text": "\f",
+      "data": {
+        "role": "break",
+        "markdown": "---"
+      }
+    },
+    {
+      "id": "lines-30-30",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          30,
+          30
+        ]
+      },
+      "text": "附录：舞监交接",
+      "data": {
+        "role": "heading",
+        "markdown": "## 附录：舞监交接"
+      }
+    },
+    {
+      "id": "lines-32-33",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          32,
+          33
+        ]
+      },
+      "text": "附录对应下一张纸档。\n交接时另查右侧柜的备份记录。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "附录对应下一张纸档。交接时另查右侧柜的备份记录。"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-1-1",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-3-5",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-7-7",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-9-10",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-12-16",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-18-19",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-21-21",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-23-23",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-25-25",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-27-28",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-29-29",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-30-30",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-32-33",
+      "evidence": {}
+    },
+    {
+      "from": "lines-1-1",
+      "type": "precedes",
+      "to": "lines-3-5",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-3-5",
+      "type": "precedes",
+      "to": "lines-7-7",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-7-7",
+      "type": "precedes",
+      "to": "lines-9-10",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-9-10",
+      "type": "precedes",
+      "to": "lines-12-16",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-12-16",
+      "type": "precedes",
+      "to": "lines-18-19",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-18-19",
+      "type": "precedes",
+      "to": "lines-21-21",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-21-21",
+      "type": "precedes",
+      "to": "lines-23-23",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-23-23",
+      "type": "precedes",
+      "to": "lines-25-25",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-25-25",
+      "type": "precedes",
+      "to": "lines-27-28",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-27-28",
+      "type": "precedes",
+      "to": "lines-29-29",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-29-29",
+      "type": "precedes",
+      "to": "lines-30-30",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-30-30",
+      "type": "precedes",
+      "to": "lines-32-33",
+      "evidence": {
+        "scope": "text"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "TXT",
+    "encoding": "utf-16",
+    "physical_lines": 33
+  }
+}

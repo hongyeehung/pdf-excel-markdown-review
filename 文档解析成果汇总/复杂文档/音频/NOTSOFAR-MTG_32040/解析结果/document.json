@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "source": "MTG_32040-106s.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          30.0
+        ]
+      },
+      "text": "MTG_32040-106s",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.0,
+          25.464
+        ],
+        "speaker": "S2"
+      },
+      "text": "优优优优优、优优优 what they're trying to buy. Yeah, or even big industrial kitchen. To keep our focus on Oats.",
+      "data": {
+        "markdown": "**00:00.000–00:25.464 · S2**  \n优优优优优、优优优 what they&#x27;re trying to buy. Yeah, or even big industrial kitchen. To keep our focus on Oats.",
+        "language": "en",
+        "language_probability": 0.9964715242385864,
+        "words": [
+          {
+            "text": " 优优优优优、优优优",
+            "time": [
+              16.5,
+              17.9
+            ],
+            "probability": 0.584205728920804
+          },
+          {
+            "text": " what",
+            "time": [
+              17.9,
+              18.04
+            ],
+            "probability": 0.7615649700164795
+          },
+          {
+            "text": " they're",
+            "time": [
+              18.04,
+              18.54
+            ],
+            "probability": 0.9381979405879974
+          },
+          {
+            "text": " trying",
+            "time": [
+              18.54,
+              18.76
+            ],
+            "probability": 0.39391323924064636
+          },
+          {
+            "text": " to",
+            "time": [
+              18.76,
+              18.96
+            ],
+            "probability": 0.9991146922111511
+          },
+          {
+            "text": " buy.",
+            "time": [
+              18.96,
+              19.3
+            ],
+            "probability": 0.9957488775253296
+          },
+          {
+            "text": " Yeah,",
+            "time": [
+              19.8,
+              19.96
+            ],
+            "probability": 0.34278783202171326
+          },
+          {
+            "text": " or",
+            "time": [
+              20.0,
+              20.66
+            ],
+            "probability": 0.5964623093605042
+          },
+          {
+            "text": " even",
+            "time": [
+              20.66,
+              21.08
+            ],
+            "probability": 0.9755222201347351
+          },
+          {
+            "text": " big",
+            "time": [
+              21.08,
+              21.44
+            ],
+            "probability": 0.4741628170013428
+          },
+          {
+            "text": " industrial",
+            "time": [
+              21.44,
+              21.86
+            ],
+            "probability": 0.8702558279037476
+          },
+          {
+            "text": " kitchen.",
+            "time": [
+              21.86,
+              22.26
+            ],
+            "probability": 0.3934062123298645
+          },
+          {
+            "text": " To",
+            "time": [
+              22.48,
+              22.6
+            ],
+            "probability": 0.3172808587551117
+          },
+          {
+            "text": " keep",
+            "time": [
+              22.6,
+              23.42
+            ],
+            "probability": 0.9828716516494751
+          },
+          {
+            "text": " our",
+            "time": [
+              23.42,
+              23.8
+            ],
+            "probability": 0.9203201532363892
+          },
+          {
+            "text": " focus",
+            "time": [
+              23.8,
+              24.34
+            ],
+            "probability": 0.9826905131340027
+          },
+          {
+            "text": " on",
+            "time": [
+              24.34,
+              24.6
+            ],
+            "probability": 0.9811779260635376
+          },
+          {
+            "text": " Oats.",
+            "time": [
+              24.6,
+              25.16
+            ],
+            "probability": 0.4645034521818161
+          }
+        ],
+        "raw_text": "优优优优优、优优优 what they're trying to buy. Yeah, or even big industrial kitchen. To keep our focus on Oats.",
+        "numbers": [],
+        "contextual_decode": true
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          25.544,
+          30.0
+        ],
+        "speaker": "S9"
+      },
+      "text": "because I mean that's how this all developed. Restaurants don't have the same...",
+      "data": {
+        "markdown": "**00:25.544–00:30.000 · S9**  \nbecause I mean that&#x27;s how this all developed. Restaurants don&#x27;t have the same...",
+        "language": "en",
+        "language_probability": 0.9303941130638123,
+        "words": [
+          {
+            "text": " because",
+            "time": [
+              25.544,
+              25.744
+            ],
+            "probability": 0.23138375580310822
+          },
+          {
+            "text": " I",
+            "time": [
+              25.744,
+              25.824
+            ],
+            "probability": 0.6967776417732239
+          },
+          {
+            "text": " mean",
+            "time": [
+              25.824,
+              25.924
+            ],
+            "probability": 0.995358407497406
+          },
+          {
+            "text": " that's",
+            "time": [
+              25.924,
+              26.224
+            ],
+            "probability": 0.8720448017120361
+          },
+          {
+            "text": " how",
+            "time": [
+              26.224,
+              26.344
+            ],
+            "probability": 0.9798317551612854
+          },
+          {
+            "text": " this",
+            "time": [
+              26.344,
+              26.524
+            ],
+            "probability": 0.6603397130966187
+          },
+          {
+            "text": " all",
+            "time": [
+              26.524,
+              26.744
+            ],
+            "probability": 0.9590060114860535
+          },
+          {
+            "text": " developed.",
+            "time": [
+              26.744,
+              27.024
+            ],
+            "probability": 0.9365206956863403
+          },
+          {
+            "text": " Restaurants",
+            "time": [
+              27.664,
+              28.084
+            ],
+            "probability": 0.8327219486236572
+          },
+          {
+            "text": " don't",
+            "time": [
+              28.084,
+              28.424
+            ],
+            "probability": 0.9942062795162201
+          },
+          {
+            "text": " have",
+            "time": [
+              28.424,
+              28.544
+            ],
+            "probability": 0.9978945851325989
+          },
+          {
+            "text": " the",
+            "time": [
+              28.544,
+              28.704
+            ],
+            "probability": 0.9919773936271667
+          },
+          {
+            "text": " same...",
+            "time": [
+              28.704,
+              29.304000000000002
+            ],
+            "probability": 0.6115050241351128
+          }
+        ],
+        "raw_text": "because I mean that's how this all developed. Restaurants don't have the same...",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 30.0,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "model": "/private/tmp/docparse-whisper-frozen",
+    "speakers": "sherpa_onnx_diarization",
+    "speaker_activity": [
+      {
+        "start": 0.03096874989569187,
+        "end": 4.485969066619873,
+        "speaker": "S1"
+      },
+      {
+        "start": 0.824093759059906,
+        "end": 11.320343971252441,
+        "speaker": "S2"
+      },
+      {
+        "start": 12.062844276428223,
+        "end": 14.982219696044922,
+        "speaker": "S2"
+      },
+      {
+        "start": 12.535344123840332,
+        "end": 13.514094352722168,
+        "speaker": "S4"
+      },
+      {
+        "start": 14.577219009399414,
+        "end": 20.753469467163086,
+        "speaker": "S4"
+      },
+      {
+        "start": 17.429094314575195,
+        "end": 18.644094467163086,
+        "speaker": "S2"
+      },
+      {
+        "start": 19.87596893310547,
+        "end": 29.511594772338867,
+        "speaker": "S9"
+      }
+    ],
+    "profile": "bilingual"
+  }
+}

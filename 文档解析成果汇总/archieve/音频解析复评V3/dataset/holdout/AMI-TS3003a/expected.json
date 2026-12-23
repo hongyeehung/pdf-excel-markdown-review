@@ -1,0 +1,549 @@
+{
+  "scope": "timestamped multi-speaker reference, including overlapping speech",
+  "duration": 30,
+  "case_type": "meeting",
+  "segments": [
+    {
+      "speaker": "A",
+      "start": 0,
+      "end": 13.181,
+      "text": "good morning . I see you all find your places . Is everybody sitting on the right place ? Yeah ? I guess so . So",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.3",
+      "words": [
+        {
+          "start": 0.31,
+          "end": 0.41,
+          "text": "good"
+        },
+        {
+          "start": 0.41,
+          "end": 2.73,
+          "text": "morning"
+        },
+        {
+          "start": 2.73,
+          "end": 2.73,
+          "text": "."
+        },
+        {
+          "start": 2.73,
+          "end": 2.88,
+          "text": "I"
+        },
+        {
+          "start": 2.88,
+          "end": 3.11,
+          "text": "see"
+        },
+        {
+          "start": 3.11,
+          "end": 3.21,
+          "text": "you"
+        },
+        {
+          "start": 3.21,
+          "end": 3.41,
+          "text": "all"
+        },
+        {
+          "start": 3.41,
+          "end": 3.83,
+          "text": "find"
+        },
+        {
+          "start": 3.83,
+          "end": 4.26,
+          "text": "your"
+        },
+        {
+          "start": 4.26,
+          "end": 5.56,
+          "text": "places"
+        },
+        {
+          "start": 5.56,
+          "end": 5.56,
+          "text": "."
+        },
+        {
+          "start": 5.56,
+          "end": 5.66,
+          "text": "Is"
+        },
+        {
+          "start": 5.66,
+          "end": 5.97,
+          "text": "everybody"
+        },
+        {
+          "start": 5.97,
+          "end": 6.25,
+          "text": "sitting"
+        },
+        {
+          "start": 6.25,
+          "end": 6.34,
+          "text": "on"
+        },
+        {
+          "start": 6.34,
+          "end": 6.4,
+          "text": "the"
+        },
+        {
+          "start": 6.4,
+          "end": 6.64,
+          "text": "right"
+        },
+        {
+          "start": 6.64,
+          "end": 7.25,
+          "text": "place"
+        },
+        {
+          "start": 7.25,
+          "end": 7.25,
+          "text": "?"
+        },
+        {
+          "start": 7.25,
+          "end": 9.32,
+          "text": "Yeah"
+        },
+        {
+          "start": 9.32,
+          "end": 9.32,
+          "text": "?"
+        },
+        {
+          "start": 9.32,
+          "end": 9.45,
+          "text": "I"
+        },
+        {
+          "start": 9.45,
+          "end": 9.68,
+          "text": "guess"
+        },
+        {
+          "start": 9.68,
+          "end": 12.29,
+          "text": "so"
+        },
+        {
+          "start": 12.29,
+          "end": 12.29,
+          "text": "."
+        },
+        {
+          "start": 12.29,
+          "end": 13.11,
+          "text": "So"
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 1.055,
+      "end": 1.856,
+      "text": "Morning .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.433",
+      "words": [
+        {
+          "start": 1.37,
+          "end": 1.81,
+          "text": "Morning"
+        },
+        {
+          "start": 1.81,
+          "end": 1.81,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 1.344,
+      "end": 1.568,
+      "text": "Morning .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.216",
+      "words": [
+        {
+          "start": 1.344,
+          "end": 1.568,
+          "text": "Morning"
+        },
+        {
+          "start": 1.568,
+          "end": 1.568,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "start": 2.304,
+      "end": 2.736,
+      "text": "Morning .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.376",
+      "words": [
+        {
+          "start": 2.42,
+          "end": 2.7,
+          "text": "Morning"
+        },
+        {
+          "start": 2.7,
+          "end": 2.7,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 5.605,
+      "end": 6.197,
+      "text": "Yep .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.435",
+      "words": [
+        {
+          "start": 5.67,
+          "end": 6.03,
+          "text": "Yep"
+        },
+        {
+          "start": 6.03,
+          "end": 6.03,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 18.351,
+      "end": 19.44,
+      "text": "Let's see .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.5",
+      "words": [
+        {
+          "start": 18.64,
+          "end": 18.85,
+          "text": "Let's"
+        },
+        {
+          "start": 18.85,
+          "end": 19.37,
+          "text": "see"
+        },
+        {
+          "start": 19.37,
+          "end": 19.37,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 21.619,
+      "end": 30,
+      "text": "First I will introduce myself . I don't know if uh if everybody knows me , so I'm Bart , hello . Hello .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.7",
+      "words": [
+        {
+          "start": 21.95,
+          "end": 22.4,
+          "text": "First"
+        },
+        {
+          "start": 22.4,
+          "end": 22.44,
+          "text": "I"
+        },
+        {
+          "start": 22.44,
+          "end": 22.54,
+          "text": "will"
+        },
+        {
+          "start": 22.54,
+          "end": 22.96,
+          "text": "introduce"
+        },
+        {
+          "start": 22.96,
+          "end": 24.09,
+          "text": "myself"
+        },
+        {
+          "start": 24.09,
+          "end": 24.09,
+          "text": "."
+        },
+        {
+          "start": 24.09,
+          "end": 24.14,
+          "text": "I"
+        },
+        {
+          "start": 24.14,
+          "end": 24.34,
+          "text": "don't"
+        },
+        {
+          "start": 24.34,
+          "end": 24.54,
+          "text": "know"
+        },
+        {
+          "start": 24.54,
+          "end": 24.67,
+          "text": "if"
+        },
+        {
+          "start": 24.67,
+          "end": 24.9,
+          "text": "uh"
+        },
+        {
+          "start": 24.9,
+          "end": 25.0,
+          "text": "if"
+        },
+        {
+          "start": 25.0,
+          "end": 25.39,
+          "text": "everybody"
+        },
+        {
+          "start": 25.39,
+          "end": 25.66,
+          "text": "knows"
+        },
+        {
+          "start": 25.66,
+          "end": 25.83,
+          "text": "me"
+        },
+        {
+          "start": 25.83,
+          "end": 25.83,
+          "text": ","
+        },
+        {
+          "start": 25.83,
+          "end": 26.64,
+          "text": "so"
+        },
+        {
+          "start": 26.64,
+          "end": 26.81,
+          "text": "I'm"
+        },
+        {
+          "start": 26.81,
+          "end": 27.67,
+          "text": "Bart"
+        },
+        {
+          "start": 27.67,
+          "end": 27.67,
+          "text": ","
+        },
+        {
+          "start": 27.67,
+          "end": 28.74,
+          "text": "hello"
+        },
+        {
+          "start": 28.74,
+          "end": 28.74,
+          "text": "."
+        },
+        {
+          "start": 28.74,
+          "end": 29.81,
+          "text": "Hello"
+        },
+        {
+          "start": 29.81,
+          "end": 29.81,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 26.527,
+      "end": 27.563,
+      "text": "My name's Frank .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.437",
+      "words": [
+        {
+          "start": 26.79,
+          "end": 26.88,
+          "text": "My"
+        },
+        {
+          "start": 26.88,
+          "end": 27.07,
+          "text": "name's"
+        },
+        {
+          "start": 27.07,
+          "end": 27.49,
+          "text": "Frank"
+        },
+        {
+          "start": 27.49,
+          "end": 27.49,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 28.944,
+      "end": 29.76,
+      "text": "I'm .",
+      "language": "en",
+      "upstream_id": "TS3003a.sync.218",
+      "words": [
+        {
+          "start": 28.99,
+          "end": 29.62,
+          "text": "I'm"
+        },
+        {
+          "start": 29.62,
+          "end": 29.62,
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "A",
+      "start": 0,
+      "end": 13.181
+    },
+    {
+      "speaker": "D",
+      "start": 1.055,
+      "end": 1.856
+    },
+    {
+      "speaker": "B",
+      "start": 1.344,
+      "end": 1.568
+    },
+    {
+      "speaker": "C",
+      "start": 2.304,
+      "end": 2.736
+    },
+    {
+      "speaker": "D",
+      "start": 5.605,
+      "end": 6.197
+    },
+    {
+      "speaker": "A",
+      "start": 18.351,
+      "end": 19.44
+    },
+    {
+      "speaker": "A",
+      "start": 21.619,
+      "end": 30
+    },
+    {
+      "speaker": "D",
+      "start": 26.527,
+      "end": 27.563
+    },
+    {
+      "speaker": "B",
+      "start": 28.944,
+      "end": 29.76
+    }
+  ],
+  "overlap": [
+    {
+      "start": 1.055,
+      "end": 1.344,
+      "speakers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "start": 1.344,
+      "end": 1.568,
+      "speakers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "start": 1.568,
+      "end": 1.856,
+      "speakers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "start": 2.304,
+      "end": 2.736,
+      "speakers": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "start": 5.605,
+      "end": 6.197,
+      "speakers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "start": 26.527,
+      "end": 27.563,
+      "speakers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "start": 28.944,
+      "end": 29.76,
+      "speakers": [
+        "A",
+        "B"
+      ]
+    }
+  ],
+  "unscored_clipped_turns": 0,
+  "provenance": {
+    "corpus": "AMI Meeting Corpus",
+    "recording": "TS3003a",
+    "audio": "https://huggingface.co/datasets/FluidInference/ami-corpus-mirror/blob/722d8891643e1e4dc62cfd0d198fa05a1646c3cc/sdm/TS3003a.Mix-Headset.wav",
+    "labels": "AMI public manual annotations v1.6.2 (NXT words and segments)",
+    "license": "CC BY 4.0",
+    "changes": "30-second excerpt and rebased timestamps",
+    "original_start": 14,
+    "original_end": 44
+  }
+}

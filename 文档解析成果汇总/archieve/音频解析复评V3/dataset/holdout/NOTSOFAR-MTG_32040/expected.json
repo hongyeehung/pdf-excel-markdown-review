@@ -1,0 +1,476 @@
+{
+  "scope": "timestamped multi-speaker reference, including overlapping speech",
+  "duration": 30,
+  "case_type": "meeting",
+  "segments": [
+    {
+      "speaker": "Beth",
+      "start": 0.49,
+      "end": 2.43,
+      "text": "You can dumb it down for homes.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 2.04,
+      "end": 2.76,
+      "text": "But then  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Linda",
+      "start": 2.17,
+      "end": 4.5,
+      "text": "That's   That's a better laboratory yeah yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 3.11,
+      "end": 7.35,
+      "text": "But then as far as uh   as uh success in selling them  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Beth",
+      "start": 3.96,
+      "end": 4.61,
+      "text": "Yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 7.52,
+      "end": 8.83,
+      "text": "  I think you will have more  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 8.96,
+      "end": 11.33,
+      "text": "  uh private kitchen and   and uh  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 11.49,
+      "end": 15.21,
+      "text": "  <FILL/> than restaurants opening individual. So I think it's  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Sarah",
+      "start": 12.49,
+      "end": 13.67,
+      "text": "Individuals.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Sarah",
+      "start": 14.26,
+      "end": 19.53,
+      "text": "I think but restaurants may have a higher budget per what they're trying to buy  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Linda",
+      "start": 17.36,
+      "end": 17.86,
+      "text": "Yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Linda",
+      "start": 18.25,
+      "end": 18.67,
+      "text": "Yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Linda",
+      "start": 19.27,
+      "end": 19.69,
+      "text": "Yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 19.27,
+      "end": 20.49,
+      "text": "Yeah.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Beth",
+      "start": 19.87,
+      "end": 25.51,
+      "text": "Yeah but as the product manager I would still like to   to   to keep our focus on homes  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Sarah",
+      "start": 20.04,
+      "end": 20.89,
+      "text": "  um  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Linda",
+      "start": 20.39,
+      "end": 22.65,
+      "text": "  or   or even big industrial kitchens.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Beth",
+      "start": 25.61,
+      "end": 29.67,
+      "text": "  'cause I mean that's how this all developed. <FILL/> Restaurants don't have the same uh  ",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 26.22,
+      "end": 27.1,
+      "text": "Absolutely.",
+      "language": "en",
+      "upstream_id": null
+    },
+    {
+      "speaker": "Rachel",
+      "start": 27.35,
+      "end": 28.2,
+      "text": "Absolutely.",
+      "language": "en",
+      "upstream_id": null
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "Ron",
+      "start": 0,
+      "end": 4.09
+    },
+    {
+      "speaker": "Beth",
+      "start": 0.49,
+      "end": 2.43
+    },
+    {
+      "speaker": "Rachel",
+      "start": 2.04,
+      "end": 2.76
+    },
+    {
+      "speaker": "Linda",
+      "start": 2.17,
+      "end": 4.5
+    },
+    {
+      "speaker": "Rachel",
+      "start": 3.11,
+      "end": 7.35
+    },
+    {
+      "speaker": "Beth",
+      "start": 3.96,
+      "end": 4.61
+    },
+    {
+      "speaker": "Rachel",
+      "start": 7.52,
+      "end": 8.83
+    },
+    {
+      "speaker": "Rachel",
+      "start": 8.96,
+      "end": 11.33
+    },
+    {
+      "speaker": "Rachel",
+      "start": 11.49,
+      "end": 15.21
+    },
+    {
+      "speaker": "Sarah",
+      "start": 12.49,
+      "end": 13.67
+    },
+    {
+      "speaker": "Sarah",
+      "start": 14.26,
+      "end": 19.53
+    },
+    {
+      "speaker": "Linda",
+      "start": 17.36,
+      "end": 17.86
+    },
+    {
+      "speaker": "Linda",
+      "start": 18.25,
+      "end": 18.67
+    },
+    {
+      "speaker": "Linda",
+      "start": 19.27,
+      "end": 19.69
+    },
+    {
+      "speaker": "Rachel",
+      "start": 19.27,
+      "end": 20.49
+    },
+    {
+      "speaker": "Beth",
+      "start": 19.87,
+      "end": 25.51
+    },
+    {
+      "speaker": "Sarah",
+      "start": 20.04,
+      "end": 20.89
+    },
+    {
+      "speaker": "Linda",
+      "start": 20.39,
+      "end": 22.65
+    },
+    {
+      "speaker": "Beth",
+      "start": 25.61,
+      "end": 29.67
+    },
+    {
+      "speaker": "Rachel",
+      "start": 26.22,
+      "end": 27.1
+    },
+    {
+      "speaker": "Rachel",
+      "start": 27.35,
+      "end": 28.2
+    }
+  ],
+  "overlap": [
+    {
+      "start": 0.49,
+      "end": 2.04,
+      "speakers": [
+        "Beth",
+        "Ron"
+      ]
+    },
+    {
+      "start": 2.04,
+      "end": 2.17,
+      "speakers": [
+        "Beth",
+        "Rachel",
+        "Ron"
+      ]
+    },
+    {
+      "start": 2.17,
+      "end": 2.43,
+      "speakers": [
+        "Beth",
+        "Linda",
+        "Rachel",
+        "Ron"
+      ]
+    },
+    {
+      "start": 2.43,
+      "end": 2.76,
+      "speakers": [
+        "Linda",
+        "Rachel",
+        "Ron"
+      ]
+    },
+    {
+      "start": 2.76,
+      "end": 3.11,
+      "speakers": [
+        "Linda",
+        "Ron"
+      ]
+    },
+    {
+      "start": 3.11,
+      "end": 3.96,
+      "speakers": [
+        "Linda",
+        "Rachel",
+        "Ron"
+      ]
+    },
+    {
+      "start": 3.96,
+      "end": 4.09,
+      "speakers": [
+        "Beth",
+        "Linda",
+        "Rachel",
+        "Ron"
+      ]
+    },
+    {
+      "start": 4.09,
+      "end": 4.5,
+      "speakers": [
+        "Beth",
+        "Linda",
+        "Rachel"
+      ]
+    },
+    {
+      "start": 4.5,
+      "end": 4.61,
+      "speakers": [
+        "Beth",
+        "Rachel"
+      ]
+    },
+    {
+      "start": 12.49,
+      "end": 13.67,
+      "speakers": [
+        "Rachel",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 14.26,
+      "end": 15.21,
+      "speakers": [
+        "Rachel",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 17.36,
+      "end": 17.86,
+      "speakers": [
+        "Linda",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 18.25,
+      "end": 18.67,
+      "speakers": [
+        "Linda",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 19.27,
+      "end": 19.53,
+      "speakers": [
+        "Linda",
+        "Rachel",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 19.53,
+      "end": 19.69,
+      "speakers": [
+        "Linda",
+        "Rachel"
+      ]
+    },
+    {
+      "start": 19.87,
+      "end": 20.04,
+      "speakers": [
+        "Beth",
+        "Rachel"
+      ]
+    },
+    {
+      "start": 20.04,
+      "end": 20.39,
+      "speakers": [
+        "Beth",
+        "Rachel",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 20.39,
+      "end": 20.49,
+      "speakers": [
+        "Beth",
+        "Linda",
+        "Rachel",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 20.49,
+      "end": 20.89,
+      "speakers": [
+        "Beth",
+        "Linda",
+        "Sarah"
+      ]
+    },
+    {
+      "start": 20.89,
+      "end": 22.65,
+      "speakers": [
+        "Beth",
+        "Linda"
+      ]
+    },
+    {
+      "start": 26.22,
+      "end": 27.1,
+      "speakers": [
+        "Beth",
+        "Rachel"
+      ]
+    },
+    {
+      "start": 27.35,
+      "end": 28.2,
+      "speakers": [
+        "Beth",
+        "Rachel"
+      ]
+    }
+  ],
+  "unscored_clipped_turns": 1,
+  "provenance": {
+    "corpus": "Microsoft NOTSOFAR-1",
+    "recording": "MTG_32040",
+    "license": "CC BY 4.0",
+    "audio": "https://huggingface.co/datasets/Trelis/tiron-eval-meetings/tree/500809d7e9ae643d3cc945f6c91e7ed0693456bd",
+    "labels": "NOTSOFAR-1 gt_transcription.json via the Trelis mirror",
+    "changes": "30-second excerpt and rebased timestamps, excluding annotator UNKNOWN intervals",
+    "original_start": 106,
+    "original_end": 136
+  }
+}

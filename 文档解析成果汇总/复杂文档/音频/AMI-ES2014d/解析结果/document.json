@@ -1,0 +1,1052 @@
+{
+  "schema_version": 1,
+  "source": "ES2014d-94s.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          30.0
+        ]
+      },
+      "text": "ES2014d-94s",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2",
+          "speech-3",
+          "speech-4"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.072,
+          16.44
+        ],
+        "speaker": "S1"
+      },
+      "text": "Mae'r pwysig iawn y bwysig, y paneletta chi'n gweld i bwysig ac y cl 음악 yn cy wyddsig y pwysig iawn roedd y panl yn y llyfr hwn. Foda, mae'r bobl yn y sefyllfa o'r pwysig iawn ar y cael hwn. Mae'r bobl yn ogymell o hanfodolig i bwysig iawn o'r bobl yn y cwymru.",
+      "data": {
+        "markdown": "**00:00.072–00:16.440 · S1**  \nMae&#x27;r pwysig iawn y bwysig, y paneletta chi&#x27;n gweld i bwysig ac y cl 음악 yn cy wyddsig y pwysig iawn roedd y panl yn y llyfr hwn. Foda, mae&#x27;r bobl yn y sefyllfa o&#x27;r pwysig iawn ar y cael hwn. Mae&#x27;r bobl yn ogymell o hanfodolig i bwysig iawn o&#x27;r bobl yn y cwymru.",
+        "language": "cy",
+        "language_probability": 0.7411192059516907,
+        "words": [
+          {
+            "text": " Mae",
+            "time": [
+              0.072,
+              0.172
+            ],
+            "probability": 0.06960145384073257
+          },
+          {
+            "text": "'r",
+            "time": [
+              0.172,
+              0.172
+            ],
+            "probability": 0.610826388001442
+          },
+          {
+            "text": " pwysig",
+            "time": [
+              0.172,
+              0.172
+            ],
+            "probability": 0.3179998081177473
+          },
+          {
+            "text": " iawn",
+            "time": [
+              0.172,
+              0.432
+            ],
+            "probability": 0.3709026947617531
+          },
+          {
+            "text": " y",
+            "time": [
+              0.432,
+              0.512
+            ],
+            "probability": 0.08631572872400284
+          },
+          {
+            "text": " bwysig,",
+            "time": [
+              0.512,
+              0.832
+            ],
+            "probability": 0.6293071480467916
+          },
+          {
+            "text": " y",
+            "time": [
+              0.972,
+              1.072
+            ],
+            "probability": 0.442956805229187
+          },
+          {
+            "text": " paneletta",
+            "time": [
+              1.072,
+              1.592
+            ],
+            "probability": 0.06693185369590537
+          },
+          {
+            "text": " chi",
+            "time": [
+              1.592,
+              1.712
+            ],
+            "probability": 0.05704961717128754
+          },
+          {
+            "text": "'n",
+            "time": [
+              1.712,
+              1.792
+            ],
+            "probability": 0.6017759144306183
+          },
+          {
+            "text": " gweld",
+            "time": [
+              1.792,
+              1.8920000000000001
+            ],
+            "probability": 0.17318026162683964
+          },
+          {
+            "text": " i",
+            "time": [
+              1.8920000000000001,
+              2.052
+            ],
+            "probability": 0.14330783486366272
+          },
+          {
+            "text": " bwysig",
+            "time": [
+              2.052,
+              2.212
+            ],
+            "probability": 0.6400962228653952
+          },
+          {
+            "text": " ac",
+            "time": [
+              2.212,
+              2.7920000000000003
+            ],
+            "probability": 0.08484802395105362
+          },
+          {
+            "text": " y",
+            "time": [
+              2.7920000000000003,
+              2.8120000000000003
+            ],
+            "probability": 0.49155354499816895
+          },
+          {
+            "text": " cl",
+            "time": [
+              2.8120000000000003,
+              3.092
+            ],
+            "probability": 0.004215482156723738
+          },
+          {
+            "text": " 음악",
+            "time": [
+              3.092,
+              3.412
+            ],
+            "probability": 6.079868762753904e-05
+          },
+          {
+            "text": " yn",
+            "time": [
+              3.412,
+              3.972
+            ],
+            "probability": 0.06608603149652481
+          },
+          {
+            "text": " cy",
+            "time": [
+              3.972,
+              4.132
+            ],
+            "probability": 0.018431587144732475
+          },
+          {
+            "text": " wyddsig",
+            "time": [
+              4.132,
+              4.232
+            ],
+            "probability": 0.1508295619069031
+          },
+          {
+            "text": " y",
+            "time": [
+              4.232,
+              4.272
+            ],
+            "probability": 0.10336116701364517
+          },
+          {
+            "text": " pwysig",
+            "time": [
+              4.272,
+              4.452
+            ],
+            "probability": 0.713809784501791
+          },
+          {
+            "text": " iawn",
+            "time": [
+              4.452,
+              4.712
+            ],
+            "probability": 0.5531844832003117
+          },
+          {
+            "text": " roedd",
+            "time": [
+              4.712,
+              5.0520000000000005
+            ],
+            "probability": 0.2600929666077718
+          },
+          {
+            "text": " y",
+            "time": [
+              5.0520000000000005,
+              5.092
+            ],
+            "probability": 0.2805408239364624
+          },
+          {
+            "text": " panl",
+            "time": [
+              5.092,
+              5.5520000000000005
+            ],
+            "probability": 0.2061682939529419
+          },
+          {
+            "text": " yn",
+            "time": [
+              5.5520000000000005,
+              6.032
+            ],
+            "probability": 0.20203839242458344
+          },
+          {
+            "text": " y",
+            "time": [
+              6.032,
+              6.172
+            ],
+            "probability": 0.33753702044487
+          },
+          {
+            "text": " llyfr",
+            "time": [
+              6.172,
+              6.632
+            ],
+            "probability": 0.22975986699263254
+          },
+          {
+            "text": " hwn.",
+            "time": [
+              6.632,
+              7.032
+            ],
+            "probability": 0.394330570474267
+          },
+          {
+            "text": " Foda,",
+            "time": [
+              7.032,
+              7.332
+            ],
+            "probability": 0.020590673986589536
+          },
+          {
+            "text": " mae",
+            "time": [
+              7.712,
+              7.892
+            ],
+            "probability": 0.2341773957014084
+          },
+          {
+            "text": "'r",
+            "time": [
+              7.892,
+              7.912
+            ],
+            "probability": 0.8403200507164001
+          },
+          {
+            "text": " bobl",
+            "time": [
+              7.912,
+              8.152
+            ],
+            "probability": 0.4208852560259402
+          },
+          {
+            "text": " yn",
+            "time": [
+              8.152,
+              8.292
+            ],
+            "probability": 0.14797785878181458
+          },
+          {
+            "text": " y",
+            "time": [
+              8.292,
+              8.392
+            ],
+            "probability": 0.25085723400115967
+          },
+          {
+            "text": " sefyllfa",
+            "time": [
+              8.392,
+              8.511999999999999
+            ],
+            "probability": 0.42812999602756463
+          },
+          {
+            "text": " o",
+            "time": [
+              8.511999999999999,
+              8.591999999999999
+            ],
+            "probability": 0.049925513565540314
+          },
+          {
+            "text": "'r",
+            "time": [
+              8.591999999999999,
+              8.591999999999999
+            ],
+            "probability": 0.6341613531112671
+          },
+          {
+            "text": " pwysig",
+            "time": [
+              8.591999999999999,
+              8.591999999999999
+            ],
+            "probability": 0.7367228046059608
+          },
+          {
+            "text": " iawn",
+            "time": [
+              8.591999999999999,
+              8.591999999999999
+            ],
+            "probability": 0.907792329788208
+          },
+          {
+            "text": " ar",
+            "time": [
+              8.591999999999999,
+              8.691999999999998
+            ],
+            "probability": 0.0489729642868042
+          },
+          {
+            "text": " y",
+            "time": [
+              8.691999999999998,
+              8.831999999999999
+            ],
+            "probability": 0.3490024507045746
+          },
+          {
+            "text": " cael",
+            "time": [
+              8.831999999999999,
+              9.011999999999999
+            ],
+            "probability": 0.472728481516242
+          },
+          {
+            "text": " hwn.",
+            "time": [
+              9.011999999999999,
+              9.491999999999999
+            ],
+            "probability": 0.4918212853372097
+          },
+          {
+            "text": " Mae",
+            "time": [
+              10.331999999999999,
+              10.691999999999998
+            ],
+            "probability": 0.4459288716316223
+          },
+          {
+            "text": "'r",
+            "time": [
+              10.691999999999998,
+              10.872
+            ],
+            "probability": 0.5169468075037003
+          },
+          {
+            "text": " bobl",
+            "time": [
+              10.872,
+              10.991999999999999
+            ],
+            "probability": 0.5256519727408886
+          },
+          {
+            "text": " yn",
+            "time": [
+              10.991999999999999,
+              11.011999999999999
+            ],
+            "probability": 0.604877233505249
+          },
+          {
+            "text": " ogymell",
+            "time": [
+              11.011999999999999,
+              11.472
+            ],
+            "probability": 0.1933573721908033
+          },
+          {
+            "text": " o",
+            "time": [
+              11.472,
+              11.532
+            ],
+            "probability": 0.05288105458021164
+          },
+          {
+            "text": " hanfodolig",
+            "time": [
+              11.532,
+              12.372
+            ],
+            "probability": 0.17516906731761991
+          },
+          {
+            "text": " i",
+            "time": [
+              12.372,
+              12.372
+            ],
+            "probability": 0.08090472966432571
+          },
+          {
+            "text": " bwysig",
+            "time": [
+              12.372,
+              13.771999999999998
+            ],
+            "probability": 0.705598246306181
+          },
+          {
+            "text": " iawn",
+            "time": [
+              13.771999999999998,
+              15.691999999999998
+            ],
+            "probability": 0.8741967380046844
+          },
+          {
+            "text": " o",
+            "time": [
+              15.691999999999998,
+              15.771999999999998
+            ],
+            "probability": 0.040960703045129776
+          },
+          {
+            "text": "'r",
+            "time": [
+              15.771999999999998,
+              15.771999999999998
+            ],
+            "probability": 0.6618853211402893
+          },
+          {
+            "text": " bobl",
+            "time": [
+              15.771999999999998,
+              16.412
+            ],
+            "probability": 0.4996885498985648
+          },
+          {
+            "text": " yn",
+            "time": [
+              16.412,
+              16.412
+            ],
+            "probability": 0.3912961781024933
+          },
+          {
+            "text": " y",
+            "time": [
+              16.412,
+              16.412
+            ],
+            "probability": 0.2998325228691101
+          },
+          {
+            "text": " cwymru.",
+            "time": [
+              16.412,
+              16.412
+            ],
+            "probability": 0.25093408580869436
+          }
+        ],
+        "raw_text": "Mae'r pwysig iawn y bwysig, y paneletta chi'n gweld i bwysig ac y cl 음악 yn cy wyddsig y pwysig iawn roedd y panl yn y llyfr hwn. Foda, mae'r bobl yn y sefyllfa o'r pwysig iawn ar y cael hwn. Mae'r bobl yn ogymell o hanfodolig i bwysig iawn o'r bobl yn y cwymru.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          16.936,
+          20.984
+        ],
+        "speaker": "S1"
+      },
+      "text": "Yeah, it's a bit more fun, isn't it? And it's kind of normally at the end of...",
+      "data": {
+        "markdown": "**00:16.936–00:20.984 · S1**  \nYeah, it&#x27;s a bit more fun, isn&#x27;t it? And it&#x27;s kind of normally at the end of...",
+        "language": "en",
+        "language_probability": 0.6350364685058594,
+        "words": [
+          {
+            "text": " Yeah,",
+            "time": [
+              16.936,
+              17.576
+            ],
+            "probability": 0.4445609450340271
+          },
+          {
+            "text": " it's",
+            "time": [
+              17.676,
+              17.756
+            ],
+            "probability": 0.9331961274147034
+          },
+          {
+            "text": " a",
+            "time": [
+              17.756,
+              17.836
+            ],
+            "probability": 0.9793954491615295
+          },
+          {
+            "text": " bit",
+            "time": [
+              17.836,
+              17.976
+            ],
+            "probability": 0.9039152264595032
+          },
+          {
+            "text": " more",
+            "time": [
+              17.976,
+              18.156
+            ],
+            "probability": 0.8101415038108826
+          },
+          {
+            "text": " fun,",
+            "time": [
+              18.156,
+              18.396
+            ],
+            "probability": 0.9161062240600586
+          },
+          {
+            "text": " isn't",
+            "time": [
+              18.536,
+              18.816
+            ],
+            "probability": 0.9814666211605072
+          },
+          {
+            "text": " it?",
+            "time": [
+              18.816,
+              18.856
+            ],
+            "probability": 0.9968738555908203
+          },
+          {
+            "text": " And",
+            "time": [
+              19.016,
+              19.036
+            ],
+            "probability": 0.6670553684234619
+          },
+          {
+            "text": " it's",
+            "time": [
+              19.036,
+              19.256
+            ],
+            "probability": 0.8868198692798615
+          },
+          {
+            "text": " kind",
+            "time": [
+              19.256,
+              19.695999999999998
+            ],
+            "probability": 0.6685420274734497
+          },
+          {
+            "text": " of",
+            "time": [
+              19.695999999999998,
+              19.776
+            ],
+            "probability": 0.9945971965789795
+          },
+          {
+            "text": " normally",
+            "time": [
+              19.776,
+              20.056
+            ],
+            "probability": 0.6639030575752258
+          },
+          {
+            "text": " at",
+            "time": [
+              20.056,
+              20.276
+            ],
+            "probability": 0.21275487542152405
+          },
+          {
+            "text": " the",
+            "time": [
+              20.276,
+              20.356
+            ],
+            "probability": 0.9583934545516968
+          },
+          {
+            "text": " end",
+            "time": [
+              20.356,
+              20.556
+            ],
+            "probability": 0.8400822877883911
+          },
+          {
+            "text": " of...",
+            "time": [
+              20.556,
+              20.956
+            ],
+            "probability": 0.7069061100482941
+          }
+        ],
+        "raw_text": "Yeah, it's a bit more fun, isn't it? And it's kind of normally at the end of...",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          21.512,
+          24.76
+        ],
+        "speaker": "S1"
+      },
+      "text": "You think Apple, you think computers, like Apple work? Yeah, yeah, we might get it.",
+      "data": {
+        "markdown": "**00:21.512–00:24.760 · S1**  \nYou think Apple, you think computers, like Apple work? Yeah, yeah, we might get it.",
+        "language": "en",
+        "language_probability": 0.9286112785339355,
+        "words": [
+          {
+            "text": " You",
+            "time": [
+              21.512,
+              21.692
+            ],
+            "probability": 0.4288407564163208
+          },
+          {
+            "text": " think",
+            "time": [
+              21.692,
+              21.852
+            ],
+            "probability": 0.9830748438835144
+          },
+          {
+            "text": " Apple,",
+            "time": [
+              21.852,
+              22.112000000000002
+            ],
+            "probability": 0.565656840801239
+          },
+          {
+            "text": " you",
+            "time": [
+              22.252,
+              22.272000000000002
+            ],
+            "probability": 0.9790084958076477
+          },
+          {
+            "text": " think",
+            "time": [
+              22.272000000000002,
+              22.412
+            ],
+            "probability": 0.9935511350631714
+          },
+          {
+            "text": " computers,",
+            "time": [
+              22.412,
+              22.812
+            ],
+            "probability": 0.7812305688858032
+          },
+          {
+            "text": " like",
+            "time": [
+              22.972,
+              23.072
+            ],
+            "probability": 0.8524367809295654
+          },
+          {
+            "text": " Apple",
+            "time": [
+              23.072,
+              23.312
+            ],
+            "probability": 0.9452618360519409
+          },
+          {
+            "text": " work?",
+            "time": [
+              23.312,
+              23.472
+            ],
+            "probability": 0.14675326645374298
+          },
+          {
+            "text": " Yeah,",
+            "time": [
+              23.492,
+              23.492
+            ],
+            "probability": 0.8210529685020447
+          },
+          {
+            "text": " yeah,",
+            "time": [
+              23.512,
+              23.632
+            ],
+            "probability": 0.7771416902542114
+          },
+          {
+            "text": " we",
+            "time": [
+              23.712,
+              23.812
+            ],
+            "probability": 0.9700844287872314
+          },
+          {
+            "text": " might",
+            "time": [
+              23.812,
+              24.012
+            ],
+            "probability": 0.9945458173751831
+          },
+          {
+            "text": " get",
+            "time": [
+              24.012,
+              24.192
+            ],
+            "probability": 0.8570582866668701
+          },
+          {
+            "text": " it.",
+            "time": [
+              24.192,
+              24.412
+            ],
+            "probability": 0.7681693434715271
+          }
+        ],
+        "raw_text": "You think Apple, you think computers, like Apple work? Yeah, yeah, we might get it.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-4",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          25.448,
+          30.0
+        ],
+        "speaker": "S1"
+      },
+      "text": "What's this? This chair is a fun summary. That's the mute.",
+      "data": {
+        "markdown": "**00:25.448–00:30.000 · S1**  \nWhat&#x27;s this? This chair is a fun summary. That&#x27;s the mute.",
+        "language": "en",
+        "language_probability": 0.5117887258529663,
+        "words": [
+          {
+            "text": " What's",
+            "time": [
+              25.888,
+              26.288
+            ],
+            "probability": 0.3880661502480507
+          },
+          {
+            "text": " this?",
+            "time": [
+              26.288,
+              26.428
+            ],
+            "probability": 0.9907955527305603
+          },
+          {
+            "text": " This",
+            "time": [
+              26.708000000000002,
+              26.908
+            ],
+            "probability": 0.1280382126569748
+          },
+          {
+            "text": " chair",
+            "time": [
+              26.908,
+              27.048000000000002
+            ],
+            "probability": 0.7351846694946289
+          },
+          {
+            "text": " is",
+            "time": [
+              27.048000000000002,
+              27.188
+            ],
+            "probability": 0.9251388907432556
+          },
+          {
+            "text": " a",
+            "time": [
+              27.188,
+              27.268
+            ],
+            "probability": 0.6109066009521484
+          },
+          {
+            "text": " fun",
+            "time": [
+              27.268,
+              27.468
+            ],
+            "probability": 0.6635950803756714
+          },
+          {
+            "text": " summary.",
+            "time": [
+              27.468,
+              27.928
+            ],
+            "probability": 0.1060846671462059
+          },
+          {
+            "text": " That's",
+            "time": [
+              28.908,
+              29.308
+            ],
+            "probability": 0.5874508321285248
+          },
+          {
+            "text": " the",
+            "time": [
+              29.308,
+              29.428
+            ],
+            "probability": 0.9667647480964661
+          },
+          {
+            "text": " mute.",
+            "time": [
+              29.428,
+              29.608
+            ],
+            "probability": 0.9400877356529236
+          }
+        ],
+        "raw_text": "What's this? This chair is a fun summary. That's the mute.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-3",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-4",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-2",
+      "type": "precedes",
+      "to": "speech-3",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-3",
+      "type": "precedes",
+      "to": "speech-4",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 30.0,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "model": "/private/tmp/docparse-whisper-frozen",
+    "speakers": "sherpa_onnx_diarization",
+    "speaker_activity": [
+      {
+        "start": 0.03096874989569187,
+        "end": 9.64971923828125,
+        "speaker": "S1"
+      },
+      {
+        "start": 5.903469085693359,
+        "end": 6.308468818664551,
+        "speaker": "S2"
+      },
+      {
+        "start": 10.037843704223633,
+        "end": 15.066594123840332,
+        "speaker": "S2"
+      },
+      {
+        "start": 14.357844352722168,
+        "end": 16.82159423828125,
+        "speaker": "S3"
+      },
+      {
+        "start": 16.82159423828125,
+        "end": 17.12534523010254,
+        "speaker": "S5"
+      },
+      {
+        "start": 17.395343780517578,
+        "end": 23.436594009399414,
+        "speaker": "S1"
+      },
+      {
+        "start": 23.065343856811523,
+        "end": 28.195344924926758,
+        "speaker": "S6"
+      },
+      {
+        "start": 26.67659568786621,
+        "end": 29.967220306396484,
+        "speaker": "S1"
+      }
+    ],
+    "profile": "bilingual"
+  }
+}

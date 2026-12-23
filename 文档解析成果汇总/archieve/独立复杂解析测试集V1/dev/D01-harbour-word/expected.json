@@ -1,0 +1,467 @@
+{
+  "labels": "authored_fixture",
+  "scope": "final_visible_body",
+  "block_order": [
+    "title",
+    "handoff",
+    "handoff_owner",
+    "route",
+    "figure",
+    "caption",
+    "equation",
+    "transport_register",
+    "exceptions",
+    "dispatch",
+    "release_note"
+  ],
+  "anchors": [
+    {
+      "kind": "revision",
+      "part": "word/document.xml",
+      "insert_id": 12,
+      "delete_id": 13,
+      "visible_text": "Use Dock B",
+      "excluded_text": "Use Dock A"
+    },
+    {
+      "kind": "comment",
+      "part": "word/comments.xml",
+      "id": 0,
+      "anchor": "portable ramp",
+      "text": "Confirm the portable ramp is on the second trolley.",
+      "in_markdown_body": false
+    },
+    {
+      "kind": "hidden_run",
+      "part": "word/document.xml",
+      "text": "STAGING-SCRATCH-ONLY"
+    },
+    {
+      "kind": "content_control",
+      "tag": "handoff-owner",
+      "text": "Handoff owner: Overnight Collections"
+    },
+    {
+      "kind": "formula",
+      "part": "word/document.xml",
+      "text": "ΔT = T₂ − T₁"
+    }
+  ],
+  "tables": [
+    {
+      "id": "transport_register",
+      "body_table": 1,
+      "header_rows": 2,
+      "rows": [
+        [
+          "Crate",
+          "Item description",
+          "Before movement",
+          null,
+          "Dock status"
+        ],
+        [
+          null,
+          null,
+          "Temperature (°C)",
+          "Relative humidity (%)",
+          null
+        ],
+        [
+          "M-0001",
+          "Coastal survey print, unframed",
+          "18.3",
+          "40",
+          "Ready"
+        ],
+        [
+          "M-0002",
+          "Linen backing from storage sleeve",
+          "19.6",
+          "41",
+          "Hold for inspection"
+        ],
+        [
+          "M-0003",
+          "Hinged instrument case with empty insert",
+          "20.9",
+          "42",
+          "Ready"
+        ],
+        [
+          "M-0004",
+          "Portable ramp for the second trolley",
+          "17.2",
+          "43",
+          "Check amber tag"
+        ],
+        [
+          "M-0005",
+          "Folded 1936 harbour tariff map",
+          "18.5",
+          "44",
+          "Ready"
+        ],
+        [
+          "M-0006",
+          "Unnumbered pigment card and sleeve",
+          "19.8",
+          "45",
+          "Hold for inspection"
+        ],
+        [
+          "M-0007",
+          "Framed contact print, glass removed",
+          "20.1",
+          "39",
+          "Ready"
+        ],
+        [
+          "M-0008",
+          "Tapered cedar drawer with brass pull",
+          "17.4",
+          "40",
+          "Check amber tag"
+        ],
+        [
+          "M-0009",
+          "Coastal survey print, unframed",
+          "18.7",
+          "41",
+          "Ready"
+        ],
+        [
+          "M-0010",
+          "Linen backing from storage sleeve",
+          "19.0",
+          "42",
+          "Hold for inspection"
+        ],
+        [
+          "M-0011",
+          "Hinged instrument case with empty insert",
+          "20.3",
+          "43",
+          "Ready"
+        ],
+        [
+          "M-0012",
+          "Portable ramp for the second trolley",
+          "17.6",
+          "44",
+          "Check amber tag"
+        ],
+        [
+          "M-0013",
+          "Folded 1936 harbour tariff map",
+          "18.9",
+          "45",
+          "Ready"
+        ],
+        [
+          "M-0014",
+          "Unnumbered pigment card and sleeve",
+          "19.2",
+          "39",
+          "Hold for inspection"
+        ],
+        [
+          "M-0015",
+          "Framed contact print, glass removed",
+          "20.5",
+          "40",
+          "Ready"
+        ],
+        [
+          "M-0016",
+          "Tapered cedar drawer with brass pull",
+          "17.8",
+          "41",
+          "Check amber tag"
+        ],
+        [
+          "M-0017",
+          "Coastal survey print, unframed",
+          "18.1",
+          "42",
+          "Ready"
+        ],
+        [
+          "M-0018",
+          "Linen backing from storage sleeve",
+          "19.4",
+          "43",
+          "Hold for inspection"
+        ],
+        [
+          "M-0019",
+          "Hinged instrument case with empty insert",
+          "20.7",
+          "44",
+          "Ready"
+        ],
+        [
+          "M-0020",
+          "Portable ramp for the second trolley",
+          "17.0",
+          "45",
+          "Check amber tag"
+        ],
+        [
+          "M-0021",
+          "Folded 1936 harbour tariff map",
+          "18.3",
+          "39",
+          "Ready"
+        ],
+        [
+          "M-0022",
+          "Unnumbered pigment card and sleeve",
+          "19.6",
+          "40",
+          "Hold for inspection"
+        ],
+        [
+          "M-0023",
+          "Framed contact print, glass removed",
+          "20.9",
+          "41",
+          "Ready"
+        ],
+        [
+          "M-0024",
+          "Tapered cedar drawer with brass pull",
+          "17.2",
+          "42",
+          "Check amber tag"
+        ],
+        [
+          "M-0025",
+          "Coastal survey print, unframed",
+          "18.5",
+          "43",
+          "Ready"
+        ],
+        [
+          "M-0026",
+          "Linen backing from storage sleeve",
+          "19.8",
+          "44",
+          "Hold for inspection"
+        ],
+        [
+          "M-0027",
+          "Hinged instrument case with empty insert",
+          "20.1",
+          "0",
+          "Ready"
+        ],
+        [
+          "M-0028",
+          "Portable ramp for the second trolley",
+          "17.4",
+          "39",
+          "Check amber tag"
+        ],
+        [
+          "M-0029",
+          "Folded 1936 harbour tariff map",
+          "18.7",
+          "40",
+          "Ready"
+        ],
+        [
+          "M-0030",
+          "Unnumbered pigment card and sleeve",
+          "19.0",
+          "41",
+          "Hold for inspection"
+        ],
+        [
+          "M-0031",
+          "Framed contact print, glass removed",
+          "20.3",
+          "42",
+          "Ready"
+        ],
+        [
+          "M-0032",
+          "Tapered cedar drawer with brass pull",
+          "17.6",
+          "43",
+          "Check amber tag"
+        ],
+        [
+          "M-0033",
+          "Coastal survey print, unframed",
+          "18.9",
+          "44",
+          "Ready"
+        ],
+        [
+          "M-0034",
+          "Linen backing from storage sleeve",
+          "19.2",
+          "45",
+          "Hold for inspection"
+        ],
+        [
+          "M-0035",
+          "Hinged instrument case with empty insert",
+          "20.5",
+          "39",
+          "Ready"
+        ],
+        [
+          "M-0036",
+          "Portable ramp for the second trolley",
+          "17.8",
+          "40",
+          "Check amber tag"
+        ],
+        [
+          "M-0037",
+          "Folded 1936 harbour tariff map",
+          "18.1",
+          "41",
+          "Ready"
+        ],
+        [
+          "M-0038",
+          "Unnumbered pigment card and sleeve",
+          "19.4",
+          "42",
+          "Hold for inspection"
+        ],
+        [
+          "M-0039",
+          "Framed contact print, glass removed",
+          "20.7",
+          "43",
+          "Ready"
+        ],
+        [
+          "M-0040",
+          "Tapered cedar drawer with brass pull",
+          "17.0",
+          "44",
+          "Check amber tag"
+        ],
+        [
+          "M-0041",
+          "Coastal survey print, unframed",
+          "18.3",
+          "45",
+          "Ready"
+        ],
+        [
+          "M-0042",
+          "Linen backing from storage sleeve",
+          "19.6",
+          "39",
+          "Hold for inspection"
+        ],
+        [
+          "M-0043",
+          "Hinged instrument case with empty insert",
+          "20.9",
+          "40",
+          "Ready"
+        ],
+        [
+          "M-0044",
+          "Portable ramp for the second trolley",
+          "17.2",
+          "41",
+          "Check amber tag"
+        ],
+        [
+          "M-0045",
+          "Folded 1936 harbour tariff map",
+          "18.5",
+          "42",
+          "Ready"
+        ],
+        [
+          "M-0046",
+          "Unnumbered pigment card and sleeve",
+          "19.8",
+          "43",
+          "Hold for inspection"
+        ],
+        [
+          "M-0047",
+          "Framed contact print, glass removed",
+          "20.1",
+          "44",
+          "Ready"
+        ],
+        [
+          "M-0048",
+          "Tapered cedar drawer with brass pull",
+          "17.4",
+          "45",
+          "Check amber tag"
+        ]
+      ],
+      "spans": [
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 2
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "rowspan": 2
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "colspan": 2
+        },
+        {
+          "row": 1,
+          "col": 5,
+          "rowspan": 2
+        }
+      ]
+    },
+    {
+      "id": "dispatch",
+      "body_table": 2,
+      "rows": [
+        [
+          "Dispatch code",
+          "Gate checks"
+        ],
+        [
+          "000074",
+          "Verify in order"
+        ]
+      ]
+    },
+    {
+      "id": "dispatch_checks",
+      "parent": {
+        "table": "dispatch",
+        "row": 2,
+        "col": 2
+      },
+      "rows": [
+        [
+          "Check",
+          "Result"
+        ],
+        [
+          "Seal",
+          "Pending"
+        ],
+        [
+          "Dock tag",
+          "Ready"
+        ]
+      ]
+    }
+  ]
+}

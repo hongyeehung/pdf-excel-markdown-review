@@ -1,10 +1,20 @@
-# PDF 和 Excel 转 Markdown
+# 多格式文档解析与 Markdown 导出
 
-将 PDF、XLSX 和 XLSM 转成 Markdown，并保存图片和可回查位置的 JSON。支持扫描表格、合并单元格和 Excel 图片。
+项目包含 PDF、Excel 解析和五种新增格式的最新离线成果。
 
-## 打开完整演示
+## 最新多格式文档解析
 
-下载 `index.html` 后用浏览器离线打开。演示包含 141 页 PDF 和 2 个 Excel 工作表，支持逐页查看全部分区、按区块查看 Markdown、切换三种解析方法和定位原有 9 组错例。 [下载最新版 HTML](https://github.com/hongyeehung/pdf-excel-markdown-review/releases/latest/download/index.html)
+最新成果在 [`文档解析成果汇总/`](文档解析成果汇总/README.md)，覆盖 DOCX、TXT、Markdown、CSV 和音频。下载完整目录后，用本地浏览器打开 [离线展示页](文档解析成果汇总/index.html)，保留页面旁边的 `复杂文档/` 目录。
+
+1. 用「文档格式」和「样本」下拉菜单选文件。左侧可以查看和下载原件。
+2. 在「整篇对照」里看原件和最终 Markdown。滚动任意一侧，另一侧会跟随并高亮对应内容。右侧可在「预览」与「源码」间切换。
+3. 在「区块划分」里点任一侧同编号的框，定位到原件或解析区块。音频选中区块后可点「播放选中片段」回听。
+
+样本级分数、GT 标注范围和主要误差见 [当前效果](文档解析成果汇总/README.md#当前效果)。需要逐项核对标准答案时，查看 [GT 与评测明细](文档解析成果汇总/archieve/README.md)。
+
+## PDF 和 Excel 历史演示
+
+下载 `index.html` 后用浏览器离线打开。演示包含 141 页 PDF 和 2 个 Excel 工作表，支持逐页查看全部分区、按区块查看 Markdown、切换三种解析方法和定位原有 9 组错例。 [下载 PDF 和 Excel 演示 HTML](https://github.com/hongyeehung/pdf-excel-markdown-review/releases/latest/download/index.html)
 
 ## 12 月 16 日整份 Markdown 对照
 

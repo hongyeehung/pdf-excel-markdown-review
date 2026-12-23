@@ -1,0 +1,850 @@
+{
+  "scope": "timestamped multi-speaker reference, including overlapping speech",
+  "duration": 30,
+  "case_type": "meeting",
+  "segments": [
+    {
+      "speaker": "C",
+      "start": 0,
+      "end": 9.264,
+      "text": "and everyone says what they d what they've been doing , how far they've got . Well I hope so .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.904",
+      "words": [
+        {
+          "start": 0.37,
+          "end": 0.8,
+          "text": "and"
+        },
+        {
+          "start": 0.8,
+          "end": 1.18,
+          "text": "everyone"
+        },
+        {
+          "start": 1.18,
+          "end": 1.38,
+          "text": "says"
+        },
+        {
+          "start": 1.38,
+          "end": 1.59,
+          "text": "what"
+        },
+        {
+          "start": 1.59,
+          "end": 1.75,
+          "text": "they"
+        },
+        {
+          "start": 1.75,
+          "end": 2.22,
+          "text": "d"
+        },
+        {
+          "start": 2.22,
+          "end": 2.38,
+          "text": "what"
+        },
+        {
+          "start": 2.38,
+          "end": 2.51,
+          "text": "they've"
+        },
+        {
+          "start": 2.51,
+          "end": 2.63,
+          "text": "been"
+        },
+        {
+          "start": 2.63,
+          "end": 3.23,
+          "text": "doing"
+        },
+        {
+          "start": 3.23,
+          "end": 3.23,
+          "text": ","
+        },
+        {
+          "start": 3.23,
+          "end": 3.34,
+          "text": "how"
+        },
+        {
+          "start": 3.34,
+          "end": 3.54,
+          "text": "far"
+        },
+        {
+          "start": 3.54,
+          "end": 3.68,
+          "text": "they've"
+        },
+        {
+          "start": 3.68,
+          "end": 8.17,
+          "text": "got"
+        },
+        {
+          "start": 8.17,
+          "end": 8.17,
+          "text": "."
+        },
+        {
+          "start": 8.17,
+          "end": 8.37,
+          "text": "Well"
+        },
+        {
+          "start": 8.37,
+          "end": 8.52,
+          "text": "I"
+        },
+        {
+          "start": 8.52,
+          "end": 8.67,
+          "text": "hope"
+        },
+        {
+          "start": 8.67,
+          "end": 9.22,
+          "text": "so"
+        },
+        {
+          "start": 9.22,
+          "end": 9.22,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 3.008,
+      "end": 7.804,
+      "text": "Has anybody done anything ?",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.1,329",
+      "words": [
+        {
+          "start": 3.08,
+          "end": 3.19,
+          "text": "Has"
+        },
+        {
+          "start": 3.19,
+          "end": 3.43,
+          "text": "anybody"
+        },
+        {
+          "start": 3.43,
+          "end": 3.62,
+          "text": "done"
+        },
+        {
+          "start": 3.62,
+          "end": 7.69,
+          "text": "anything"
+        },
+        {
+          "start": 7.69,
+          "end": 7.69,
+          "text": "?"
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 5.4,
+      "end": 7.328,
+      "text": "Not a lot . No .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.7",
+      "words": [
+        {
+          "start": 5.47,
+          "end": 5.64,
+          "text": "Not"
+        },
+        {
+          "start": 5.64,
+          "end": 5.69,
+          "text": "a"
+        },
+        {
+          "start": 5.69,
+          "end": 7.11,
+          "text": "lot"
+        },
+        {
+          "start": 7.11,
+          "end": 7.11,
+          "text": "."
+        },
+        {
+          "start": 7.11,
+          "end": 7.29,
+          "text": "No"
+        },
+        {
+          "start": 7.29,
+          "end": 7.29,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 9.344,
+      "end": 14.166,
+      "text": "Hmm . Okay . Sounds like you've done some stuff . So",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.9",
+      "words": [
+        {
+          "start": 9.5,
+          "end": 10.44,
+          "text": "Hmm"
+        },
+        {
+          "start": 10.44,
+          "end": 10.44,
+          "text": "."
+        },
+        {
+          "start": 10.44,
+          "end": 11.07,
+          "text": "Okay"
+        },
+        {
+          "start": 11.07,
+          "end": 11.07,
+          "text": "."
+        },
+        {
+          "start": 11.07,
+          "end": 11.31,
+          "text": "Sounds"
+        },
+        {
+          "start": 11.31,
+          "end": 11.42,
+          "text": "like"
+        },
+        {
+          "start": 11.42,
+          "end": 11.57,
+          "text": "you've"
+        },
+        {
+          "start": 11.57,
+          "end": 11.75,
+          "text": "done"
+        },
+        {
+          "start": 11.75,
+          "end": 11.88,
+          "text": "some"
+        },
+        {
+          "start": 11.88,
+          "end": 12.2,
+          "text": "stuff"
+        },
+        {
+          "start": 12.2,
+          "end": 12.2,
+          "text": "."
+        },
+        {
+          "start": 12.2,
+          "end": 13.77,
+          "text": "So"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 9.658,
+      "end": 10.208,
+      "text": "Yeah .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.454",
+      "words": [
+        {
+          "start": 9.76,
+          "end": 10.15,
+          "text": "Yeah"
+        },
+        {
+          "start": 10.15,
+          "end": 10.15,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 11.792,
+      "end": 14.281,
+      "text": "You better start .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.1,331",
+      "words": [
+        {
+          "start": 12.43,
+          "end": 12.57,
+          "text": "You"
+        },
+        {
+          "start": 12.57,
+          "end": 12.83,
+          "text": "better"
+        },
+        {
+          "start": 12.83,
+          "end": 13.9,
+          "text": "start"
+        },
+        {
+          "start": 13.9,
+          "end": 13.9,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "start": 11.879,
+      "end": 18.652,
+      "text": "Okay . Well I've got a browser now , which Whoops . Already gone .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.906",
+      "words": [
+        {
+          "start": 13.84,
+          "end": 14.57,
+          "text": "Okay"
+        },
+        {
+          "start": 14.57,
+          "end": 14.57,
+          "text": "."
+        },
+        {
+          "start": 14.57,
+          "end": 14.79,
+          "text": "Well"
+        },
+        {
+          "start": 14.79,
+          "end": 14.92,
+          "text": "I've"
+        },
+        {
+          "start": 14.92,
+          "end": 15.15,
+          "text": "got"
+        },
+        {
+          "start": 15.15,
+          "end": 15.23,
+          "text": "a"
+        },
+        {
+          "start": 15.23,
+          "end": 15.65,
+          "text": "browser"
+        },
+        {
+          "start": 15.65,
+          "end": 16.35,
+          "text": "now"
+        },
+        {
+          "start": 16.35,
+          "end": 16.35,
+          "text": ","
+        },
+        {
+          "start": 16.35,
+          "end": 17.0,
+          "text": "which"
+        },
+        {
+          "start": 17.0,
+          "end": 17.85,
+          "text": "Whoops"
+        },
+        {
+          "start": 17.85,
+          "end": 17.85,
+          "text": "."
+        },
+        {
+          "start": 17.85,
+          "end": 18.27,
+          "text": "Already"
+        },
+        {
+          "start": 18.27,
+          "end": 18.41,
+          "text": "gone"
+        },
+        {
+          "start": 18.41,
+          "end": 18.41,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 12.016,
+      "end": 14.737,
+      "text": "Uh",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.456",
+      "words": [
+        {
+          "start": 14.51,
+          "end": 14.65,
+          "text": "Uh"
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 16.416,
+      "end": 16.807,
+      "text": "Yeah .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.458",
+      "words": [
+        {
+          "start": 16.53,
+          "end": 16.71,
+          "text": "Yeah"
+        },
+        {
+          "start": 16.71,
+          "end": 16.71,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 16.484,
+      "end": 16.871,
+      "text": "'Kay .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.11",
+      "words": [
+        {
+          "start": 16.58,
+          "end": 16.71,
+          "text": "'Kay"
+        },
+        {
+          "start": 16.71,
+          "end": 16.71,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "B",
+      "start": 18.048,
+      "end": 29.728,
+      "text": "Good start . Oh , I don't mind as well . This wasn't a good start .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.460",
+      "words": [
+        {
+          "start": 19.49,
+          "end": 19.68,
+          "text": "Good"
+        },
+        {
+          "start": 19.68,
+          "end": 22.05,
+          "text": "start"
+        },
+        {
+          "start": 22.05,
+          "end": 22.05,
+          "text": "."
+        },
+        {
+          "start": 22.05,
+          "end": 22.24,
+          "text": "Oh"
+        },
+        {
+          "start": 22.24,
+          "end": 22.24,
+          "text": ","
+        },
+        {
+          "start": 22.24,
+          "end": 22.29,
+          "text": "I"
+        },
+        {
+          "start": 22.29,
+          "end": 22.56,
+          "text": "don't"
+        },
+        {
+          "start": 22.56,
+          "end": 22.78,
+          "text": "mind"
+        },
+        {
+          "start": 22.78,
+          "end": 22.89,
+          "text": "as"
+        },
+        {
+          "start": 22.89,
+          "end": 27.72,
+          "text": "well"
+        },
+        {
+          "start": 27.72,
+          "end": 27.72,
+          "text": "."
+        },
+        {
+          "start": 27.72,
+          "end": 28.02,
+          "text": "This"
+        },
+        {
+          "start": 28.02,
+          "end": 28.42,
+          "text": "wasn't"
+        },
+        {
+          "start": 28.42,
+          "end": 28.51,
+          "text": "a"
+        },
+        {
+          "start": 28.51,
+          "end": 28.67,
+          "text": "good"
+        },
+        {
+          "start": 28.67,
+          "end": 29.5,
+          "text": "start"
+        },
+        {
+          "start": 29.5,
+          "end": 29.5,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "start": 20.272,
+      "end": 20.73,
+      "text": "Mm-hmm .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.908",
+      "words": [
+        {
+          "start": 20.34,
+          "end": 20.6,
+          "text": "Mm-hmm"
+        },
+        {
+          "start": 20.6,
+          "end": 20.6,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "C",
+      "start": 24.912,
+      "end": 28.309,
+      "text": "Yeah .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.910",
+      "words": [
+        {
+          "start": 27.96,
+          "end": 28.13,
+          "text": "Yeah"
+        },
+        {
+          "start": 28.13,
+          "end": 28.13,
+          "text": "."
+        }
+      ]
+    },
+    {
+      "speaker": "D",
+      "start": 25.523,
+      "end": 27.57,
+      "text": "Good at this .",
+      "language": "en",
+      "upstream_id": "EN2002a.sync.1,335",
+      "words": [
+        {
+          "start": 25.78,
+          "end": 25.94,
+          "text": "Good"
+        },
+        {
+          "start": 25.94,
+          "end": 26.98,
+          "text": "at"
+        },
+        {
+          "start": 26.98,
+          "end": 27.42,
+          "text": "this"
+        },
+        {
+          "start": 27.42,
+          "end": 27.42,
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "C",
+      "start": 0,
+      "end": 9.264
+    },
+    {
+      "speaker": "D",
+      "start": 3.008,
+      "end": 7.804
+    },
+    {
+      "speaker": "A",
+      "start": 5.4,
+      "end": 7.328
+    },
+    {
+      "speaker": "A",
+      "start": 9.344,
+      "end": 14.166
+    },
+    {
+      "speaker": "B",
+      "start": 9.658,
+      "end": 10.208
+    },
+    {
+      "speaker": "D",
+      "start": 11.792,
+      "end": 14.281
+    },
+    {
+      "speaker": "C",
+      "start": 11.879,
+      "end": 18.652
+    },
+    {
+      "speaker": "B",
+      "start": 12.016,
+      "end": 14.737
+    },
+    {
+      "speaker": "B",
+      "start": 16.416,
+      "end": 16.807
+    },
+    {
+      "speaker": "A",
+      "start": 16.484,
+      "end": 16.871
+    },
+    {
+      "speaker": "B",
+      "start": 18.048,
+      "end": 29.728
+    },
+    {
+      "speaker": "C",
+      "start": 20.272,
+      "end": 20.73
+    },
+    {
+      "speaker": "C",
+      "start": 24.912,
+      "end": 28.309
+    },
+    {
+      "speaker": "D",
+      "start": 25.523,
+      "end": 27.57
+    }
+  ],
+  "overlap": [
+    {
+      "start": 3.008,
+      "end": 5.4,
+      "speakers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 7.328,
+      "speakers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 7.328,
+      "end": 7.804,
+      "speakers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 9.658,
+      "end": 10.208,
+      "speakers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "start": 11.792,
+      "end": 11.879,
+      "speakers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "start": 11.879,
+      "end": 12.016,
+      "speakers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 12.016,
+      "end": 14.166,
+      "speakers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 14.166,
+      "end": 14.281,
+      "speakers": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 14.281,
+      "end": 14.737,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 16.416,
+      "end": 16.484,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 16.484,
+      "end": 16.807,
+      "speakers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 16.807,
+      "end": 16.871,
+      "speakers": [
+        "A",
+        "C"
+      ]
+    },
+    {
+      "start": 18.048,
+      "end": 18.652,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 20.272,
+      "end": 20.73,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 24.912,
+      "end": 25.523,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "start": 25.523,
+      "end": 27.57,
+      "speakers": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "start": 27.57,
+      "end": 28.309,
+      "speakers": [
+        "B",
+        "C"
+      ]
+    }
+  ],
+  "unscored_clipped_turns": 0,
+  "provenance": {
+    "corpus": "AMI Meeting Corpus",
+    "recording": "EN2002a",
+    "audio": "https://huggingface.co/datasets/FluidInference/ami-corpus-mirror/blob/722d8891643e1e4dc62cfd0d198fa05a1646c3cc/sdm/EN2002a.Mix-Headset.wav",
+    "labels": "AMI public manual annotations v1.6.2 (NXT words and segments)",
+    "license": "CC BY 4.0",
+    "changes": "30-second excerpt and rebased timestamps",
+    "original_start": 16,
+    "original_end": 46
+  }
+}

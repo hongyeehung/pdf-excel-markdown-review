@@ -1,0 +1,187 @@
+{
+  "candidate": "0430c6d933ce2c6d",
+  "fingerprint": {
+    "code": {
+      "docparse/__main__.py": "522f3ae0c7c09a0435963b54a64c28c63de34ee84724ae7855ffac9b1365a072",
+      "docparse/audio.py": "8b2dc8ff0146fb356c1aa88e17d2f3abd7b483ce48303dd4ce182b2fcb607618",
+      "docparse/final_layout.py": "9ffc7dae55c957e9c8a7492d99863468552ff8ec412a752d347899c66493120d",
+      "docparse/model.py": "df43edab29cc92632138e74f2ae65d0a1d2fea5af4677ddf5667067016772eea",
+      "docparse/native_text.py": "6c57551dc9752506848f957a48c691979baca2238be6cb198a2e15646923fc84",
+      "docparse/ocr.py": "54569aa41a8356e604957edededecfcd36f9bc0bca04ba10ab1c401797093c18",
+      "docparse/page_layout.py": "55ad44eb80809d16ddfee96cab7dabe8e86bb063e323d8a94345df027eafb90c",
+      "docparse/pdf.py": "dbaad98b83718bb64e42c7c0ac9085584baf0f51f01909e2a16062672ff2d707",
+      "docparse/scanned_graphics.py": "9b64b5f6db610d6086dfba43cb92c307c6b05dc128736fbd2854c9c7caaf1a31",
+      "docparse/scanned_tables.py": "8967025ddb63d9c8f21c70857301fede7bd99e434841faa5ed6ad711d4e1b656",
+      "docparse/scanned_text.py": "ce263e35c63807ac5ece01e520695dcbdfd578cdda95e8b22fed2af95aa9e3cf",
+      "docparse/text_formats.py": "a285041de31f87083891595a59b36215247ee451b50ebc8d58cd27df5da94969",
+      "docparse/word.py": "b89cb531b47438590688d667e98f5e66460318fe0092b364b358dc0a94aefc7b",
+      "docparse/xlsx.py": "502bbb5e3b4c510c092288b62ee53d3adf7eabf7c145b72c813450b2f1a27f13",
+      "review/format_benchmark.py": "581b566ae02666da10d300c56daaef30469fdddef3e1b4c39f0e7724f15fe5d4",
+      "review/evaluate_formats.py": "fce7157e123976eea7bb099e4db037ed529e738d4bdad0bf0c5a25f39f3af5c7"
+    },
+    "manifest": "0664e965bf8fb54600c2e119c6c9232c2156eb8d75716375a72d7f5054c43c3e",
+    "python": "3.12.16",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.4",
+      "av": "19.1.0",
+      "onnxruntime": "1.32.0",
+      "numpy": "2.5.5",
+      "tokenizers": "0.23.3",
+      "markdown-it-py": "4.0.0",
+      "mdit-py-plugins": "0.5.0",
+      "PyYAML": "6.0.5",
+      "opencc-python-reimplemented": "0.1.7"
+    },
+    "audio_workers": 4,
+    "model": {
+      "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    }
+  },
+  "results": [
+    {
+      "id": "H01-word-merged-grid",
+      "assessment": "holdout/H01-word-merged-grid/assessment.json",
+      "metrics": [
+        {
+          "label": "表格单元格 F1",
+          "value": 1.0,
+          "num": 62,
+          "den": 62,
+          "unit": "%",
+          "detail": "文字、行列位置与跨度均匹配",
+          "matched": 31,
+          "predicted": 31,
+          "expected": 31
+        },
+        {
+          "label": "合并跨度",
+          "value": 1.0,
+          "num": 3,
+          "den": 3,
+          "unit": "%",
+          "detail": ""
+        }
+      ],
+      "differences": 0,
+      "source": "tbl-cell-access.docx",
+      "format": "DOCX",
+      "family": "python_docx_v1_2_0_fixture_family"
+    },
+    {
+      "id": "H02-noaa-fixed-width",
+      "assessment": "holdout/H02-noaa-fixed-width/assessment.json",
+      "metrics": [
+        {
+          "label": "标注区块命中率",
+          "value": 0.9333333333333333,
+          "num": 14,
+          "den": 15,
+          "unit": "%",
+          "detail": "只计 GT 已标注区间，类型与起止行均需一致"
+        },
+        {
+          "label": "标注文字行保真",
+          "value": 1.0,
+          "num": 80,
+          "den": 80,
+          "unit": "%",
+          "detail": "精确保留空格、符号和 Unicode"
+        }
+      ],
+      "differences": 1,
+      "source": "ghcn-daily-readme.txt",
+      "format": "TXT",
+      "family": "noaa_ghcnd_readme_family"
+    },
+    {
+      "id": "H03-github-docs-markdown",
+      "assessment": "holdout/H03-github-docs-markdown/assessment.json",
+      "metrics": [
+        {
+          "label": "标注区块命中率",
+          "value": 1.0,
+          "num": 10,
+          "den": 10,
+          "unit": "%",
+          "detail": "只计 GT 已标注区间，类型与起止行均需一致"
+        },
+        {
+          "label": "标注区块源码保真",
+          "value": 1.0,
+          "num": 10,
+          "den": 10,
+          "unit": "%",
+          "detail": "同类型同位置且保留源码"
+        },
+        {
+          "label": "结构及元数据抽验",
+          "value": 1.0,
+          "num": 3,
+          "den": 3,
+          "unit": "%",
+          "detail": ""
+        }
+      ],
+      "differences": 0,
+      "source": "formatting-syntax.md",
+      "format": "MD",
+      "family": "github_docs_formatting_article_family"
+    },
+    {
+      "id": "H04-usgs-earthquakes",
+      "assessment": "holdout/H04-usgs-earthquakes/assessment.json",
+      "metrics": [
+        {
+          "label": "字段逐格匹配",
+          "value": 1.0,
+          "num": 902,
+          "den": 902,
+          "unit": "%",
+          "detail": "按行列位置比较精确字符串"
+        },
+        {
+          "label": "物理行区间",
+          "value": 1.0,
+          "num": 41,
+          "den": 41,
+          "unit": "%",
+          "detail": ""
+        },
+        {
+          "label": "行列尺寸",
+          "value": 1.0,
+          "num": 2,
+          "den": 2,
+          "unit": "%",
+          "detail": "含表头，实际 41 × 22，GT 41 × 22"
+        }
+      ],
+      "differences": 0,
+      "source": "earthquakes.csv",
+      "format": "CSV",
+      "family": "usgs_comcat_2024-04-03_query"
+    },
+    {
+      "id": "H05-librispeech-narration",
+      "assessment": "holdout/H05-librispeech-narration/assessment.json",
+      "metrics": [
+        {
+          "label": "英文词错误率",
+          "value": 0.11764705882352941,
+          "num": 8,
+          "den": 68,
+          "unit": "%",
+          "detail": "整段 WER，越低越好"
+        }
+      ],
+      "differences": 6,
+      "source": "1272-128104-0004.flac",
+      "format": "Audio",
+      "family": "librispeech_speaker1272_chapter128104"
+    }
+  ]
+}

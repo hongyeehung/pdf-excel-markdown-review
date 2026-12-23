@@ -1,0 +1,38 @@
+{
+  "corpus": "authored TTS",
+  "segments": [
+    {
+      "speaker": "A",
+      "start": 0.5,
+      "end": 6.5890625,
+      "text": "切换到 manual mode，记录 Q 零四二，读数负一点七五米。",
+      "language": "mixed",
+      "numbers": [
+        "Q042",
+        "-1.75"
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 7.5890625,
+      "end": 12.61075,
+      "text": "Stage two 的 alarm code 是 K 零零九，复核正零点六。",
+      "language": "mixed",
+      "numbers": [
+        "2",
+        "K009",
+        "+0.6"
+      ]
+    },
+    {
+      "speaker": "A",
+      "start": 13.61075,
+      "end": 17.98225,
+      "text": "主屏显示 offline，等 status light 变绿再提交。",
+      "language": "mixed",
+      "numbers": []
+    }
+  ],
+  "duration": 18.98225,
+  "scope": "three single-speaker Mandarin/English intra-turn switches"
+}

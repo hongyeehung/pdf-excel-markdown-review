@@ -1,0 +1,103 @@
+{
+  "labels": "reviewed_source_structure",
+  "source": "https://github.com/github/docs/blob/c6c91df893f788ffb26ce05244a3d8b4b834d699/content/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax.md",
+  "scope": "core Markdown plus source-level preservation of templates; remote asset fetch unscored",
+  "licensed_by": "GitHub Docs contributors",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "front_matter": {
+    "lines": [
+      1,
+      16
+    ],
+    "title": "Basic writing and formatting syntax",
+    "versions": [
+      "fpt",
+      "ghes",
+      "ghec"
+    ]
+  },
+  "blocks": [
+    {
+      "kind": "code",
+      "lines": [
+        21,
+        25
+      ],
+      "contains_literal_headings": true
+    },
+    {
+      "kind": "image",
+      "lines": [
+        27,
+        27
+      ],
+      "target": "/assets/images/help/writing/headings-rendered.png"
+    },
+    {
+      "kind": "gfm_table",
+      "lines": [
+        37,
+        46
+      ],
+      "header_columns": 5,
+      "body_rows": 8
+    },
+    {
+      "kind": "alert",
+      "lines": [
+        62,
+        63
+      ],
+      "type": "NOTE"
+    },
+    {
+      "kind": "code",
+      "lines": [
+        77,
+        84
+      ],
+      "fence_length": 4,
+      "nested_literal_fence_length": 3
+    },
+    {
+      "kind": "template_token",
+      "lines": [
+        90,
+        90
+      ],
+      "expand": false
+    },
+    {
+      "kind": "code",
+      "lines": [
+        143,
+        168
+      ],
+      "contains_literal_headings": true
+    },
+    {
+      "kind": "code",
+      "lines": [
+        302,
+        306
+      ],
+      "contains_literal_list": true
+    },
+    {
+      "kind": "code",
+      "lines": [
+        409,
+        417
+      ],
+      "contains_literal_footnotes": true
+    },
+    {
+      "kind": "code",
+      "lines": [
+        459,
+        461
+      ],
+      "contains_literal_comment": true
+    }
+  ]
+}

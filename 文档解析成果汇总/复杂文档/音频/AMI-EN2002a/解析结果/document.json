@@ -1,0 +1,599 @@
+{
+  "schema_version": 1,
+  "source": "EN2002a-16s.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          30.0
+        ]
+      },
+      "text": "EN2002a-16s",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2",
+          "speech-3"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.0,
+          20.728
+        ],
+        "speaker": "S1"
+      },
+      "text": "around and everyone says what they've been doing. We've done anything. None of that. Well, I hope so. Yeah. OK, sounds like you've done something. OK, well, I've got a brazer now, which, whoops. All ready to go. Good to start.",
+      "data": {
+        "markdown": "**00:00.000–00:20.728 · S1**  \naround and everyone says what they&#x27;ve been doing. We&#x27;ve done anything. None of that. Well, I hope so. Yeah. OK, sounds like you&#x27;ve done something. OK, well, I&#x27;ve got a brazer now, which, whoops. All ready to go. Good to start.",
+        "language": "en",
+        "language_probability": 0.7746280431747437,
+        "words": [
+          {
+            "text": " around",
+            "time": [
+              0.0,
+              0.28
+            ],
+            "probability": 0.17280824482440948
+          },
+          {
+            "text": " and",
+            "time": [
+              0.28,
+              0.54
+            ],
+            "probability": 0.9410471320152283
+          },
+          {
+            "text": " everyone",
+            "time": [
+              0.54,
+              1.06
+            ],
+            "probability": 0.9724878072738647
+          },
+          {
+            "text": " says",
+            "time": [
+              1.06,
+              1.3
+            ],
+            "probability": 0.9286767244338989
+          },
+          {
+            "text": " what",
+            "time": [
+              1.3,
+              1.54
+            ],
+            "probability": 0.9610460996627808
+          },
+          {
+            "text": " they've",
+            "time": [
+              1.54,
+              2.22
+            ],
+            "probability": 0.8694106340408325
+          },
+          {
+            "text": " been",
+            "time": [
+              2.22,
+              2.62
+            ],
+            "probability": 0.8370935916900635
+          },
+          {
+            "text": " doing.",
+            "time": [
+              2.62,
+              2.9
+            ],
+            "probability": 0.9909384250640869
+          },
+          {
+            "text": " We've",
+            "time": [
+              3.08,
+              3.48
+            ],
+            "probability": 0.5876543670892715
+          },
+          {
+            "text": " done",
+            "time": [
+              3.48,
+              3.56
+            ],
+            "probability": 0.9640459418296814
+          },
+          {
+            "text": " anything.",
+            "time": [
+              3.56,
+              3.84
+            ],
+            "probability": 0.9830921292304993
+          },
+          {
+            "text": " None",
+            "time": [
+              5.48,
+              5.6
+            ],
+            "probability": 0.0001252203219337389
+          },
+          {
+            "text": " of",
+            "time": [
+              5.6,
+              5.76
+            ],
+            "probability": 0.9176702499389648
+          },
+          {
+            "text": " that.",
+            "time": [
+              5.76,
+              5.96
+            ],
+            "probability": 0.4046769440174103
+          },
+          {
+            "text": " Well,",
+            "time": [
+              7.94,
+              8.42
+            ],
+            "probability": 0.28764039278030396
+          },
+          {
+            "text": " I",
+            "time": [
+              8.5,
+              8.5
+            ],
+            "probability": 0.962340235710144
+          },
+          {
+            "text": " hope",
+            "time": [
+              8.5,
+              8.66
+            ],
+            "probability": 0.8839949369430542
+          },
+          {
+            "text": " so.",
+            "time": [
+              8.66,
+              8.94
+            ],
+            "probability": 0.9800335764884949
+          },
+          {
+            "text": " Yeah.",
+            "time": [
+              9.48,
+              9.96
+            ],
+            "probability": 0.41976359486579895
+          },
+          {
+            "text": " OK,",
+            "time": [
+              10.4,
+              10.64
+            ],
+            "probability": 0.6276796460151672
+          },
+          {
+            "text": " sounds",
+            "time": [
+              11.06,
+              11.24
+            ],
+            "probability": 0.8140213489532471
+          },
+          {
+            "text": " like",
+            "time": [
+              11.24,
+              11.44
+            ],
+            "probability": 0.999320387840271
+          },
+          {
+            "text": " you've",
+            "time": [
+              11.44,
+              11.56
+            ],
+            "probability": 0.9711839258670807
+          },
+          {
+            "text": " done",
+            "time": [
+              11.56,
+              11.72
+            ],
+            "probability": 0.9979959726333618
+          },
+          {
+            "text": " something.",
+            "time": [
+              11.72,
+              11.9
+            ],
+            "probability": 0.6484187245368958
+          },
+          {
+            "text": " OK,",
+            "time": [
+              12.78,
+              13.26
+            ],
+            "probability": 0.37401100993156433
+          },
+          {
+            "text": " well,",
+            "time": [
+              14.5,
+              14.72
+            ],
+            "probability": 0.9549328684806824
+          },
+          {
+            "text": " I've",
+            "time": [
+              14.8,
+              14.94
+            ],
+            "probability": 0.9980436861515045
+          },
+          {
+            "text": " got",
+            "time": [
+              14.94,
+              15.1
+            ],
+            "probability": 0.9963675737380981
+          },
+          {
+            "text": " a",
+            "time": [
+              15.1,
+              15.26
+            ],
+            "probability": 0.980512261390686
+          },
+          {
+            "text": " brazer",
+            "time": [
+              15.26,
+              15.64
+            ],
+            "probability": 0.6052979230880737
+          },
+          {
+            "text": " now,",
+            "time": [
+              15.64,
+              15.94
+            ],
+            "probability": 0.9905879497528076
+          },
+          {
+            "text": " which,",
+            "time": [
+              16.42,
+              16.6
+            ],
+            "probability": 0.9790793657302856
+          },
+          {
+            "text": " whoops.",
+            "time": [
+              17.06,
+              17.46
+            ],
+            "probability": 0.9286139011383057
+          },
+          {
+            "text": " All",
+            "time": [
+              17.98,
+              18.0
+            ],
+            "probability": 0.5861674547195435
+          },
+          {
+            "text": " ready",
+            "time": [
+              18.0,
+              18.18
+            ],
+            "probability": 0.35000917315483093
+          },
+          {
+            "text": " to",
+            "time": [
+              18.18,
+              18.3
+            ],
+            "probability": 0.8399614691734314
+          },
+          {
+            "text": " go.",
+            "time": [
+              18.3,
+              18.46
+            ],
+            "probability": 0.9979458451271057
+          },
+          {
+            "text": " Good",
+            "time": [
+              19.4,
+              19.64
+            ],
+            "probability": 0.7813948392868042
+          },
+          {
+            "text": " to",
+            "time": [
+              19.64,
+              19.76
+            ],
+            "probability": 0.7669847011566162
+          },
+          {
+            "text": " start.",
+            "time": [
+              19.76,
+              19.92
+            ],
+            "probability": 0.9424839019775391
+          }
+        ],
+        "raw_text": "around and everyone says what they've been doing. We've done anything. None of that. Well, I hope so. Yeah. OK, sounds like you've done something. OK, well, I've got a brazer now, which, whoops. All ready to go. Good to start.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          21.992,
+          23.288
+        ],
+        "speaker": "S6"
+      },
+      "text": "Oh, I dropped mine as well.",
+      "data": {
+        "markdown": "**00:21.992–00:23.288 · S6**  \nOh, I dropped mine as well.",
+        "language": "en",
+        "language_probability": 0.7913497686386108,
+        "words": [
+          {
+            "text": " Oh,",
+            "time": [
+              21.992,
+              22.232
+            ],
+            "probability": 0.38645482063293457
+          },
+          {
+            "text": " I",
+            "time": [
+              22.292,
+              22.332
+            ],
+            "probability": 0.8731688261032104
+          },
+          {
+            "text": " dropped",
+            "time": [
+              22.332,
+              22.492
+            ],
+            "probability": 0.9247092604637146
+          },
+          {
+            "text": " mine",
+            "time": [
+              22.492,
+              22.732
+            ],
+            "probability": 0.99491947889328
+          },
+          {
+            "text": " as",
+            "time": [
+              22.732,
+              22.872
+            ],
+            "probability": 0.9159342050552368
+          },
+          {
+            "text": " well.",
+            "time": [
+              22.872,
+              23.052
+            ],
+            "probability": 0.9867384433746338
+          }
+        ],
+        "raw_text": "Oh, I dropped mine as well.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          25.704,
+          29.208
+        ],
+        "speaker": "S6"
+      },
+      "text": "This wasn't a good start.",
+      "data": {
+        "markdown": "**00:25.704–00:29.208 · S6**  \nThis wasn&#x27;t a good start.",
+        "language": "en",
+        "language_probability": 0.9135767817497253,
+        "words": [
+          {
+            "text": " This",
+            "time": [
+              27.364,
+              27.884
+            ],
+            "probability": 0.15316268801689148
+          },
+          {
+            "text": " wasn't",
+            "time": [
+              27.884,
+              28.404
+            ],
+            "probability": 0.9620816707611084
+          },
+          {
+            "text": " a",
+            "time": [
+              28.404,
+              28.484
+            ],
+            "probability": 0.8744561672210693
+          },
+          {
+            "text": " good",
+            "time": [
+              28.484,
+              28.644000000000002
+            ],
+            "probability": 0.9981923699378967
+          },
+          {
+            "text": " start.",
+            "time": [
+              28.644000000000002,
+              28.884
+            ],
+            "probability": 0.9901691675186157
+          }
+        ],
+        "raw_text": "This wasn't a good start.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-3",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-2",
+      "type": "precedes",
+      "to": "speech-3",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 30.0,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "model": "/private/tmp/docparse-whisper-frozen",
+    "speakers": "sherpa_onnx_diarization",
+    "speaker_activity": [
+      {
+        "start": 0.03096874989569187,
+        "end": 10.054718971252441,
+        "speaker": "S1"
+      },
+      {
+        "start": 3.1022188663482666,
+        "end": 5.0259690284729,
+        "speaker": "S2"
+      },
+      {
+        "start": 5.0259690284729,
+        "end": 7.506594181060791,
+        "speaker": "S3"
+      },
+      {
+        "start": 10.392219543457031,
+        "end": 14.25659465789795,
+        "speaker": "S3"
+      },
+      {
+        "start": 13.91909408569336,
+        "end": 20.56784439086914,
+        "speaker": "S1"
+      },
+      {
+        "start": 22.069719314575195,
+        "end": 23.132844924926758,
+        "speaker": "S6"
+      },
+      {
+        "start": 26.94659423828125,
+        "end": 27.30097007751465,
+        "speaker": "S7"
+      },
+      {
+        "start": 27.72284507751465,
+        "end": 29.00534439086914,
+        "speaker": "S6"
+      }
+    ],
+    "profile": "bilingual"
+  }
+}

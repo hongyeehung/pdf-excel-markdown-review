@@ -1,0 +1,964 @@
+{
+  "candidate": "8340c60e658391ec",
+  "fingerprint": {
+    "code": {
+      "docparse/__main__.py": "822403d86dbd7306620c814a7cdc9a8516c05fc7896dd9e38801c6b41e4ed06f",
+      "docparse/audio.py": "0c0fe84b9af9449b87ae5c4a67ca4b171b1882bc95b7338471f99c04b20f7be1",
+      "docparse/final_layout.py": "9ffc7dae55c957e9c8a7492d99863468552ff8ec412a752d347899c66493120d",
+      "docparse/model.py": "df43edab29cc92632138e74f2ae65d0a1d2fea5af4677ddf5667067016772eea",
+      "docparse/native_text.py": "6c57551dc9752506848f957a48c691979baca2238be6cb198a2e15646923fc84",
+      "docparse/ocr.py": "54569aa41a8356e604957edededecfcd36f9bc0bca04ba10ab1c401797093c18",
+      "docparse/page_layout.py": "55ad44eb80809d16ddfee96cab7dabe8e86bb063e323d8a94345df027eafb90c",
+      "docparse/pdf.py": "dbaad98b83718bb64e42c7c0ac9085584baf0f51f01909e2a16062672ff2d707",
+      "docparse/scanned_graphics.py": "9b64b5f6db610d6086dfba43cb92c307c6b05dc128736fbd2854c9c7caaf1a31",
+      "docparse/scanned_tables.py": "8967025ddb63d9c8f21c70857301fede7bd99e434841faa5ed6ad711d4e1b656",
+      "docparse/scanned_text.py": "ce263e35c63807ac5ece01e520695dcbdfd578cdda95e8b22fed2af95aa9e3cf",
+      "docparse/speech_numbers.py": "7ec91339cc75bb00fc1441db0730bf568a6613c0c72c9941c7aa0e8be569e839",
+      "docparse/text_formats.py": "a285041de31f87083891595a59b36215247ee451b50ebc8d58cd27df5da94969",
+      "docparse/word.py": "b89cb531b47438590688d667e98f5e66460318fe0092b364b358dc0a94aefc7b",
+      "docparse/xlsx.py": "502bbb5e3b4c510c092288b62ee53d3adf7eabf7c145b72c813450b2f1a27f13",
+      "review/format_benchmark.py": "581b566ae02666da10d300c56daaef30469fdddef3e1b4c39f0e7724f15fe5d4",
+      "review/evaluate_formats.py": "fce7157e123976eea7bb099e4db037ed529e738d4bdad0bf0c5a25f39f3af5c7",
+      "review/audio_benchmark.py": "c23e7642c737e53201b82053ef376fefbb1dd030bbd5d26e0ceb90a87ca81d4f",
+      "review/audio_metrics.py": "6570abc4a4baea903fd590f4d457e03f8f100e006a86e1d48410240dfb1c12bd"
+    },
+    "manifest": "652f38775f19345ebbbfc02ba3d48dc6b7ab767acda53c767a0d32886351aaae",
+    "python": "3.12.16",
+    "packages": {
+      "faster-whisper": "1.2.1",
+      "ctranslate2": "4.9.4",
+      "av": "19.1.0",
+      "onnxruntime": "1.32.0",
+      "numpy": "2.5.5",
+      "tokenizers": "0.23.3",
+      "markdown-it-py": "4.0.0",
+      "mdit-py-plugins": "0.5.0",
+      "PyYAML": "6.0.5",
+      "opencc-python-reimplemented": "0.1.7",
+      "sherpa-onnx": "1.13.8",
+      "sherpa-onnx-core": "1.13.8"
+    },
+    "audio_workers": 4,
+    "model": {
+      "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+      "model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+      "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+    },
+    "diarization": {
+      "segmentation.onnx": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
+      "embedding.onnx": "6928c40c3b5c695352998c261cb6f2250c4e52a991e324c0f63c2e10fe7c31f8"
+    }
+  },
+  "results": [
+    {
+      "id": "AMI-EN2002a",
+      "source": "EN2002a-16s.wav",
+      "source_path": "holdout/AMI-EN2002a/EN2002a-16s.wav",
+      "gt_path": "holdout/AMI-EN2002a/expected.md",
+      "gt_scope": "timestamped multi-speaker reference, including overlapping speech",
+      "split": "holdout",
+      "format": "Audio",
+      "family": "AMI-EN2002",
+      "profiles": {
+        "baseline": {
+          "assessment": "holdout/AMI-EN2002a/baseline/assessment.json",
+          "markdown": "holdout/AMI-EN2002a/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.6527777777777778,
+              "num": 47,
+              "den": 72,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.6527777777777778,
+              "num": 47,
+              "den": 72,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.6321683461307854,
+              "num": 32.685,
+              "den": 51.703,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 13.205,
+              "unit": "%",
+              "detail": "GT 重叠 13.21 s，预测 0.00 s，命中 0.00 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 13.205,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 27
+        },
+        "bilingual": {
+          "assessment": "holdout/AMI-EN2002a/bilingual/assessment.json",
+          "markdown": "holdout/AMI-EN2002a/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.6527777777777778,
+              "num": 47,
+              "den": 72,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.6527777777777778,
+              "num": 47,
+              "den": 72,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.5328522522871013,
+              "num": 27.55006,
+              "den": 51.703,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.5284344688324656,
+              "num": 9.48375,
+              "den": 17.94688,
+              "unit": "%",
+              "detail": "GT 重叠 13.21 s，预测 4.74 s，命中 4.74 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.3590973116243847,
+              "num": 4.74188,
+              "den": 13.205,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 25
+        }
+      },
+      "provenance": {
+        "corpus": "AMI Meeting Corpus",
+        "recording": "EN2002a",
+        "audio": "https://huggingface.co/datasets/FluidInference/ami-corpus-mirror/blob/722d8891643e1e4dc62cfd0d198fa05a1646c3cc/sdm/EN2002a.Mix-Headset.wav",
+        "labels": "AMI public manual annotations v1.6.2 (NXT words and segments)",
+        "license": "CC BY 4.0",
+        "changes": "30-second excerpt and rebased timestamps",
+        "original_start": 16,
+        "original_end": 46
+      },
+      "gt_overlap": [
+        {
+          "start": 3.008,
+          "end": 5.4,
+          "speakers": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 5.4,
+          "end": 7.328,
+          "speakers": [
+            "A",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 7.328,
+          "end": 7.804,
+          "speakers": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 9.658,
+          "end": 10.208,
+          "speakers": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "start": 11.792,
+          "end": 11.879,
+          "speakers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "start": 11.879,
+          "end": 12.016,
+          "speakers": [
+            "A",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 12.016,
+          "end": 14.166,
+          "speakers": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 14.166,
+          "end": 14.281,
+          "speakers": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 14.281,
+          "end": 14.737,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 16.416,
+          "end": 16.484,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 16.484,
+          "end": 16.807,
+          "speakers": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 16.807,
+          "end": 16.871,
+          "speakers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "start": 18.048,
+          "end": 18.652,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 20.272,
+          "end": 20.73,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 24.912,
+          "end": 25.523,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "start": 25.523,
+          "end": 27.57,
+          "speakers": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "start": 27.57,
+          "end": 28.309,
+          "speakers": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AMI-TS3003a",
+      "source": "TS3003a-14s.wav",
+      "source_path": "holdout/AMI-TS3003a/TS3003a-14s.wav",
+      "gt_path": "holdout/AMI-TS3003a/expected.md",
+      "gt_scope": "timestamped multi-speaker reference, including overlapping speech",
+      "split": "holdout",
+      "format": "Audio",
+      "family": "AMI-TS3003",
+      "profiles": {
+        "baseline": {
+          "assessment": "holdout/AMI-TS3003a/baseline/assessment.json",
+          "markdown": "holdout/AMI-TS3003a/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.42,
+              "num": 21,
+              "den": 50,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.42,
+              "num": 21,
+              "den": 50,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.43567339560108465,
+              "num": 11.568,
+              "den": 26.552,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 3.677,
+              "unit": "%",
+              "detail": "GT 重叠 3.68 s，预测 0.00 s，命中 0.00 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 3.677,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 13
+        },
+        "bilingual": {
+          "assessment": "holdout/AMI-TS3003a/bilingual/assessment.json",
+          "markdown": "holdout/AMI-TS3003a/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.42,
+              "num": 21,
+              "den": 50,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.42,
+              "num": 21,
+              "den": 50,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.2977094004218138,
+              "num": 7.90478,
+              "den": 26.552,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.6017969288576774,
+              "num": 3.17756,
+              "den": 5.28012,
+              "unit": "%",
+              "detail": "GT 重叠 3.68 s，预测 1.60 s，命中 1.59 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.43208593962469405,
+              "num": 1.58878,
+              "den": 3.677,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 12
+        }
+      },
+      "provenance": {
+        "corpus": "AMI Meeting Corpus",
+        "recording": "TS3003a",
+        "audio": "https://huggingface.co/datasets/FluidInference/ami-corpus-mirror/blob/722d8891643e1e4dc62cfd0d198fa05a1646c3cc/sdm/TS3003a.Mix-Headset.wav",
+        "labels": "AMI public manual annotations v1.6.2 (NXT words and segments)",
+        "license": "CC BY 4.0",
+        "changes": "30-second excerpt and rebased timestamps",
+        "original_start": 14,
+        "original_end": 44
+      },
+      "gt_overlap": [
+        {
+          "start": 1.055,
+          "end": 1.344,
+          "speakers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "start": 1.344,
+          "end": 1.568,
+          "speakers": [
+            "A",
+            "B",
+            "D"
+          ]
+        },
+        {
+          "start": 1.568,
+          "end": 1.856,
+          "speakers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "start": 2.304,
+          "end": 2.736,
+          "speakers": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "start": 5.605,
+          "end": 6.197,
+          "speakers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "start": 26.527,
+          "end": 27.563,
+          "speakers": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "start": 28.944,
+          "end": 29.76,
+          "speakers": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AMI-ES2014d",
+      "source": "ES2014d-94s.wav",
+      "source_path": "holdout/AMI-ES2014d/ES2014d-94s.wav",
+      "gt_path": "holdout/AMI-ES2014d/expected.md",
+      "gt_scope": "timestamped multi-speaker reference, including overlapping speech",
+      "split": "holdout",
+      "format": "Audio",
+      "family": "AMI-ES2014",
+      "profiles": {
+        "baseline": {
+          "assessment": "holdout/AMI-ES2014d/baseline/assessment.json",
+          "markdown": "holdout/AMI-ES2014d/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.927536231884058,
+              "num": 64,
+              "den": 69,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.927536231884058,
+              "num": 64,
+              "den": 69,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.50382796373233,
+              "num": 19.282,
+              "den": 38.271,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 8.347,
+              "unit": "%",
+              "detail": "GT 重叠 8.35 s，预测 0.00 s，命中 0.00 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 8.347,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 23
+        },
+        "bilingual": {
+          "assessment": "holdout/AMI-ES2014d/bilingual/assessment.json",
+          "markdown": "holdout/AMI-ES2014d/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.8985507246376812,
+              "num": 62,
+              "den": 69,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.8985507246376812,
+              "num": 62,
+              "den": 69,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.2680954247341329,
+              "num": 10.26028,
+              "den": 38.271,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.5292601810453054,
+              "num": 6.0075,
+              "den": 11.35075,
+              "unit": "%",
+              "detail": "GT 重叠 8.35 s，预测 3.00 s，命中 3.00 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.3598598298789985,
+              "num": 3.00375,
+              "den": 8.347,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 22
+        }
+      },
+      "provenance": {
+        "corpus": "AMI Meeting Corpus",
+        "recording": "ES2014d",
+        "license": "CC BY 4.0",
+        "audio": "https://github.com/ASLP-lab/MS-Bench/blob/d014c77c407f39d0c362c051dc7a45228ff145dd/assets/audio/ES2014d.mp3",
+        "labels": "https://github.com/ASLP-lab/MS-Bench/blob/d014c77c407f39d0c362c051dc7a45228ff145dd/demo-data/representative_examples.json",
+        "changes": "decoded MP3, mono 16 kHz PCM, 30-second excerpt and rebased timestamps",
+        "original_start": 94,
+        "original_end": 124
+      },
+      "gt_overlap": [
+        {
+          "start": 5.872,
+          "end": 6.505,
+          "speakers": [
+            "spk_02",
+            "spk_03"
+          ]
+        },
+        {
+          "start": 9.904,
+          "end": 10.336,
+          "speakers": [
+            "spk_02",
+            "spk_04"
+          ]
+        },
+        {
+          "start": 13.986,
+          "end": 16.459,
+          "speakers": [
+            "spk_02",
+            "spk_04"
+          ]
+        },
+        {
+          "start": 23.04,
+          "end": 23.811,
+          "speakers": [
+            "spk_03",
+            "spk_04"
+          ]
+        },
+        {
+          "start": 24.164,
+          "end": 25.411,
+          "speakers": [
+            "spk_02",
+            "spk_04"
+          ]
+        },
+        {
+          "start": 26.552,
+          "end": 29.343,
+          "speakers": [
+            "spk_02",
+            "spk_03"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NOTSOFAR-MTG_32040",
+      "source": "MTG_32040-106s.wav",
+      "source_path": "holdout/NOTSOFAR-MTG_32040/MTG_32040-106s.wav",
+      "gt_path": "holdout/NOTSOFAR-MTG_32040/expected.md",
+      "gt_scope": "timestamped multi-speaker reference, including overlapping speech",
+      "split": "holdout",
+      "format": "Audio",
+      "family": "NOTSOFAR-MTG_32040",
+      "profiles": {
+        "baseline": {
+          "assessment": "holdout/NOTSOFAR-MTG_32040/baseline/assessment.json",
+          "markdown": "holdout/NOTSOFAR-MTG_32040/baseline/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.6160714285714286,
+              "num": 69,
+              "den": 112,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.6160714285714286,
+              "num": 69,
+              "den": 112,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.6782279608192342,
+              "num": 30.466,
+              "den": 44.92,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 12.1,
+              "unit": "%",
+              "detail": "GT 重叠 12.10 s，预测 0.00 s，命中 0.00 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.0,
+              "num": 0.0,
+              "den": 12.1,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 36
+        },
+        "bilingual": {
+          "assessment": "holdout/NOTSOFAR-MTG_32040/bilingual/assessment.json",
+          "markdown": "holdout/NOTSOFAR-MTG_32040/bilingual/document.final.md",
+          "metrics": [
+            {
+              "label": "英文 WER（原始）",
+              "value": 0.7946428571428571,
+              "num": 89,
+              "den": 112,
+              "unit": "%",
+              "detail": "按 GT 时间窗对齐，越低越好"
+            },
+            {
+              "label": "英文 WER（数字归一）",
+              "value": 0.7946428571428571,
+              "num": 89,
+              "den": 112,
+              "unit": "%",
+              "detail": "前后同样归一数字，越低越好"
+            },
+            {
+              "label": "说话人错误率 DER",
+              "value": 0.3098980409617097,
+              "num": 13.92062,
+              "den": 44.92,
+              "unit": "%",
+              "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+            },
+            {
+              "label": "重叠检测 F1",
+              "value": 0.7015364798969546,
+              "num": 13.49625,
+              "den": 19.23813,
+              "unit": "%",
+              "detail": "GT 重叠 12.10 s，预测 7.14 s，命中 6.75 s"
+            },
+            {
+              "label": "重叠召回",
+              "value": 0.557696694214876,
+              "num": 6.74813,
+              "den": 12.1,
+              "unit": "%",
+              "detail": "按双人或多人同时讲话的时长计"
+            }
+          ],
+          "differences": 23
+        }
+      },
+      "provenance": {
+        "corpus": "Microsoft NOTSOFAR-1",
+        "recording": "MTG_32040",
+        "license": "CC BY 4.0",
+        "audio": "https://huggingface.co/datasets/Trelis/tiron-eval-meetings/tree/500809d7e9ae643d3cc945f6c91e7ed0693456bd",
+        "labels": "NOTSOFAR-1 gt_transcription.json via the Trelis mirror",
+        "changes": "30-second excerpt and rebased timestamps, excluding annotator UNKNOWN intervals",
+        "original_start": 106,
+        "original_end": 136
+      },
+      "gt_overlap": [
+        {
+          "start": 0.49,
+          "end": 2.04,
+          "speakers": [
+            "Beth",
+            "Ron"
+          ]
+        },
+        {
+          "start": 2.04,
+          "end": 2.17,
+          "speakers": [
+            "Beth",
+            "Rachel",
+            "Ron"
+          ]
+        },
+        {
+          "start": 2.17,
+          "end": 2.43,
+          "speakers": [
+            "Beth",
+            "Linda",
+            "Rachel",
+            "Ron"
+          ]
+        },
+        {
+          "start": 2.43,
+          "end": 2.76,
+          "speakers": [
+            "Linda",
+            "Rachel",
+            "Ron"
+          ]
+        },
+        {
+          "start": 2.76,
+          "end": 3.11,
+          "speakers": [
+            "Linda",
+            "Ron"
+          ]
+        },
+        {
+          "start": 3.11,
+          "end": 3.96,
+          "speakers": [
+            "Linda",
+            "Rachel",
+            "Ron"
+          ]
+        },
+        {
+          "start": 3.96,
+          "end": 4.09,
+          "speakers": [
+            "Beth",
+            "Linda",
+            "Rachel",
+            "Ron"
+          ]
+        },
+        {
+          "start": 4.09,
+          "end": 4.5,
+          "speakers": [
+            "Beth",
+            "Linda",
+            "Rachel"
+          ]
+        },
+        {
+          "start": 4.5,
+          "end": 4.61,
+          "speakers": [
+            "Beth",
+            "Rachel"
+          ]
+        },
+        {
+          "start": 12.49,
+          "end": 13.67,
+          "speakers": [
+            "Rachel",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 14.26,
+          "end": 15.21,
+          "speakers": [
+            "Rachel",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 17.36,
+          "end": 17.86,
+          "speakers": [
+            "Linda",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 18.25,
+          "end": 18.67,
+          "speakers": [
+            "Linda",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 19.27,
+          "end": 19.53,
+          "speakers": [
+            "Linda",
+            "Rachel",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 19.53,
+          "end": 19.69,
+          "speakers": [
+            "Linda",
+            "Rachel"
+          ]
+        },
+        {
+          "start": 19.87,
+          "end": 20.04,
+          "speakers": [
+            "Beth",
+            "Rachel"
+          ]
+        },
+        {
+          "start": 20.04,
+          "end": 20.39,
+          "speakers": [
+            "Beth",
+            "Rachel",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 20.39,
+          "end": 20.49,
+          "speakers": [
+            "Beth",
+            "Linda",
+            "Rachel",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 20.49,
+          "end": 20.89,
+          "speakers": [
+            "Beth",
+            "Linda",
+            "Sarah"
+          ]
+        },
+        {
+          "start": 20.89,
+          "end": 22.65,
+          "speakers": [
+            "Beth",
+            "Linda"
+          ]
+        },
+        {
+          "start": 26.22,
+          "end": 27.1,
+          "speakers": [
+            "Beth",
+            "Rachel"
+          ]
+        },
+        {
+          "start": 27.35,
+          "end": 28.2,
+          "speakers": [
+            "Beth",
+            "Rachel"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "source": "TS3003a-14s.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          30.0
+        ]
+      },
+      "text": "TS3003a-14s",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2",
+          "speech-3",
+          "speech-4",
+          "speech-5"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.36,
+          0.984
+        ],
+        "speaker": "S1"
+      },
+      "text": "Good morning.",
+      "data": {
+        "markdown": "**00:00.360–00:00.984 · S1**  \nGood morning.",
+        "language": "en",
+        "language_probability": 0.9813202619552612,
+        "words": [
+          {
+            "text": " Good",
+            "time": [
+              0.36,
+              0.44
+            ],
+            "probability": 0.40887415409088135
+          },
+          {
+            "text": " morning.",
+            "time": [
+              0.44,
+              0.6599999999999999
+            ],
+            "probability": 0.9796544909477234
+          }
+        ],
+        "raw_text": "Good morning.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          1.576,
+          5.08
+        ],
+        "speaker": "S1"
+      },
+      "text": "and see you all find your places.",
+      "data": {
+        "markdown": "**00:01.576–00:05.080 · S1**  \nand see you all find your places.",
+        "language": "en",
+        "language_probability": 0.6607015132904053,
+        "words": [
+          {
+            "text": " and",
+            "time": [
+              2.216,
+              2.856
+            ],
+            "probability": 0.06514864414930344
+          },
+          {
+            "text": " see",
+            "time": [
+              2.856,
+              3.116
+            ],
+            "probability": 0.6707212924957275
+          },
+          {
+            "text": " you",
+            "time": [
+              3.116,
+              3.2960000000000003
+            ],
+            "probability": 0.9056534767150879
+          },
+          {
+            "text": " all",
+            "time": [
+              3.2960000000000003,
+              3.396
+            ],
+            "probability": 0.8165483474731445
+          },
+          {
+            "text": " find",
+            "time": [
+              3.396,
+              3.7960000000000003
+            ],
+            "probability": 0.7514271140098572
+          },
+          {
+            "text": " your",
+            "time": [
+              3.7960000000000003,
+              3.976
+            ],
+            "probability": 0.9777275323867798
+          },
+          {
+            "text": " places.",
+            "time": [
+              3.976,
+              4.656000000000001
+            ],
+            "probability": 0.9558433294296265
+          }
+        ],
+        "raw_text": "and see you all find your places.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          5.544,
+          7.768
+        ],
+        "speaker": "S1"
+      },
+      "text": "Everybody's sitting on the right place.",
+      "data": {
+        "markdown": "**00:05.544–00:07.768 · S1**  \nEverybody&#x27;s sitting on the right place.",
+        "language": "en",
+        "language_probability": 0.8666442632675171,
+        "words": [
+          {
+            "text": " Everybody's",
+            "time": [
+              5.544,
+              6.023999999999999
+            ],
+            "probability": 0.5084800273180008
+          },
+          {
+            "text": " sitting",
+            "time": [
+              6.023999999999999,
+              6.183999999999999
+            ],
+            "probability": 0.9965282082557678
+          },
+          {
+            "text": " on",
+            "time": [
+              6.183999999999999,
+              6.364
+            ],
+            "probability": 0.7669107913970947
+          },
+          {
+            "text": " the",
+            "time": [
+              6.364,
+              6.4239999999999995
+            ],
+            "probability": 0.9960430860519409
+          },
+          {
+            "text": " right",
+            "time": [
+              6.4239999999999995,
+              6.584
+            ],
+            "probability": 0.9995216131210327
+          },
+          {
+            "text": " place.",
+            "time": [
+              6.584,
+              6.943999999999999
+            ],
+            "probability": 0.9946421384811401
+          }
+        ],
+        "raw_text": "Everybody's sitting on the right place.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-4",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          9.416,
+          10.2
+        ],
+        "speaker": "S1"
+      },
+      "text": "I guess so.",
+      "data": {
+        "markdown": "**00:09.416–00:10.200 · S1**  \nI guess so.",
+        "language": "en",
+        "language_probability": 0.9553501605987549,
+        "words": [
+          {
+            "text": " I",
+            "time": [
+              9.416,
+              9.436
+            ],
+            "probability": 0.5780406594276428
+          },
+          {
+            "text": " guess",
+            "time": [
+              9.436,
+              9.636000000000001
+            ],
+            "probability": 0.979526162147522
+          },
+          {
+            "text": " so.",
+            "time": [
+              9.636000000000001,
+              9.936
+            ],
+            "probability": 0.9878594279289246
+          }
+        ],
+        "raw_text": "I guess so.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-5",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          22.152,
+          30.0
+        ],
+        "speaker": "S1"
+      },
+      "text": "First I'll introduce myself, I don't know if everybody knows me, so, I'm Barth, hello, hello, Barth.",
+      "data": {
+        "markdown": "**00:22.152–00:30.000 · S1**  \nFirst I&#x27;ll introduce myself, I don&#x27;t know if everybody knows me, so, I&#x27;m Barth, hello, hello, Barth.",
+        "language": "en",
+        "language_probability": 0.49439433217048645,
+        "words": [
+          {
+            "text": " First",
+            "time": [
+              22.152,
+              22.372
+            ],
+            "probability": 0.03723893687129021
+          },
+          {
+            "text": " I'll",
+            "time": [
+              22.372,
+              22.552
+            ],
+            "probability": 0.8043912053108215
+          },
+          {
+            "text": " introduce",
+            "time": [
+              22.552,
+              22.832
+            ],
+            "probability": 0.9948062300682068
+          },
+          {
+            "text": " myself,",
+            "time": [
+              22.832,
+              23.352
+            ],
+            "probability": 0.9944763779640198
+          },
+          {
+            "text": " I",
+            "time": [
+              23.972,
+              24.192
+            ],
+            "probability": 0.491840124130249
+          },
+          {
+            "text": " don't",
+            "time": [
+              24.192,
+              24.332
+            ],
+            "probability": 0.9864796996116638
+          },
+          {
+            "text": " know",
+            "time": [
+              24.332,
+              24.512
+            ],
+            "probability": 0.9882857799530029
+          },
+          {
+            "text": " if",
+            "time": [
+              24.512,
+              24.712
+            ],
+            "probability": 0.9620998501777649
+          },
+          {
+            "text": " everybody",
+            "time": [
+              24.712,
+              25.352
+            ],
+            "probability": 0.8759675621986389
+          },
+          {
+            "text": " knows",
+            "time": [
+              25.352,
+              25.572000000000003
+            ],
+            "probability": 0.9882282614707947
+          },
+          {
+            "text": " me,",
+            "time": [
+              25.572000000000003,
+              25.812
+            ],
+            "probability": 0.9958429932594299
+          },
+          {
+            "text": " so,",
+            "time": [
+              25.872,
+              26.032
+            ],
+            "probability": 0.8550832867622375
+          },
+          {
+            "text": " I'm",
+            "time": [
+              26.692,
+              26.872
+            ],
+            "probability": 0.6381193697452545
+          },
+          {
+            "text": " Barth,",
+            "time": [
+              26.872,
+              27.112000000000002
+            ],
+            "probability": 0.589284211397171
+          },
+          {
+            "text": " hello,",
+            "time": [
+              27.592000000000002,
+              27.832
+            ],
+            "probability": 0.9396462440490723
+          },
+          {
+            "text": " hello,",
+            "time": [
+              28.692,
+              28.912
+            ],
+            "probability": 0.7640203237533569
+          },
+          {
+            "text": " Barth.",
+            "time": [
+              29.272000000000002,
+              29.532
+            ],
+            "probability": 0.8061951398849487
+          }
+        ],
+        "raw_text": "First I'll introduce myself, I don't know if everybody knows me, so, I'm Barth, hello, hello, Barth.",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-3",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-4",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-5",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-2",
+      "type": "precedes",
+      "to": "speech-3",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-3",
+      "type": "precedes",
+      "to": "speech-4",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-4",
+      "type": "precedes",
+      "to": "speech-5",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 30.0,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "model": "/private/tmp/docparse-whisper-frozen",
+    "speakers": "sherpa_onnx_diarization",
+    "speaker_activity": [
+      {
+        "start": 0.03096874989569187,
+        "end": 8.097219467163086,
+        "speaker": "S1"
+      },
+      {
+        "start": 1.3640937805175781,
+        "end": 1.870343804359436,
+        "speaker": "S2"
+      },
+      {
+        "start": 9.362844467163086,
+        "end": 10.780344009399414,
+        "speaker": "S1"
+      },
+      {
+        "start": 12.282218933105469,
+        "end": 13.092219352722168,
+        "speaker": "S2"
+      },
+      {
+        "start": 18.61034393310547,
+        "end": 19.200969696044922,
+        "speaker": "S1"
+      },
+      {
+        "start": 22.069719314575195,
+        "end": 29.37659454345703,
+        "speaker": "S1"
+      },
+      {
+        "start": 26.72722053527832,
+        "end": 27.41909408569336,
+        "speaker": "S3"
+      },
+      {
+        "start": 28.971595764160156,
+        "end": 29.967220306396484,
+        "speaker": "S3"
+      }
+    ],
+    "profile": "bilingual"
+  }
+}

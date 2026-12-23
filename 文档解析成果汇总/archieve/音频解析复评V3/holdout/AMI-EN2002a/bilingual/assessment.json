@@ -1,0 +1,849 @@
+{
+  "metrics": [
+    {
+      "label": "英文 WER（原始）",
+      "value": 0.6527777777777778,
+      "num": 47,
+      "den": 72,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "英文 WER（数字归一）",
+      "value": 0.6527777777777778,
+      "num": 47,
+      "den": 72,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "说话人错误率 DER",
+      "value": 0.5328522522871013,
+      "num": 27.55006,
+      "den": 51.703,
+      "unit": "%",
+      "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+    },
+    {
+      "label": "重叠检测 F1",
+      "value": 0.5284344688324656,
+      "num": 9.48375,
+      "den": 17.94688,
+      "unit": "%",
+      "detail": "GT 重叠 13.21 s，预测 4.74 s，命中 4.74 s"
+    },
+    {
+      "label": "重叠召回",
+      "value": 0.3590973116243847,
+      "num": 4.74188,
+      "den": 13.205,
+      "unit": "%",
+      "detail": "按双人或多人同时讲话的时长计"
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · C",
+      "expected": "and everyone says what they d what they've been doing , how far they've got . Well I hope so .",
+      "actual": "around and everyone says what they've been doing. We've done anything. None of that. Well, hope so.",
+      "loc": {
+        "time": [
+          0,
+          9.264
+        ],
+        "speaker": "C"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "around and everyone says what they've been doing. We've done anything. None of that. Well, hope so.",
+      "normalized_expected": "and everyone says what they d what they've been doing , how far they've got . Well I hope so ."
+    },
+    {
+      "title": "转写 · D",
+      "expected": "Has anybody done anything ?",
+      "actual": null,
+      "loc": {
+        "time": [
+          3.008,
+          7.804
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Has anybody done anything ?"
+    },
+    {
+      "title": "转写 · A",
+      "expected": "Not a lot . No .",
+      "actual": null,
+      "loc": {
+        "time": [
+          5.4,
+          7.328
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Not a lot . No ."
+    },
+    {
+      "title": "转写 · A",
+      "expected": "Hmm . Okay . Sounds like you've done some stuff . So",
+      "actual": "Yeah. OK, sounds like you've done something. OK,",
+      "loc": {
+        "time": [
+          9.344,
+          14.166
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "Yeah. OK, sounds like you've done something. OK,",
+      "normalized_expected": "Hmm . Okay . Sounds like you've done some stuff . So"
+    },
+    {
+      "title": "转写 · B",
+      "expected": "Yeah .",
+      "actual": null,
+      "loc": {
+        "time": [
+          9.658,
+          10.208
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah ."
+    },
+    {
+      "title": "转写 · D",
+      "expected": "You better start .",
+      "actual": null,
+      "loc": {
+        "time": [
+          11.792,
+          14.281
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "You better start ."
+    },
+    {
+      "title": "转写 · C",
+      "expected": "Okay . Well I've got a browser now , which Whoops . Already gone .",
+      "actual": "well, I've got a brazer now, which, whoops. All ready to go.",
+      "loc": {
+        "time": [
+          11.879,
+          18.652
+        ],
+        "speaker": "C"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "well, I've got a brazer now, which, whoops. All ready to go.",
+      "normalized_expected": "Okay . Well I've got a browser now , which Whoops . Already gone ."
+    },
+    {
+      "title": "转写 · B",
+      "expected": "Uh",
+      "actual": null,
+      "loc": {
+        "time": [
+          12.016,
+          14.737
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Uh"
+    },
+    {
+      "title": "转写 · B",
+      "expected": "Yeah .",
+      "actual": null,
+      "loc": {
+        "time": [
+          16.416,
+          16.807
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah ."
+    },
+    {
+      "title": "转写 · A",
+      "expected": "'Kay .",
+      "actual": null,
+      "loc": {
+        "time": [
+          16.484,
+          16.871
+        ],
+        "speaker": "A"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "'Kay ."
+    },
+    {
+      "title": "转写 · B",
+      "expected": "Good start . Oh , I don't mind as well . This wasn't a good start .",
+      "actual": "Good to start. Oh, I dropped mine as well. This wasn't a good start.",
+      "loc": {
+        "time": [
+          18.048,
+          29.728
+        ],
+        "speaker": "B"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "Good to start. Oh, I dropped mine as well. This wasn't a good start.",
+      "normalized_expected": "Good start . Oh , I don't mind as well . This wasn't a good start ."
+    },
+    {
+      "title": "转写 · C",
+      "expected": "Mm-hmm .",
+      "actual": null,
+      "loc": {
+        "time": [
+          20.272,
+          20.73
+        ],
+        "speaker": "C"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Mm-hmm ."
+    },
+    {
+      "title": "转写 · C",
+      "expected": "Yeah .",
+      "actual": null,
+      "loc": {
+        "time": [
+          24.912,
+          28.309
+        ],
+        "speaker": "C"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah ."
+    },
+    {
+      "title": "转写 · D",
+      "expected": "Good at this .",
+      "actual": null,
+      "loc": {
+        "time": [
+          25.523,
+          27.57
+        ],
+        "speaker": "D"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Good at this ."
+    },
+    {
+      "title": "区间外转写",
+      "expected": null,
+      "actual": " I",
+      "loc": {
+        "time": [
+          8.5,
+          8.5
+        ],
+        "speaker": "S1"
+      },
+      "kind": "多出转写",
+      "node": "speech-1"
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.48 s",
+      "actual": "覆盖 0.18 s",
+      "loc": {
+        "time": [
+          7.328,
+          7.804
+        ],
+        "speaker": "C/D"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.55 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          9.658,
+          10.208
+        ],
+        "speaker": "A/B"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "4 人 · 2.15 s",
+      "actual": "覆盖 0.25 s",
+      "loc": {
+        "time": [
+          12.016,
+          14.166
+        ],
+        "speaker": "A/B/C/D"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.46 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          14.281,
+          14.737
+        ],
+        "speaker": "B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "3 人 · 0.32 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          16.484,
+          16.807
+        ],
+        "speaker": "A/B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.60 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          18.048,
+          18.652
+        ],
+        "speaker": "B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.46 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          20.272,
+          20.73
+        ],
+        "speaker": "B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.61 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          24.912,
+          25.523
+        ],
+        "speaker": "B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "3 人 · 2.05 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          25.523,
+          27.57
+        ],
+        "speaker": "B/C/D"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.74 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          27.57,
+          28.309
+        ],
+        "speaker": "B/C"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    }
+  ],
+  "regions": [
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          0.0,
+          20.728
+        ],
+        "speaker": "S1"
+      },
+      "text": "around and everyone says what they've been doing. We've done anything. None of that. Well, I hope so. Yeah. OK, sounds like you've done something. OK, well, I've got a brazer now, which, whoops. All ready to go. Good to start."
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          21.992,
+          23.288
+        ],
+        "speaker": "S6"
+      },
+      "text": "Oh, I dropped mine as well."
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          25.704,
+          29.208
+        ],
+        "speaker": "S6"
+      },
+      "text": "This wasn't a good start."
+    },
+    {
+      "id": "activity-1",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.03096874989569187,
+          10.054718971252441
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-2",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          3.1022188663482666,
+          5.0259690284729
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-3",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          5.0259690284729,
+          7.506594181060791
+        ],
+        "speaker": "S3"
+      },
+      "text": "S3 活动区间"
+    },
+    {
+      "id": "activity-4",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          10.392219543457031,
+          14.25659465789795
+        ],
+        "speaker": "S3"
+      },
+      "text": "S3 活动区间"
+    },
+    {
+      "id": "activity-5",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          13.91909408569336,
+          20.56784439086914
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-6",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          22.069719314575195,
+          23.132844924926758
+        ],
+        "speaker": "S6"
+      },
+      "text": "S6 活动区间"
+    },
+    {
+      "id": "activity-7",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          26.94659423828125,
+          27.30097007751465
+        ],
+        "speaker": "S7"
+      },
+      "text": "S7 活动区间"
+    },
+    {
+      "id": "activity-8",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          27.72284507751465,
+          29.00534439086914
+        ],
+        "speaker": "S6"
+      },
+      "text": "S6 活动区间"
+    }
+  ],
+  "source_view": {
+    "reference_segments": [
+      {
+        "loc": {
+          "time": [
+            0,
+            9.264
+          ],
+          "speaker": "C"
+        },
+        "text": "and everyone says what they d what they've been doing , how far they've got . Well I hope so ."
+      },
+      {
+        "loc": {
+          "time": [
+            3.008,
+            7.804
+          ],
+          "speaker": "D"
+        },
+        "text": "Has anybody done anything ?"
+      },
+      {
+        "loc": {
+          "time": [
+            5.4,
+            7.328
+          ],
+          "speaker": "A"
+        },
+        "text": "Not a lot . No ."
+      },
+      {
+        "loc": {
+          "time": [
+            9.344,
+            14.166
+          ],
+          "speaker": "A"
+        },
+        "text": "Hmm . Okay . Sounds like you've done some stuff . So"
+      },
+      {
+        "loc": {
+          "time": [
+            9.658,
+            10.208
+          ],
+          "speaker": "B"
+        },
+        "text": "Yeah ."
+      },
+      {
+        "loc": {
+          "time": [
+            11.792,
+            14.281
+          ],
+          "speaker": "D"
+        },
+        "text": "You better start ."
+      },
+      {
+        "loc": {
+          "time": [
+            11.879,
+            18.652
+          ],
+          "speaker": "C"
+        },
+        "text": "Okay . Well I've got a browser now , which Whoops . Already gone ."
+      },
+      {
+        "loc": {
+          "time": [
+            12.016,
+            14.737
+          ],
+          "speaker": "B"
+        },
+        "text": "Uh"
+      },
+      {
+        "loc": {
+          "time": [
+            16.416,
+            16.807
+          ],
+          "speaker": "B"
+        },
+        "text": "Yeah ."
+      },
+      {
+        "loc": {
+          "time": [
+            16.484,
+            16.871
+          ],
+          "speaker": "A"
+        },
+        "text": "'Kay ."
+      },
+      {
+        "loc": {
+          "time": [
+            18.048,
+            29.728
+          ],
+          "speaker": "B"
+        },
+        "text": "Good start . Oh , I don't mind as well . This wasn't a good start ."
+      },
+      {
+        "loc": {
+          "time": [
+            20.272,
+            20.73
+          ],
+          "speaker": "C"
+        },
+        "text": "Mm-hmm ."
+      },
+      {
+        "loc": {
+          "time": [
+            24.912,
+            28.309
+          ],
+          "speaker": "C"
+        },
+        "text": "Yeah ."
+      },
+      {
+        "loc": {
+          "time": [
+            25.523,
+            27.57
+          ],
+          "speaker": "D"
+        },
+        "text": "Good at this ."
+      }
+    ],
+    "overlap": [
+      {
+        "start": 3.008,
+        "end": 5.4,
+        "speakers": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 5.4,
+        "end": 7.328,
+        "speakers": [
+          "A",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 7.328,
+        "end": 7.804,
+        "speakers": [
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 9.658,
+        "end": 10.208,
+        "speakers": [
+          "A",
+          "B"
+        ]
+      },
+      {
+        "start": 11.792,
+        "end": 11.879,
+        "speakers": [
+          "A",
+          "D"
+        ]
+      },
+      {
+        "start": 11.879,
+        "end": 12.016,
+        "speakers": [
+          "A",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 12.016,
+        "end": 14.166,
+        "speakers": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 14.166,
+        "end": 14.281,
+        "speakers": [
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 14.281,
+        "end": 14.737,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 16.416,
+        "end": 16.484,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 16.484,
+        "end": 16.807,
+        "speakers": [
+          "A",
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 16.807,
+        "end": 16.871,
+        "speakers": [
+          "A",
+          "C"
+        ]
+      },
+      {
+        "start": 18.048,
+        "end": 18.652,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 20.272,
+        "end": 20.73,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 24.912,
+        "end": 25.523,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      },
+      {
+        "start": 25.523,
+        "end": 27.57,
+        "speakers": [
+          "B",
+          "C",
+          "D"
+        ]
+      },
+      {
+        "start": 27.57,
+        "end": 28.309,
+        "speakers": [
+          "B",
+          "C"
+        ]
+      }
+    ]
+  },
+  "seconds": 21.447,
+  "warnings": []
+}

@@ -1,0 +1,913 @@
+{
+  "metrics": [
+    {
+      "label": "英文 WER（原始）",
+      "value": 0.7946428571428571,
+      "num": 89,
+      "den": 112,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "英文 WER（数字归一）",
+      "value": 0.7946428571428571,
+      "num": 89,
+      "den": 112,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "说话人错误率 DER",
+      "value": 0.3098980409617097,
+      "num": 13.92062,
+      "den": 44.92,
+      "unit": "%",
+      "detail": "按说话人秒数计，包含重叠；基线按单一匿名说话人计；越低越好"
+    },
+    {
+      "label": "重叠检测 F1",
+      "value": 0.7015364798969546,
+      "num": 13.49625,
+      "den": 19.23813,
+      "unit": "%",
+      "detail": "GT 重叠 12.10 s，预测 7.14 s，命中 6.75 s"
+    },
+    {
+      "label": "重叠召回",
+      "value": 0.557696694214876,
+      "num": 6.74813,
+      "den": 12.1,
+      "unit": "%",
+      "detail": "按双人或多人同时讲话的时长计"
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · Beth",
+      "expected": "You can dumb it down for homes.",
+      "actual": null,
+      "loc": {
+        "time": [
+          0.49,
+          2.43
+        ],
+        "speaker": "Beth"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "You can dumb it down for homes."
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "But then  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          2.04,
+          2.76
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "But then  "
+    },
+    {
+      "title": "转写 · Linda",
+      "expected": "That's   That's a better laboratory yeah yeah.",
+      "actual": null,
+      "loc": {
+        "time": [
+          2.17,
+          4.5
+        ],
+        "speaker": "Linda"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "That's   That's a better laboratory yeah yeah."
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "But then as far as uh   as uh success in selling them  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          3.11,
+          7.35
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "But then as far as uh   as uh success in selling them  "
+    },
+    {
+      "title": "转写 · Beth",
+      "expected": "Yeah.",
+      "actual": null,
+      "loc": {
+        "time": [
+          3.96,
+          4.61
+        ],
+        "speaker": "Beth"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah."
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "  I think you will have more  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          7.52,
+          8.83
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "  I think you will have more  "
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "  uh private kitchen and   and uh  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          8.96,
+          11.33
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "  uh private kitchen and   and uh  "
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "  <FILL/> than restaurants opening individual. So I think it's  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          11.49,
+          15.21
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "  <FILL/> than restaurants opening individual. So I think it's  "
+    },
+    {
+      "title": "转写 · Sarah",
+      "expected": "Individuals.",
+      "actual": null,
+      "loc": {
+        "time": [
+          12.49,
+          13.67
+        ],
+        "speaker": "Sarah"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Individuals."
+    },
+    {
+      "title": "转写 · Sarah",
+      "expected": "I think but restaurants may have a higher budget per what they're trying to buy  ",
+      "actual": "优优优优优、优优优 what they're trying to buy.",
+      "loc": {
+        "time": [
+          14.26,
+          19.53
+        ],
+        "speaker": "Sarah"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "优优优优优、优优优 what they're trying to buy.",
+      "normalized_expected": "I think but restaurants may have a higher budget per what they're trying to buy  "
+    },
+    {
+      "title": "转写 · Linda",
+      "expected": "Yeah.",
+      "actual": null,
+      "loc": {
+        "time": [
+          17.36,
+          17.86
+        ],
+        "speaker": "Linda"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah."
+    },
+    {
+      "title": "转写 · Linda",
+      "expected": "Yeah.",
+      "actual": null,
+      "loc": {
+        "time": [
+          18.25,
+          18.67
+        ],
+        "speaker": "Linda"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah."
+    },
+    {
+      "title": "转写 · Linda",
+      "expected": "Yeah.",
+      "actual": null,
+      "loc": {
+        "time": [
+          19.27,
+          19.69
+        ],
+        "speaker": "Linda"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Yeah."
+    },
+    {
+      "title": "转写 · Beth",
+      "expected": "Yeah but as the product manager I would still like to   to   to keep our focus on homes  ",
+      "actual": "or even big industrial kitchen. To keep our focus on Oats.",
+      "loc": {
+        "time": [
+          19.87,
+          25.51
+        ],
+        "speaker": "Beth"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "or even big industrial kitchen. To keep our focus on Oats.",
+      "normalized_expected": "Yeah but as the product manager I would still like to   to   to keep our focus on homes  "
+    },
+    {
+      "title": "转写 · Sarah",
+      "expected": "  um  ",
+      "actual": null,
+      "loc": {
+        "time": [
+          20.04,
+          20.89
+        ],
+        "speaker": "Sarah"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "  um  "
+    },
+    {
+      "title": "转写 · Linda",
+      "expected": "  or   or even big industrial kitchens.",
+      "actual": null,
+      "loc": {
+        "time": [
+          20.39,
+          22.65
+        ],
+        "speaker": "Linda"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "  or   or even big industrial kitchens."
+    },
+    {
+      "title": "转写 · Beth",
+      "expected": "  'cause I mean that's how this all developed. <FILL/> Restaurants don't have the same uh  ",
+      "actual": "because I mean that's how this all developed. Restaurants don't have the same...",
+      "loc": {
+        "time": [
+          25.61,
+          29.67
+        ],
+        "speaker": "Beth"
+      },
+      "kind": "转写差异",
+      "node": "speech-2",
+      "raw_actual": "because I mean that's how this all developed. Restaurants don't have the same...",
+      "normalized_expected": "  'cause I mean that's how this all developed. <FILL/> Restaurants don't have the same uh  "
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "Absolutely.",
+      "actual": null,
+      "loc": {
+        "time": [
+          26.22,
+          27.1
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Absolutely."
+    },
+    {
+      "title": "转写 · Rachel",
+      "expected": "Absolutely.",
+      "actual": null,
+      "loc": {
+        "time": [
+          27.35,
+          28.2
+        ],
+        "speaker": "Rachel"
+      },
+      "kind": "转写差异",
+      "node": null,
+      "raw_actual": "",
+      "normalized_expected": "Absolutely."
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.95 s",
+      "actual": "覆盖 0.41 s",
+      "loc": {
+        "time": [
+          14.26,
+          15.21
+        ],
+        "speaker": "Rachel/Sarah"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 1.76 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          20.89,
+          22.65
+        ],
+        "speaker": "Beth/Linda"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.88 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          26.22,
+          27.1
+        ],
+        "speaker": "Beth/Rachel"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    },
+    {
+      "title": "重叠发言",
+      "expected": "2 人 · 0.85 s",
+      "actual": "覆盖 0.00 s",
+      "loc": {
+        "time": [
+          27.35,
+          28.2
+        ],
+        "speaker": "Beth/Rachel"
+      },
+      "kind": "重叠漏检",
+      "node": null
+    }
+  ],
+  "regions": [
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          0.0,
+          25.464
+        ],
+        "speaker": "S2"
+      },
+      "text": "优优优优优、优优优 what they're trying to buy. Yeah, or even big industrial kitchen. To keep our focus on Oats."
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "loc": {
+        "time": [
+          25.544,
+          30.0
+        ],
+        "speaker": "S9"
+      },
+      "text": "because I mean that's how this all developed. Restaurants don't have the same..."
+    },
+    {
+      "id": "activity-1",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.03096874989569187,
+          4.485969066619873
+        ],
+        "speaker": "S1"
+      },
+      "text": "S1 活动区间"
+    },
+    {
+      "id": "activity-2",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          0.824093759059906,
+          11.320343971252441
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-3",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          12.062844276428223,
+          14.982219696044922
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-4",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          12.535344123840332,
+          13.514094352722168
+        ],
+        "speaker": "S4"
+      },
+      "text": "S4 活动区间"
+    },
+    {
+      "id": "activity-5",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          14.577219009399414,
+          20.753469467163086
+        ],
+        "speaker": "S4"
+      },
+      "text": "S4 活动区间"
+    },
+    {
+      "id": "activity-6",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          17.429094314575195,
+          18.644094467163086
+        ],
+        "speaker": "S2"
+      },
+      "text": "S2 活动区间"
+    },
+    {
+      "id": "activity-7",
+      "kind": "speaker_activity",
+      "loc": {
+        "time": [
+          19.87596893310547,
+          29.511594772338867
+        ],
+        "speaker": "S9"
+      },
+      "text": "S9 活动区间"
+    }
+  ],
+  "source_view": {
+    "reference_segments": [
+      {
+        "loc": {
+          "time": [
+            0.49,
+            2.43
+          ],
+          "speaker": "Beth"
+        },
+        "text": "You can dumb it down for homes."
+      },
+      {
+        "loc": {
+          "time": [
+            2.04,
+            2.76
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "But then  "
+      },
+      {
+        "loc": {
+          "time": [
+            2.17,
+            4.5
+          ],
+          "speaker": "Linda"
+        },
+        "text": "That's   That's a better laboratory yeah yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            3.11,
+            7.35
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "But then as far as uh   as uh success in selling them  "
+      },
+      {
+        "loc": {
+          "time": [
+            3.96,
+            4.61
+          ],
+          "speaker": "Beth"
+        },
+        "text": "Yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            7.52,
+            8.83
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "  I think you will have more  "
+      },
+      {
+        "loc": {
+          "time": [
+            8.96,
+            11.33
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "  uh private kitchen and   and uh  "
+      },
+      {
+        "loc": {
+          "time": [
+            11.49,
+            15.21
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "  <FILL/> than restaurants opening individual. So I think it's  "
+      },
+      {
+        "loc": {
+          "time": [
+            12.49,
+            13.67
+          ],
+          "speaker": "Sarah"
+        },
+        "text": "Individuals."
+      },
+      {
+        "loc": {
+          "time": [
+            14.26,
+            19.53
+          ],
+          "speaker": "Sarah"
+        },
+        "text": "I think but restaurants may have a higher budget per what they're trying to buy  "
+      },
+      {
+        "loc": {
+          "time": [
+            17.36,
+            17.86
+          ],
+          "speaker": "Linda"
+        },
+        "text": "Yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            18.25,
+            18.67
+          ],
+          "speaker": "Linda"
+        },
+        "text": "Yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            19.27,
+            19.69
+          ],
+          "speaker": "Linda"
+        },
+        "text": "Yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            19.27,
+            20.49
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "Yeah."
+      },
+      {
+        "loc": {
+          "time": [
+            19.87,
+            25.51
+          ],
+          "speaker": "Beth"
+        },
+        "text": "Yeah but as the product manager I would still like to   to   to keep our focus on homes  "
+      },
+      {
+        "loc": {
+          "time": [
+            20.04,
+            20.89
+          ],
+          "speaker": "Sarah"
+        },
+        "text": "  um  "
+      },
+      {
+        "loc": {
+          "time": [
+            20.39,
+            22.65
+          ],
+          "speaker": "Linda"
+        },
+        "text": "  or   or even big industrial kitchens."
+      },
+      {
+        "loc": {
+          "time": [
+            25.61,
+            29.67
+          ],
+          "speaker": "Beth"
+        },
+        "text": "  'cause I mean that's how this all developed. <FILL/> Restaurants don't have the same uh  "
+      },
+      {
+        "loc": {
+          "time": [
+            26.22,
+            27.1
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "Absolutely."
+      },
+      {
+        "loc": {
+          "time": [
+            27.35,
+            28.2
+          ],
+          "speaker": "Rachel"
+        },
+        "text": "Absolutely."
+      }
+    ],
+    "overlap": [
+      {
+        "start": 0.49,
+        "end": 2.04,
+        "speakers": [
+          "Beth",
+          "Ron"
+        ]
+      },
+      {
+        "start": 2.04,
+        "end": 2.17,
+        "speakers": [
+          "Beth",
+          "Rachel",
+          "Ron"
+        ]
+      },
+      {
+        "start": 2.17,
+        "end": 2.43,
+        "speakers": [
+          "Beth",
+          "Linda",
+          "Rachel",
+          "Ron"
+        ]
+      },
+      {
+        "start": 2.43,
+        "end": 2.76,
+        "speakers": [
+          "Linda",
+          "Rachel",
+          "Ron"
+        ]
+      },
+      {
+        "start": 2.76,
+        "end": 3.11,
+        "speakers": [
+          "Linda",
+          "Ron"
+        ]
+      },
+      {
+        "start": 3.11,
+        "end": 3.96,
+        "speakers": [
+          "Linda",
+          "Rachel",
+          "Ron"
+        ]
+      },
+      {
+        "start": 3.96,
+        "end": 4.09,
+        "speakers": [
+          "Beth",
+          "Linda",
+          "Rachel",
+          "Ron"
+        ]
+      },
+      {
+        "start": 4.09,
+        "end": 4.5,
+        "speakers": [
+          "Beth",
+          "Linda",
+          "Rachel"
+        ]
+      },
+      {
+        "start": 4.5,
+        "end": 4.61,
+        "speakers": [
+          "Beth",
+          "Rachel"
+        ]
+      },
+      {
+        "start": 12.49,
+        "end": 13.67,
+        "speakers": [
+          "Rachel",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 14.26,
+        "end": 15.21,
+        "speakers": [
+          "Rachel",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 17.36,
+        "end": 17.86,
+        "speakers": [
+          "Linda",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 18.25,
+        "end": 18.67,
+        "speakers": [
+          "Linda",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 19.27,
+        "end": 19.53,
+        "speakers": [
+          "Linda",
+          "Rachel",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 19.53,
+        "end": 19.69,
+        "speakers": [
+          "Linda",
+          "Rachel"
+        ]
+      },
+      {
+        "start": 19.87,
+        "end": 20.04,
+        "speakers": [
+          "Beth",
+          "Rachel"
+        ]
+      },
+      {
+        "start": 20.04,
+        "end": 20.39,
+        "speakers": [
+          "Beth",
+          "Rachel",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 20.39,
+        "end": 20.49,
+        "speakers": [
+          "Beth",
+          "Linda",
+          "Rachel",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 20.49,
+        "end": 20.89,
+        "speakers": [
+          "Beth",
+          "Linda",
+          "Sarah"
+        ]
+      },
+      {
+        "start": 20.89,
+        "end": 22.65,
+        "speakers": [
+          "Beth",
+          "Linda"
+        ]
+      },
+      {
+        "start": 26.22,
+        "end": 27.1,
+        "speakers": [
+          "Beth",
+          "Rachel"
+        ]
+      },
+      {
+        "start": 27.35,
+        "end": 28.2,
+        "speakers": [
+          "Beth",
+          "Rachel"
+        ]
+      }
+    ]
+  },
+  "seconds": 41.901,
+  "warnings": []
+}

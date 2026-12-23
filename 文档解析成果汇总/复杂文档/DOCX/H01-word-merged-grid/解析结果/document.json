@@ -1,0 +1,1646 @@
+{
+  "schema_version": 1,
+  "source": "tbl-cell-access.docx",
+  "sections": [
+    "word"
+  ],
+  "nodes": [
+    {
+      "id": "word",
+      "kind": "document",
+      "source": {
+        "part": "word/document.xml"
+      },
+      "text": "tbl-cell-access.docx",
+      "data": {
+        "reading_order": [
+          "table-1",
+          "table-2",
+          "table-3",
+          "table-4"
+        ]
+      }
+    },
+    {
+      "id": "table-1",
+      "kind": "table",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1
+      },
+      "text": "",
+      "data": {
+        "cells": [
+          "table-1-r1c1",
+          "table-1-r1c2",
+          "table-1-r1c3",
+          "table-1-r2c1",
+          "table-1-r2c2",
+          "table-1-r2c3",
+          "table-1-r3c1",
+          "table-1-r3c2",
+          "table-1-r3c3"
+        ],
+        "shape": [
+          3,
+          3
+        ],
+        "header_rows": 0
+      }
+    },
+    {
+      "id": "table-1-r1c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p1",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 1,
+        "table": 1,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "markdown": "1",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r1c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 2,
+        "table": 1,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "markdown": "2",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r1c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 3,
+        "table": 1,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "markdown": "3",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r2c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p4",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 4,
+        "table": 1,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "markdown": "4",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r2c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 2,
+        "column": 2
+      },
+      "text": "5",
+      "data": {
+        "row": 1,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p5",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 5,
+        "table": 1,
+        "row": 2,
+        "column": 2
+      },
+      "text": "5",
+      "data": {
+        "markdown": "5",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r2c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "row": 1,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p6",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 6,
+        "table": 1,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "markdown": "6",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r3c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p7",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 7,
+        "table": 1,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "markdown": "7",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r3c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 3,
+        "column": 2
+      },
+      "text": "8",
+      "data": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p8",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 8,
+        "table": 1,
+        "row": 3,
+        "column": 2
+      },
+      "text": "8",
+      "data": {
+        "markdown": "8",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-1-r3c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 1,
+        "body_table": 1,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p9",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 9,
+        "table": 1,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "markdown": "9",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2",
+      "kind": "table",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2
+      },
+      "text": "",
+      "data": {
+        "cells": [
+          "table-2-r1c1",
+          "table-2-r1c2",
+          "table-2-r1c3",
+          "table-2-r2c1",
+          "table-2-r2c3",
+          "table-2-r3c1",
+          "table-2-r3c2",
+          "table-2-r3c3"
+        ],
+        "shape": [
+          3,
+          3
+        ],
+        "header_rows": 0
+      }
+    },
+    {
+      "id": "table-2-r1c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p11",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 11,
+        "table": 2,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "markdown": "1",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r1c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p12",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 12,
+        "table": 2,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "markdown": "2",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r1c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p13",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 13,
+        "table": 2,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "markdown": "3",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r2c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 2,
+        "tables": []
+      }
+    },
+    {
+      "id": "p14",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 14,
+        "table": 2,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "markdown": "4",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r2c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "row": 1,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p15",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 15,
+        "table": 2,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "markdown": "6",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r3c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p16",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 16,
+        "table": 2,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "markdown": "7",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r3c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 3,
+        "column": 2
+      },
+      "text": "8",
+      "data": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p17",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 17,
+        "table": 2,
+        "row": 3,
+        "column": 2
+      },
+      "text": "8",
+      "data": {
+        "markdown": "8",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-2-r3c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 2,
+        "body_table": 2,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p18",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 18,
+        "table": 2,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "markdown": "9",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3",
+      "kind": "table",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3
+      },
+      "text": "",
+      "data": {
+        "cells": [
+          "table-3-r1c1",
+          "table-3-r1c2",
+          "table-3-r1c3",
+          "table-3-r2c1",
+          "table-3-r2c2",
+          "table-3-r2c3",
+          "table-3-r3c1",
+          "table-3-r3c3"
+        ],
+        "shape": [
+          3,
+          3
+        ],
+        "header_rows": 0
+      }
+    },
+    {
+      "id": "table-3-r1c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p20",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 20,
+        "table": 3,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "markdown": "1",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r1c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p21",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 21,
+        "table": 3,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "markdown": "2",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r1c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p22",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 22,
+        "table": 3,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "markdown": "3",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r2c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p23",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 23,
+        "table": 3,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "markdown": "4",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r2c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 2,
+        "column": 2
+      },
+      "text": "5",
+      "data": {
+        "row": 1,
+        "col": 1,
+        "rowspan": 2,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p24",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 24,
+        "table": 3,
+        "row": 2,
+        "column": 2
+      },
+      "text": "5",
+      "data": {
+        "markdown": "5",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r2c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "row": 1,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p25",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 25,
+        "table": 3,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "markdown": "6",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r3c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p26",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 26,
+        "table": 3,
+        "row": 3,
+        "column": 1
+      },
+      "text": "7",
+      "data": {
+        "markdown": "7",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-3-r3c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 3,
+        "body_table": 3,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p28",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 28,
+        "table": 3,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "markdown": "9",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4",
+      "kind": "table",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4
+      },
+      "text": "",
+      "data": {
+        "cells": [
+          "table-4-r1c1",
+          "table-4-r1c2",
+          "table-4-r1c3",
+          "table-4-r2c1",
+          "table-4-r2c3",
+          "table-4-r3c3"
+        ],
+        "shape": [
+          3,
+          3
+        ],
+        "header_rows": 0
+      }
+    },
+    {
+      "id": "table-4-r1c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p30",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 30,
+        "table": 4,
+        "row": 1,
+        "column": 1
+      },
+      "text": "1",
+      "data": {
+        "markdown": "1",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4-r1c2",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p31",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 31,
+        "table": 4,
+        "row": 1,
+        "column": 2
+      },
+      "text": "2",
+      "data": {
+        "markdown": "2",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4-r1c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p32",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 32,
+        "table": 4,
+        "row": 1,
+        "column": 3
+      },
+      "text": "3",
+      "data": {
+        "markdown": "3",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4-r2c1",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 2,
+        "colspan": 2,
+        "tables": []
+      }
+    },
+    {
+      "id": "p33",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 33,
+        "table": 4,
+        "row": 2,
+        "column": 1
+      },
+      "text": "4",
+      "data": {
+        "markdown": "4",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4-r2c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "row": 1,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p34",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 34,
+        "table": 4,
+        "row": 2,
+        "column": 3
+      },
+      "text": "6",
+      "data": {
+        "markdown": "6",
+        "inline": []
+      }
+    },
+    {
+      "id": "table-4-r3c3",
+      "kind": "cell",
+      "source": {
+        "part": "word/document.xml",
+        "table": 4,
+        "body_table": 4,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "tables": []
+      }
+    },
+    {
+      "id": "p36",
+      "kind": "paragraph",
+      "source": {
+        "part": "word/document.xml",
+        "paragraph": 36,
+        "table": 4,
+        "row": 3,
+        "column": 3
+      },
+      "text": "9",
+      "data": {
+        "markdown": "9",
+        "inline": []
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "word",
+      "type": "contains",
+      "to": "table-1",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r1c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r1c1",
+      "type": "contains",
+      "to": "p1",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r1c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r1c2",
+      "type": "contains",
+      "to": "p2",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r1c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r1c3",
+      "type": "contains",
+      "to": "p3",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r2c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r2c1",
+      "type": "contains",
+      "to": "p4",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r2c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r2c2",
+      "type": "contains",
+      "to": "p5",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r2c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r2c3",
+      "type": "contains",
+      "to": "p6",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r3c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r3c1",
+      "type": "contains",
+      "to": "p7",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r3c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r3c2",
+      "type": "contains",
+      "to": "p8",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "contains",
+      "to": "table-1-r3c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-1-r3c3",
+      "type": "contains",
+      "to": "p9",
+      "evidence": {}
+    },
+    {
+      "from": "word",
+      "type": "contains",
+      "to": "table-2",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r1c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r1c1",
+      "type": "contains",
+      "to": "p11",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r1c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r1c2",
+      "type": "contains",
+      "to": "p12",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r1c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r1c3",
+      "type": "contains",
+      "to": "p13",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r2c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r2c1",
+      "type": "contains",
+      "to": "p14",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r2c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r2c3",
+      "type": "contains",
+      "to": "p15",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r3c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r3c1",
+      "type": "contains",
+      "to": "p16",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r3c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r3c2",
+      "type": "contains",
+      "to": "p17",
+      "evidence": {}
+    },
+    {
+      "from": "table-2",
+      "type": "contains",
+      "to": "table-2-r3c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-2-r3c3",
+      "type": "contains",
+      "to": "p18",
+      "evidence": {}
+    },
+    {
+      "from": "word",
+      "type": "contains",
+      "to": "table-3",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r1c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r1c1",
+      "type": "contains",
+      "to": "p20",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r1c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r1c2",
+      "type": "contains",
+      "to": "p21",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r1c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r1c3",
+      "type": "contains",
+      "to": "p22",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r2c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r2c1",
+      "type": "contains",
+      "to": "p23",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r2c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r2c2",
+      "type": "contains",
+      "to": "p24",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r2c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r2c3",
+      "type": "contains",
+      "to": "p25",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r3c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r3c1",
+      "type": "contains",
+      "to": "p26",
+      "evidence": {}
+    },
+    {
+      "from": "table-3",
+      "type": "contains",
+      "to": "table-3-r3c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-3-r3c3",
+      "type": "contains",
+      "to": "p28",
+      "evidence": {}
+    },
+    {
+      "from": "word",
+      "type": "contains",
+      "to": "table-4",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r1c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r1c1",
+      "type": "contains",
+      "to": "p30",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r1c2",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r1c2",
+      "type": "contains",
+      "to": "p31",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r1c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r1c3",
+      "type": "contains",
+      "to": "p32",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r2c1",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r2c1",
+      "type": "contains",
+      "to": "p33",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r2c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r2c3",
+      "type": "contains",
+      "to": "p34",
+      "evidence": {}
+    },
+    {
+      "from": "table-4",
+      "type": "contains",
+      "to": "table-4-r3c3",
+      "evidence": {}
+    },
+    {
+      "from": "table-4-r3c3",
+      "type": "contains",
+      "to": "p36",
+      "evidence": {}
+    },
+    {
+      "from": "table-1",
+      "type": "precedes",
+      "to": "table-2",
+      "evidence": {
+        "scope": "word"
+      }
+    },
+    {
+      "from": "table-2",
+      "type": "precedes",
+      "to": "table-3",
+      "evidence": {
+        "scope": "word"
+      }
+    },
+    {
+      "from": "table-3",
+      "type": "precedes",
+      "to": "table-4",
+      "evidence": {
+        "scope": "word"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "DOCX",
+    "view": "final_visible_body",
+    "running_matter": [],
+    "comment_count": 0
+  }
+}

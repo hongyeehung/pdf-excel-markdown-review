@@ -1,0 +1,1690 @@
+{
+  "schema_version": 1,
+  "source": "tidal-walk.md",
+  "sections": [
+    "md"
+  ],
+  "nodes": [
+    {
+      "id": "md",
+      "kind": "document",
+      "source": {
+        "file": "tidal-walk.md"
+      },
+      "text": "tidal-walk",
+      "data": {
+        "reading_order": [
+          "md-1",
+          "md-2",
+          "md-5",
+          "md-8",
+          "md-45",
+          "md-84",
+          "md-111",
+          "md-114",
+          "md-117",
+          "md-120",
+          "md-123",
+          "definitions-60"
+        ]
+      }
+    },
+    {
+      "id": "md-1",
+      "kind": "metadata",
+      "source": {
+        "lines": [
+          1,
+          8
+        ]
+      },
+      "text": "---\ntitle: \"潮间带徒步手册\"\ntags: [field, \"tide:west\"]\nroute:\n  caution: |\n    雨后绕北岸。\n    查验木板。\n---",
+      "data": {
+        "role": "front_matter",
+        "token": {
+          "type": "front_matter",
+          "content": "title: \"潮间带徒步手册\"\ntags: [field, \"tide:west\"]\nroute:\n  caution: |\n    雨后绕北岸。\n    查验木板。",
+          "markup": "---",
+          "map": [
+            0,
+            8
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-2",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          10,
+          10
+        ]
+      },
+      "text": "# 潮间带徒步手册",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h1",
+          "markup": "#",
+          "map": [
+            9,
+            10
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "潮间带徒步手册",
+          "map": [
+            9,
+            10
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "潮间带徒步手册"
+            }
+          ]
+        },
+        "anchor": "潮间带徒步手册"
+      }
+    },
+    {
+      "id": "md-5",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          12,
+          12
+        ]
+      },
+      "text": "## 观测点",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "##",
+          "map": [
+            11,
+            12
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "观测点",
+          "map": [
+            11,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "观测点"
+            }
+          ]
+        },
+        "anchor": "观测点"
+      }
+    },
+    {
+      "id": "md-8",
+      "kind": "list",
+      "source": {
+        "lines": [
+          14,
+          27
+        ]
+      },
+      "text": "3. 栈道起点。\n\n   > 案例里的 YAML 应按原样保留。\n   >\n   > ~~~~yaml\n   > label: \"A|B\"\n   > fence: \"```\"\n   > ~~~~\n\n   - [x] 确认盐度仪\n     - [ ] 拍下 0 号刻线\n   - [ ] 记录温度\n\n4. [去第二个观测点](#观测点-1)。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "ordered_list_open",
+          "tag": "ol",
+          "attrs": {
+            "start": 3
+          },
+          "markup": ".",
+          "map": [
+            13,
+            28
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-9",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          14,
+          25
+        ]
+      },
+      "text": "3. 栈道起点。\n\n   > 案例里的 YAML 应按原样保留。\n   >\n   > ~~~~yaml\n   > label: \"A|B\"\n   > fence: \"```\"\n   > ~~~~\n\n   - [x] 确认盐度仪\n     - [ ] 拍下 0 号刻线\n   - [ ] 记录温度",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "3",
+          "markup": ".",
+          "map": [
+            13,
+            26
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-10",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          14,
+          14
+        ]
+      },
+      "text": "3. 栈道起点。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            13,
+            14
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "栈道起点。",
+          "map": [
+            13,
+            14
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "栈道起点。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-13",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          16,
+          21
+        ]
+      },
+      "text": "   > 案例里的 YAML 应按原样保留。\n   >\n   > ~~~~yaml\n   > label: \"A|B\"\n   > fence: \"```\"\n   > ~~~~",
+      "data": {
+        "role": "blockquote",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            15,
+            21
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-14",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          16,
+          16
+        ]
+      },
+      "text": "   > 案例里的 YAML 应按原样保留。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            15,
+            16
+          ]
+        },
+        "depth": 3,
+        "inline": {
+          "type": "inline",
+          "content": "案例里的 YAML 应按原样保留。",
+          "map": [
+            15,
+            16
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "案例里的 YAML 应按原样保留。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-17",
+      "kind": "code",
+      "source": {
+        "lines": [
+          18,
+          21
+        ]
+      },
+      "text": "   > ~~~~yaml\n   > label: \"A|B\"\n   > fence: \"```\"\n   > ~~~~",
+      "data": {
+        "role": "code",
+        "token": {
+          "type": "fence",
+          "tag": "code",
+          "content": "label: \"A|B\"\nfence: \"```\"\n",
+          "info": "yaml",
+          "markup": "~~~~",
+          "map": [
+            17,
+            21
+          ]
+        },
+        "depth": 3
+      }
+    },
+    {
+      "id": "md-19",
+      "kind": "list",
+      "source": {
+        "lines": [
+          23,
+          25
+        ]
+      },
+      "text": "   - [x] 确认盐度仪\n     - [ ] 拍下 0 号刻线\n   - [ ] 记录温度",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "bullet_list_open",
+          "tag": "ul",
+          "attrs": {
+            "class": "contains-task-list"
+          },
+          "markup": "-",
+          "map": [
+            22,
+            26
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-20",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          23,
+          24
+        ]
+      },
+      "text": "   - [x] 确认盐度仪\n     - [ ] 拍下 0 号刻线",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            22,
+            24
+          ]
+        },
+        "depth": 3
+      }
+    },
+    {
+      "id": "md-21",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "text": "   - [x] 确认盐度仪",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            22,
+            23
+          ]
+        },
+        "depth": 4,
+        "inline": {
+          "type": "inline",
+          "content": " 确认盐度仪",
+          "map": [
+            22,
+            23
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" checked=\"checked\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 确认盐度仪"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-24",
+      "kind": "list",
+      "source": {
+        "lines": [
+          24,
+          24
+        ]
+      },
+      "text": "     - [ ] 拍下 0 号刻线",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "bullet_list_open",
+          "tag": "ul",
+          "attrs": {
+            "class": "contains-task-list"
+          },
+          "markup": "-",
+          "map": [
+            23,
+            24
+          ]
+        },
+        "depth": 4
+      }
+    },
+    {
+      "id": "md-25",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          24,
+          24
+        ]
+      },
+      "text": "     - [ ] 拍下 0 号刻线",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            23,
+            24
+          ]
+        },
+        "depth": 5
+      }
+    },
+    {
+      "id": "md-26",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          24,
+          24
+        ]
+      },
+      "text": "     - [ ] 拍下 0 号刻线",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            23,
+            24
+          ]
+        },
+        "depth": 6,
+        "inline": {
+          "type": "inline",
+          "content": " 拍下 0 号刻线",
+          "map": [
+            23,
+            24
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 拍下 0 号刻线"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-32",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "text": "   - [ ] 记录温度",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            24,
+            26
+          ]
+        },
+        "depth": 3
+      }
+    },
+    {
+      "id": "md-33",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          25,
+          25
+        ]
+      },
+      "text": "   - [ ] 记录温度",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            24,
+            25
+          ]
+        },
+        "depth": 4,
+        "inline": {
+          "type": "inline",
+          "content": " 记录温度",
+          "map": [
+            24,
+            25
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 记录温度"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-39",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "text": "4. [去第二个观测点](#观测点-1)。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "4",
+          "markup": ".",
+          "map": [
+            26,
+            28
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-40",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "text": "4. [去第二个观测点](#观测点-1)。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            26,
+            27
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "[去第二个观测点](#观测点-1)。",
+          "map": [
+            26,
+            27
+          ],
+          "children": [
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "#%E8%A7%82%E6%B5%8B%E7%82%B9-1"
+              }
+            },
+            {
+              "type": "text",
+              "content": "去第二个观测点"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-45",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          29,
+          32
+        ]
+      },
+      "text": "| 区域 | 标记 | 含义 |\n| :--- | :---: | ---: |\n| 东侧 \\| 西侧 | `A\\|B` | 001 |\n| 户外 | ~~取消~~ | ≤0.25 |",
+      "data": {
+        "role": "gfm_table",
+        "token": {
+          "type": "table_open",
+          "tag": "table",
+          "map": [
+            28,
+            32
+          ]
+        },
+        "depth": 0,
+        "grid": [
+          [
+            "区域",
+            "标记",
+            "含义"
+          ],
+          [
+            "东侧 | 西侧",
+            "A|B",
+            "001"
+          ],
+          [
+            "户外",
+            "取消",
+            "≤0.25"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "md-46",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          29,
+          29
+        ]
+      },
+      "text": "| 区域 | 标记 | 含义 |",
+      "data": {
+        "role": "thead",
+        "token": {
+          "type": "thead_open",
+          "tag": "thead",
+          "map": [
+            28,
+            29
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-47",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          29,
+          29
+        ]
+      },
+      "text": "| 区域 | 标记 | 含义 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            28,
+            29
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-59",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          31,
+          32
+        ]
+      },
+      "text": "| 东侧 \\| 西侧 | `A\\|B` | 001 |\n| 户外 | ~~取消~~ | ≤0.25 |",
+      "data": {
+        "role": "tbody",
+        "token": {
+          "type": "tbody_open",
+          "tag": "tbody",
+          "map": [
+            30,
+            32
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-60",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "text": "| 东侧 \\| 西侧 | `A\\|B` | 001 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            30,
+            31
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-71",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          32,
+          32
+        ]
+      },
+      "text": "| 户外 | ~~取消~~ | ≤0.25 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            31,
+            32
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-84",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          34,
+          43
+        ]
+      },
+      "text": "<details>\n<summary>天气原始记录</summary>\n\n短阵雨后继续记录。\n\n| 时段 | 降雨 |\n| --- | --- |\n| 08:10 | 0.0 |\n\n</details>",
+      "data": {
+        "role": "html_distribution_note",
+        "token": {
+          "type": "html_block",
+          "content": "<details>\n<summary>天气原始记录</summary>\n",
+          "map": [
+            33,
+            35
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-85",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          37,
+          37
+        ]
+      },
+      "text": "短阵雨后继续记录。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            36,
+            37
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "短阵雨后继续记录。",
+          "map": [
+            36,
+            37
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "短阵雨后继续记录。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-88",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          39,
+          41
+        ]
+      },
+      "text": "| 时段 | 降雨 |\n| --- | --- |\n| 08:10 | 0.0 |",
+      "data": {
+        "role": "gfm_table",
+        "token": {
+          "type": "table_open",
+          "tag": "table",
+          "map": [
+            38,
+            41
+          ]
+        },
+        "depth": 0,
+        "grid": [
+          [
+            "时段",
+            "降雨"
+          ],
+          [
+            "08:10",
+            "0.0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "md-89",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "text": "| 时段 | 降雨 |",
+      "data": {
+        "role": "thead",
+        "token": {
+          "type": "thead_open",
+          "tag": "thead",
+          "map": [
+            38,
+            39
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-90",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          39,
+          39
+        ]
+      },
+      "text": "| 时段 | 降雨 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            38,
+            39
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-99",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          41,
+          41
+        ]
+      },
+      "text": "| 08:10 | 0.0 |",
+      "data": {
+        "role": "tbody",
+        "token": {
+          "type": "tbody_open",
+          "tag": "tbody",
+          "map": [
+            40,
+            41
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-100",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          41,
+          41
+        ]
+      },
+      "text": "| 08:10 | 0.0 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            40,
+            41
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-110",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "text": "</details>",
+      "data": {
+        "role": "html_block",
+        "token": {
+          "type": "html_block",
+          "content": "</details>\n",
+          "map": [
+            42,
+            43
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-111",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          45,
+          45
+        ]
+      },
+      "text": "## 观测点",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "##",
+          "map": [
+            44,
+            45
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "观测点",
+          "map": [
+            44,
+            45
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "观测点"
+            }
+          ]
+        },
+        "anchor": "观测点-1"
+      }
+    },
+    {
+      "id": "md-114",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "text": "本段是第二个同名标题。见[^walk]与[海况][tide]。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            46,
+            47
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "本段是第二个同名标题。见[^walk]与[海况][tide]。",
+          "map": [
+            46,
+            47
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "本段是第二个同名标题。见"
+            },
+            {
+              "type": "footnote_ref",
+              "meta": {
+                "id": 0,
+                "subId": 0,
+                "label": "walk"
+              }
+            },
+            {
+              "type": "text",
+              "content": "与"
+            },
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "https://example.org/tides",
+                "title": "海况页"
+              }
+            },
+            {
+              "type": "text",
+              "content": "海况"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-117",
+      "kind": "figure",
+      "source": {
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "text": "![路线示意][route]",
+      "data": {
+        "role": "image",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            48,
+            49
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "![路线示意][route]",
+          "map": [
+            48,
+            49
+          ],
+          "children": [
+            {
+              "type": "image",
+              "tag": "img",
+              "attrs": {
+                "src": "assets/trail%20map.png",
+                "alt": "",
+                "title": "四段步行路线"
+              },
+              "content": "路线示意",
+              "children": [
+                {
+                  "type": "text",
+                  "content": "路线示意"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-120",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          51,
+          52
+        ]
+      },
+      "text": "行尾硬换行。  \n这一行仍属于同一段。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            50,
+            52
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "行尾硬换行。  \n这一行仍属于同一段。",
+          "map": [
+            50,
+            52
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "行尾硬换行。"
+            },
+            {
+              "type": "hardbreak",
+              "tag": "br"
+            },
+            {
+              "type": "text",
+              "content": "这一行仍属于同一段。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-123",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          54,
+          58
+        ]
+      },
+      "text": "<table>\n<tr><th rowspan=\"2\">线路</th><th colspan=\"2\">水面观测</th></tr>\n<tr><th>上午</th><th>下午</th></tr>\n<tr><td>潮池</td><td>0</td><td>未测</td></tr>\n</table>",
+      "data": {
+        "role": "html_table",
+        "token": {
+          "type": "html_block",
+          "content": "<table>\n<tr><th rowspan=\"2\">线路</th><th colspan=\"2\">水面观测</th></tr>\n<tr><th>上午</th><th>下午</th></tr>\n<tr><td>潮池</td><td>0</td><td>未测</td></tr>\n</table>\n",
+          "map": [
+            53,
+            58
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-126",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          62,
+          62
+        ]
+      },
+      "text": "[^walk]: 保留原始读数和单位。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            61,
+            62
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "保留原始读数和单位。",
+          "map": [
+            61,
+            62
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "保留原始读数和单位。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-129",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          64,
+          64
+        ]
+      },
+      "text": "    复查时比较正负号、前导零和小数点。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            63,
+            64
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "复查时比较正负号、前导零和小数点。",
+          "map": [
+            63,
+            64
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "复查时比较正负号、前导零和小数点。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "definitions-60",
+      "kind": "metadata",
+      "source": {
+        "lines": [
+          60,
+          64
+        ]
+      },
+      "text": "[tide]: https://example.org/tides \"海况页\"\n[route]: <assets/trail map.png> \"四段步行路线\"\n[^walk]: 保留原始读数和单位。\n\n    复查时比较正负号、前导零和小数点。",
+      "data": {
+        "role": "definitions"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-1",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-2",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-5",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-8",
+      "evidence": {}
+    },
+    {
+      "from": "md-8",
+      "type": "contains",
+      "to": "md-9",
+      "evidence": {}
+    },
+    {
+      "from": "md-9",
+      "type": "contains",
+      "to": "md-10",
+      "evidence": {}
+    },
+    {
+      "from": "md-9",
+      "type": "contains",
+      "to": "md-13",
+      "evidence": {}
+    },
+    {
+      "from": "md-13",
+      "type": "contains",
+      "to": "md-14",
+      "evidence": {}
+    },
+    {
+      "from": "md-13",
+      "type": "contains",
+      "to": "md-17",
+      "evidence": {}
+    },
+    {
+      "from": "md-9",
+      "type": "contains",
+      "to": "md-19",
+      "evidence": {}
+    },
+    {
+      "from": "md-19",
+      "type": "contains",
+      "to": "md-20",
+      "evidence": {}
+    },
+    {
+      "from": "md-20",
+      "type": "contains",
+      "to": "md-21",
+      "evidence": {}
+    },
+    {
+      "from": "md-20",
+      "type": "contains",
+      "to": "md-24",
+      "evidence": {}
+    },
+    {
+      "from": "md-24",
+      "type": "contains",
+      "to": "md-25",
+      "evidence": {}
+    },
+    {
+      "from": "md-25",
+      "type": "contains",
+      "to": "md-26",
+      "evidence": {}
+    },
+    {
+      "from": "md-19",
+      "type": "contains",
+      "to": "md-32",
+      "evidence": {}
+    },
+    {
+      "from": "md-32",
+      "type": "contains",
+      "to": "md-33",
+      "evidence": {}
+    },
+    {
+      "from": "md-8",
+      "type": "contains",
+      "to": "md-39",
+      "evidence": {}
+    },
+    {
+      "from": "md-39",
+      "type": "contains",
+      "to": "md-40",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-45",
+      "evidence": {}
+    },
+    {
+      "from": "md-45",
+      "type": "contains",
+      "to": "md-46",
+      "evidence": {}
+    },
+    {
+      "from": "md-46",
+      "type": "contains",
+      "to": "md-47",
+      "evidence": {}
+    },
+    {
+      "from": "md-45",
+      "type": "contains",
+      "to": "md-59",
+      "evidence": {}
+    },
+    {
+      "from": "md-59",
+      "type": "contains",
+      "to": "md-60",
+      "evidence": {}
+    },
+    {
+      "from": "md-59",
+      "type": "contains",
+      "to": "md-71",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-84",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-85",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-88",
+      "evidence": {}
+    },
+    {
+      "from": "md-88",
+      "type": "contains",
+      "to": "md-89",
+      "evidence": {}
+    },
+    {
+      "from": "md-89",
+      "type": "contains",
+      "to": "md-90",
+      "evidence": {}
+    },
+    {
+      "from": "md-88",
+      "type": "contains",
+      "to": "md-99",
+      "evidence": {}
+    },
+    {
+      "from": "md-99",
+      "type": "contains",
+      "to": "md-100",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-110",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-111",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-114",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-117",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-120",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-123",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-126",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-129",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "definitions-60",
+      "evidence": {}
+    },
+    {
+      "from": "md-1",
+      "type": "precedes",
+      "to": "md-2",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-2",
+      "type": "precedes",
+      "to": "md-5",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-5",
+      "type": "precedes",
+      "to": "md-8",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-8",
+      "type": "precedes",
+      "to": "md-45",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-45",
+      "type": "precedes",
+      "to": "md-84",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-84",
+      "type": "precedes",
+      "to": "md-111",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-111",
+      "type": "precedes",
+      "to": "md-114",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-114",
+      "type": "precedes",
+      "to": "md-117",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-117",
+      "type": "precedes",
+      "to": "md-120",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-120",
+      "type": "precedes",
+      "to": "md-123",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-123",
+      "type": "precedes",
+      "to": "definitions-60",
+      "evidence": {
+        "scope": "md"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "MD",
+    "encoding": "utf-8",
+    "physical_lines": 64,
+    "references": [
+      {
+        "label": "TIDE",
+        "target": "https://example.org/tides"
+      },
+      {
+        "label": "ROUTE",
+        "target": "assets/trail map.png",
+        "local": true
+      }
+    ],
+    "front_matter": {
+      "title": "潮间带徒步手册",
+      "tags": [
+        "field",
+        "tide:west"
+      ],
+      "route": {
+        "caution": "雨后绕北岸。\n查验木板。\n"
+      }
+    },
+    "definition_lines": [
+      60,
+      61,
+      62
+    ]
+  }
+}

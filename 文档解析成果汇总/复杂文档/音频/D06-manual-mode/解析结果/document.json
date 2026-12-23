@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "source": "manual-mode-mixed.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          18.98225
+        ]
+      },
+      "text": "manual-mode-mixed",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2",
+          "speech-3"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.488,
+          6.712
+        ],
+        "speaker": "S1"
+      },
+      "text": "切换到Manual Mode,记录Q042, 读数-1.75米。",
+      "data": {
+        "markdown": "**00:00.488–00:06.712 · S1**  \n切换到Manual Mode,记录Q042, 读数-1.75米。",
+        "language": "zh",
+        "language_probability": 0.9955708384513855,
+        "words": [
+          {
+            "text": "切",
+            "time": [
+              0.488,
+              0.728
+            ],
+            "probability": 0.9956704378128052
+          },
+          {
+            "text": "换",
+            "time": [
+              0.728,
+              0.968
+            ],
+            "probability": 0.7139246016740799
+          },
+          {
+            "text": "到",
+            "time": [
+              0.968,
+              1.1680000000000001
+            ],
+            "probability": 0.9931434392929077
+          },
+          {
+            "text": "Man",
+            "time": [
+              1.1680000000000001,
+              1.448
+            ],
+            "probability": 0.2786049246788025
+          },
+          {
+            "text": "ual",
+            "time": [
+              1.448,
+              1.768
+            ],
+            "probability": 0.9699386954307556
+          },
+          {
+            "text": " Mode,",
+            "time": [
+              1.768,
+              2.208
+            ],
+            "probability": 0.6256086826324463
+          },
+          {
+            "text": "记",
+            "time": [
+              2.548,
+              2.7479999999999998
+            ],
+            "probability": 0.5852475166320801
+          },
+          {
+            "text": "录",
+            "time": [
+              2.7479999999999998,
+              2.988
+            ],
+            "probability": 0.9977685213088989
+          },
+          {
+            "text": "Q",
+            "time": [
+              2.988,
+              3.288
+            ],
+            "probability": 0.2831243574619293
+          },
+          {
+            "text": "04",
+            "time": [
+              3.288,
+              4.088
+            ],
+            "probability": 0.4686124920845032
+          },
+          {
+            "text": "2,",
+            "time": [
+              4.088,
+              4.428
+            ],
+            "probability": 0.9554794430732727
+          },
+          {
+            "text": " 读",
+            "time": [
+              4.808,
+              4.928000000000001
+            ],
+            "probability": 0.9166242182254791
+          },
+          {
+            "text": "数",
+            "time": [
+              4.928000000000001,
+              5.148
+            ],
+            "probability": 0.5700274109840393
+          },
+          {
+            "text": "-",
+            "time": [
+              5.148,
+              5.288
+            ],
+            "probability": 0.7310581207275391
+          },
+          {
+            "text": "1.",
+            "time": [
+              5.288,
+              5.568
+            ],
+            "probability": 0.9491179585456848
+          },
+          {
+            "text": "75",
+            "time": [
+              5.747999999999999,
+              6.1080000000000005
+            ],
+            "probability": 0.9805450439453125
+          },
+          {
+            "text": "米。",
+            "time": [
+              6.1080000000000005,
+              6.428000000000001
+            ],
+            "probability": 0.8839808702468872
+          }
+        ],
+        "raw_text": "切换到Manual Mode,记录Q042, 读数-1.75米。",
+        "numbers": [
+          {
+            "start": 17,
+            "end": 21,
+            "spelling": "Q042",
+            "value": "Q042",
+            "kind": "id"
+          },
+          {
+            "start": 25,
+            "end": 30,
+            "spelling": "-1.75",
+            "value": "-1.75",
+            "kind": "decimal"
+          }
+        ],
+        "contextual_decode": true
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          7.624,
+          12.728
+        ],
+        "speaker": "S1"
+      },
+      "text": "Stage 2的Alarm Code是 K009, 符合+0.6",
+      "data": {
+        "markdown": "**00:07.624–00:12.728 · S1**  \nStage 2的Alarm Code是 K009, 符合+0.6",
+        "language": "zh",
+        "language_probability": 0.9454673528671265,
+        "words": [
+          {
+            "text": "St",
+            "time": [
+              7.624,
+              7.763999999999999
+            ],
+            "probability": 0.2582157850265503
+          },
+          {
+            "text": "age",
+            "time": [
+              7.763999999999999,
+              8.004
+            ],
+            "probability": 0.9773789644241333
+          },
+          {
+            "text": " 2",
+            "time": [
+              8.004,
+              8.184
+            ],
+            "probability": 0.5252612233161926
+          },
+          {
+            "text": "的",
+            "time": [
+              8.184,
+              8.324
+            ],
+            "probability": 0.4677271544933319
+          },
+          {
+            "text": "A",
+            "time": [
+              8.324,
+              8.464
+            ],
+            "probability": 0.10813068598508835
+          },
+          {
+            "text": "lar",
+            "time": [
+              8.464,
+              8.623999999999999
+            ],
+            "probability": 0.9780996441841125
+          },
+          {
+            "text": "m",
+            "time": [
+              8.623999999999999,
+              8.824
+            ],
+            "probability": 0.9166708588600159
+          },
+          {
+            "text": " Code",
+            "time": [
+              8.824,
+              9.064
+            ],
+            "probability": 0.9439407587051392
+          },
+          {
+            "text": "是",
+            "time": [
+              9.064,
+              9.363999999999999
+            ],
+            "probability": 0.8445550203323364
+          },
+          {
+            "text": " K",
+            "time": [
+              9.363999999999999,
+              9.783999999999999
+            ],
+            "probability": 0.2641735374927521
+          },
+          {
+            "text": "00",
+            "time": [
+              9.783999999999999,
+              10.384
+            ],
+            "probability": 0.6885868310928345
+          },
+          {
+            "text": "9,",
+            "time": [
+              10.384,
+              10.844
+            ],
+            "probability": 0.9960719347000122
+          },
+          {
+            "text": " 符",
+            "time": [
+              11.204,
+              11.404
+            ],
+            "probability": 0.6476481854915619
+          },
+          {
+            "text": "合",
+            "time": [
+              11.404,
+              11.584
+            ],
+            "probability": 0.9991068243980408
+          },
+          {
+            "text": "正",
+            "time": [
+              11.584,
+              11.783999999999999
+            ],
+            "probability": 0.8714999556541443
+          },
+          {
+            "text": " 0.",
+            "time": [
+              11.783999999999999,
+              12.024000000000001
+            ],
+            "probability": 0.6509230136871338
+          },
+          {
+            "text": "6",
+            "time": [
+              12.224,
+              12.463999999999999
+            ],
+            "probability": 0.9943291544914246
+          }
+        ],
+        "raw_text": "Stage 2的Alarm Code是 K009, 符合正 0.6",
+        "numbers": [
+          {
+            "start": 6,
+            "end": 7,
+            "spelling": "2",
+            "value": "2",
+            "kind": "integer"
+          },
+          {
+            "start": 20,
+            "end": 24,
+            "spelling": "K009",
+            "value": "K009",
+            "kind": "id"
+          },
+          {
+            "start": 28,
+            "end": 33,
+            "spelling": "正 0.6",
+            "value": "+0.6",
+            "kind": "decimal"
+          }
+        ],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-3",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          13.544,
+          18.104
+        ],
+        "speaker": "S1"
+      },
+      "text": "诸平显示 offline,等 status light 辨率再提交。",
+      "data": {
+        "markdown": "**00:13.544–00:18.104 · S1**  \n诸平显示 offline,等 status light 辨率再提交。",
+        "language": "zh",
+        "language_probability": 0.9903503060340881,
+        "words": [
+          {
+            "text": "诸",
+            "time": [
+              13.544,
+              13.724
+            ],
+            "probability": 0.496098343282938
+          },
+          {
+            "text": "平",
+            "time": [
+              13.724,
+              13.984
+            ],
+            "probability": 0.6919603943824768
+          },
+          {
+            "text": "显",
+            "time": [
+              13.984,
+              14.324
+            ],
+            "probability": 0.9934705495834351
+          },
+          {
+            "text": "示",
+            "time": [
+              14.324,
+              14.524000000000001
+            ],
+            "probability": 0.9779436588287354
+          },
+          {
+            "text": " offline,",
+            "time": [
+              14.524000000000001,
+              15.004000000000001
+            ],
+            "probability": 0.2007155418395996
+          },
+          {
+            "text": "等",
+            "time": [
+              15.424,
+              15.584
+            ],
+            "probability": 0.6390318274497986
+          },
+          {
+            "text": " status",
+            "time": [
+              15.584,
+              16.024
+            ],
+            "probability": 0.3332667648792267
+          },
+          {
+            "text": " light",
+            "time": [
+              16.024,
+              16.564
+            ],
+            "probability": 0.7283309698104858
+          },
+          {
+            "text": " 辨",
+            "time": [
+              16.764,
+              16.864
+            ],
+            "probability": 0.5146488696336746
+          },
+          {
+            "text": "率",
+            "time": [
+              16.864,
+              17.064
+            ],
+            "probability": 0.9581629037857056
+          },
+          {
+            "text": "再",
+            "time": [
+              17.064,
+              17.284
+            ],
+            "probability": 0.7827391624450684
+          },
+          {
+            "text": "提",
+            "time": [
+              17.284,
+              17.544
+            ],
+            "probability": 0.998562753200531
+          },
+          {
+            "text": "交。",
+            "time": [
+              17.544,
+              17.804000000000002
+            ],
+            "probability": 0.9895349144935608
+          }
+        ],
+        "raw_text": "诸平显示 offline,等 status light 辨率再提交。",
+        "numbers": [],
+        "contextual_decode": true
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-3",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    },
+    {
+      "from": "speech-2",
+      "type": "precedes",
+      "to": "speech-3",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 18.98225,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "faster-whisper",
+    "engine_version": "1.2.1",
+    "model": "/private/tmp/docparse-whisper-frozen",
+    "speakers": "sherpa_onnx_diarization",
+    "speaker_activity": [
+      {
+        "start": 0.4697187542915344,
+        "end": 6.679718971252441,
+        "speaker": "S1"
+      },
+      {
+        "start": 7.675343990325928,
+        "end": 12.687219619750977,
+        "speaker": "S1"
+      },
+      {
+        "start": 13.564719200134277,
+        "end": 18.01972007751465,
+        "speaker": "S1"
+      }
+    ],
+    "profile": "bilingual"
+  }
+}
