@@ -1,0 +1,1005 @@
+{
+  "schema_version": 1,
+  "source": "VD90-双路测量站换型后重新验证-双人交接录音.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          30.08
+        ]
+      },
+      "text": "VD90-双路测量站换型后重新验证-双人交接录音",
+      "data": {
+        "reading_order": [
+          "speech-1",
+          "speech-2"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.392,
+          26.552
+        ],
+        "speaker": null
+      },
+      "text": "双路测量站已经换型,早班有30台可以进入合验,请先抽查两台,剩下的放在同1个料架。我会先做一次 baseline check,通道读数是-0.24毫伏。已收到,记录编号是009,麻烦照着标签录入。下午三点前我会发一份简短的 review note。好的。",
+      "data": {
+        "markdown": "**00:00.392–00:26.552**  \n双路测量站已经换型,早班有30台可以进入合验,请先抽查两台,剩下的放在同1个料架。我会先做一次 baseline check,通道读数是-0.24毫伏。已收到,记录编号是009,麻烦照着标签录入。下午三点前我会发一份简短的 review note。好的。",
+        "language": [
+          "Chinese"
+        ],
+        "language_probability": null,
+        "words": [
+          {
+            "text": "双",
+            "time": [
+              0.392,
+              0.712
+            ],
+            "probability": null
+          },
+          {
+            "text": "路",
+            "time": [
+              0.712,
+              0.872
+            ],
+            "probability": null
+          },
+          {
+            "text": "测",
+            "time": [
+              0.872,
+              1.112
+            ],
+            "probability": null
+          },
+          {
+            "text": "量",
+            "time": [
+              1.112,
+              1.3519999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "站",
+            "time": [
+              1.3519999999999999,
+              1.6720000000000002
+            ],
+            "probability": null
+          },
+          {
+            "text": "已",
+            "time": [
+              1.6720000000000002,
+              1.7520000000000002
+            ],
+            "probability": null
+          },
+          {
+            "text": "经",
+            "time": [
+              1.7520000000000002,
+              1.992
+            ],
+            "probability": null
+          },
+          {
+            "text": "换",
+            "time": [
+              1.992,
+              2.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "型",
+            "time": [
+              2.312,
+              2.7119999999999997
+            ],
+            "probability": null
+          },
+          {
+            "text": "，早",
+            "time": [
+              2.872,
+              3.112
+            ],
+            "probability": null
+          },
+          {
+            "text": "班",
+            "time": [
+              3.112,
+              3.352
+            ],
+            "probability": null
+          },
+          {
+            "text": "有",
+            "time": [
+              3.352,
+              3.592
+            ],
+            "probability": null
+          },
+          {
+            "text": "三",
+            "time": [
+              3.592,
+              3.832
+            ],
+            "probability": null
+          },
+          {
+            "text": "十",
+            "time": [
+              3.832,
+              4.072
+            ],
+            "probability": null
+          },
+          {
+            "text": "台",
+            "time": [
+              4.072,
+              4.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "可",
+            "time": [
+              4.312,
+              4.5520000000000005
+            ],
+            "probability": null
+          },
+          {
+            "text": "以",
+            "time": [
+              4.5520000000000005,
+              4.712000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": "进",
+            "time": [
+              4.712000000000001,
+              4.952
+            ],
+            "probability": null
+          },
+          {
+            "text": "入",
+            "time": [
+              4.952,
+              5.112
+            ],
+            "probability": null
+          },
+          {
+            "text": "合",
+            "time": [
+              5.112,
+              5.352
+            ],
+            "probability": null
+          },
+          {
+            "text": "验",
+            "time": [
+              5.352,
+              5.672000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": "，请",
+            "time": [
+              6.072,
+              6.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "先",
+            "time": [
+              6.312,
+              6.5520000000000005
+            ],
+            "probability": null
+          },
+          {
+            "text": "抽",
+            "time": [
+              6.5520000000000005,
+              6.792000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": "查",
+            "time": [
+              6.792000000000001,
+              7.032
+            ],
+            "probability": null
+          },
+          {
+            "text": "两",
+            "time": [
+              7.032,
+              7.272
+            ],
+            "probability": null
+          },
+          {
+            "text": "台",
+            "time": [
+              7.272,
+              7.5920000000000005
+            ],
+            "probability": null
+          },
+          {
+            "text": "，剩",
+            "time": [
+              7.912,
+              8.232
+            ],
+            "probability": null
+          },
+          {
+            "text": "下",
+            "time": [
+              8.232,
+              8.392
+            ],
+            "probability": null
+          },
+          {
+            "text": "的",
+            "time": [
+              8.392,
+              8.552
+            ],
+            "probability": null
+          },
+          {
+            "text": "放",
+            "time": [
+              8.552,
+              8.792
+            ],
+            "probability": null
+          },
+          {
+            "text": "在",
+            "time": [
+              8.792,
+              9.032
+            ],
+            "probability": null
+          },
+          {
+            "text": "同",
+            "time": [
+              9.032,
+              9.272
+            ],
+            "probability": null
+          },
+          {
+            "text": "一",
+            "time": [
+              9.272,
+              9.431999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "个",
+            "time": [
+              9.431999999999999,
+              9.511999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "料",
+            "time": [
+              9.511999999999999,
+              9.751999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "架",
+            "time": [
+              9.751999999999999,
+              10.072
+            ],
+            "probability": null
+          },
+          {
+            "text": "。我",
+            "time": [
+              10.472,
+              10.712
+            ],
+            "probability": null
+          },
+          {
+            "text": "会",
+            "time": [
+              10.712,
+              10.872
+            ],
+            "probability": null
+          },
+          {
+            "text": "先",
+            "time": [
+              10.872,
+              11.192
+            ],
+            "probability": null
+          },
+          {
+            "text": "做",
+            "time": [
+              11.192,
+              11.431999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "一",
+            "time": [
+              11.431999999999999,
+              11.591999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "次",
+            "time": [
+              11.591999999999999,
+              11.831999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": " baseline",
+            "time": [
+              11.831999999999999,
+              12.552
+            ],
+            "probability": null
+          },
+          {
+            "text": " check",
+            "time": [
+              12.552,
+              12.872
+            ],
+            "probability": null
+          },
+          {
+            "text": "，通",
+            "time": [
+              13.192,
+              13.511999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "道",
+            "time": [
+              13.511999999999999,
+              13.671999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "读",
+            "time": [
+              13.671999999999999,
+              13.831999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "数",
+            "time": [
+              13.831999999999999,
+              14.072
+            ],
+            "probability": null
+          },
+          {
+            "text": "是",
+            "time": [
+              14.072,
+              14.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "负",
+            "time": [
+              14.312,
+              14.552
+            ],
+            "probability": null
+          },
+          {
+            "text": "零",
+            "time": [
+              14.552,
+              14.792
+            ],
+            "probability": null
+          },
+          {
+            "text": "点",
+            "time": [
+              14.792,
+              15.032
+            ],
+            "probability": null
+          },
+          {
+            "text": "二",
+            "time": [
+              15.032,
+              15.272
+            ],
+            "probability": null
+          },
+          {
+            "text": "四",
+            "time": [
+              15.272,
+              15.431999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "毫",
+            "time": [
+              15.431999999999999,
+              15.751999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": "伏",
+            "time": [
+              15.751999999999999,
+              16.152
+            ],
+            "probability": null
+          },
+          {
+            "text": "。已",
+            "time": [
+              16.552,
+              16.712
+            ],
+            "probability": null
+          },
+          {
+            "text": "收",
+            "time": [
+              16.712,
+              17.032
+            ],
+            "probability": null
+          },
+          {
+            "text": "到",
+            "time": [
+              17.032,
+              17.352
+            ],
+            "probability": null
+          },
+          {
+            "text": "，记",
+            "time": [
+              17.512,
+              17.672
+            ],
+            "probability": null
+          },
+          {
+            "text": "录",
+            "time": [
+              17.672,
+              17.832
+            ],
+            "probability": null
+          },
+          {
+            "text": "编",
+            "time": [
+              17.832,
+              18.072
+            ],
+            "probability": null
+          },
+          {
+            "text": "号",
+            "time": [
+              18.072,
+              18.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "是",
+            "time": [
+              18.312,
+              18.471999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "零",
+            "time": [
+              18.471999999999998,
+              18.712
+            ],
+            "probability": null
+          },
+          {
+            "text": "零",
+            "time": [
+              18.712,
+              18.872
+            ],
+            "probability": null
+          },
+          {
+            "text": "九",
+            "time": [
+              18.872,
+              19.272
+            ],
+            "probability": null
+          },
+          {
+            "text": "，麻",
+            "time": [
+              19.432,
+              19.672
+            ],
+            "probability": null
+          },
+          {
+            "text": "烦",
+            "time": [
+              19.672,
+              19.912
+            ],
+            "probability": null
+          },
+          {
+            "text": "照",
+            "time": [
+              19.912,
+              20.152
+            ],
+            "probability": null
+          },
+          {
+            "text": "着",
+            "time": [
+              20.152,
+              20.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "标",
+            "time": [
+              20.312,
+              20.471999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "签",
+            "time": [
+              20.471999999999998,
+              20.791999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "录",
+            "time": [
+              20.791999999999998,
+              20.951999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "入",
+            "time": [
+              20.951999999999998,
+              21.272
+            ],
+            "probability": null
+          },
+          {
+            "text": "。下",
+            "time": [
+              21.672,
+              21.992
+            ],
+            "probability": null
+          },
+          {
+            "text": "午",
+            "time": [
+              21.992,
+              22.152
+            ],
+            "probability": null
+          },
+          {
+            "text": "三",
+            "time": [
+              22.152,
+              22.392
+            ],
+            "probability": null
+          },
+          {
+            "text": "点",
+            "time": [
+              22.392,
+              22.631999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "前",
+            "time": [
+              22.631999999999998,
+              22.951999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "我",
+            "time": [
+              22.951999999999998,
+              23.112
+            ],
+            "probability": null
+          },
+          {
+            "text": "会",
+            "time": [
+              23.112,
+              23.352
+            ],
+            "probability": null
+          },
+          {
+            "text": "发",
+            "time": [
+              23.352,
+              23.592
+            ],
+            "probability": null
+          },
+          {
+            "text": "一",
+            "time": [
+              23.592,
+              23.752
+            ],
+            "probability": null
+          },
+          {
+            "text": "份",
+            "time": [
+              23.752,
+              23.992
+            ],
+            "probability": null
+          },
+          {
+            "text": "简",
+            "time": [
+              23.992,
+              24.232
+            ],
+            "probability": null
+          },
+          {
+            "text": "短",
+            "time": [
+              24.232,
+              24.471999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": "的",
+            "time": [
+              24.471999999999998,
+              24.552
+            ],
+            "probability": null
+          },
+          {
+            "text": " review",
+            "time": [
+              24.552,
+              25.112
+            ],
+            "probability": null
+          },
+          {
+            "text": " note",
+            "time": [
+              25.112,
+              25.512
+            ],
+            "probability": null
+          },
+          {
+            "text": "。好",
+            "time": [
+              25.992,
+              26.152
+            ],
+            "probability": null
+          },
+          {
+            "text": "的。",
+            "time": [
+              26.152,
+              26.392
+            ],
+            "probability": null
+          }
+        ],
+        "raw_text": "双路测量站已经换型，早班有三十台可以进入合验，请先抽查两台，剩下的放在同一个料架。我会先做一次 baseline check，通道读数是负零点二四毫伏。已收到，记录编号是零零九，麻烦照着标签录入。下午三点前我会发一份简短的 review note。好的。",
+        "numbers": [
+          {
+            "start": 13,
+            "end": 15,
+            "spelling": "三十",
+            "value": "30",
+            "kind": "integer"
+          },
+          {
+            "start": 36,
+            "end": 37,
+            "spelling": "一",
+            "value": "1",
+            "kind": "integer"
+          },
+          {
+            "start": 68,
+            "end": 73,
+            "spelling": "负零点二四",
+            "value": "-0.24",
+            "kind": "decimal"
+          },
+          {
+            "start": 85,
+            "end": 88,
+            "spelling": "零零九",
+            "value": "009",
+            "kind": "integer"
+          }
+        ],
+        "contextual_decode": false
+      }
+    },
+    {
+      "id": "speech-2",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          26.632,
+          30.08
+        ],
+        "speaker": null
+      },
+      "text": "下一班会用这张确认单接手。",
+      "data": {
+        "markdown": "**00:26.632–00:30.080**  \n下一班会用这张确认单接手。",
+        "language": [
+          "Chinese"
+        ],
+        "language_probability": null,
+        "words": [
+          {
+            "text": "下",
+            "time": [
+              26.712,
+              26.952
+            ],
+            "probability": null
+          },
+          {
+            "text": "一",
+            "time": [
+              26.952,
+              27.192
+            ],
+            "probability": null
+          },
+          {
+            "text": "班",
+            "time": [
+              27.192,
+              27.432000000000002
+            ],
+            "probability": null
+          },
+          {
+            "text": "会",
+            "time": [
+              27.432000000000002,
+              27.592000000000002
+            ],
+            "probability": null
+          },
+          {
+            "text": "用",
+            "time": [
+              27.592000000000002,
+              27.832
+            ],
+            "probability": null
+          },
+          {
+            "text": "这",
+            "time": [
+              27.832,
+              27.992
+            ],
+            "probability": null
+          },
+          {
+            "text": "张",
+            "time": [
+              27.992,
+              28.312
+            ],
+            "probability": null
+          },
+          {
+            "text": "确",
+            "time": [
+              28.312,
+              28.552
+            ],
+            "probability": null
+          },
+          {
+            "text": "认",
+            "time": [
+              28.552,
+              28.712000000000003
+            ],
+            "probability": null
+          },
+          {
+            "text": "单",
+            "time": [
+              28.712000000000003,
+              28.952
+            ],
+            "probability": null
+          },
+          {
+            "text": "接",
+            "time": [
+              28.952,
+              29.112000000000002
+            ],
+            "probability": null
+          },
+          {
+            "text": "手。",
+            "time": [
+              29.112000000000002,
+              29.512
+            ],
+            "probability": null
+          }
+        ],
+        "raw_text": "下一班会用这张确认单接手。",
+        "numbers": [],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    },
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-2",
+      "evidence": {}
+    },
+    {
+      "from": "speech-1",
+      "type": "precedes",
+      "to": "speech-2",
+      "evidence": {
+        "scope": "audio"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 30.08,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "qwen3-asr",
+    "engine_version": "0.6.13",
+    "model": "qwen3-asr",
+    "speakers": null,
+    "profile": "bilingual",
+    "contextual_numbers": true,
+    "repair_repetitions": true,
+    "vad_tracks": [
+      {
+        "speaker": null,
+        "original": [
+          [
+            0.392,
+            26.552
+          ],
+          [
+            26.632,
+            30.08
+          ]
+        ],
+        "clips": [
+          [
+            0.392,
+            26.552
+          ],
+          [
+            26.632,
+            30.08
+          ]
+        ],
+        "detector_gains": []
+      }
+    ]
+  }
+}

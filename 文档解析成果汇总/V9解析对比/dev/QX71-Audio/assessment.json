@@ -1,0 +1,97 @@
+{
+  "metrics": [
+    {
+      "label": "中文 CER（原始）",
+      "value": 0.04395604395604396,
+      "num": 4,
+      "den": 91,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "中文 CER（数字归一）",
+      "value": 0.044444444444444446,
+      "num": 4,
+      "den": 90,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "中英混读 MER（原始）",
+      "value": 0.0,
+      "num": 0,
+      "den": 38,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "中英混读 MER（数字归一）",
+      "value": 0.0,
+      "num": 0,
+      "den": 35,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "数字值 F1",
+      "value": 0.9333333333333333,
+      "num": 14,
+      "den": 15,
+      "unit": "%",
+      "detail": "按片段核对小数、正负号、前导零及字母编号",
+      "matched": 7,
+      "predicted": 7,
+      "expected": 8
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · S2",
+      "expected": "先放行三十六个，另外四个留在复测区。",
+      "actual": ",先放行36个,另外4个留在副侧区",
+      "loc": {
+        "time": [
+          5.95,
+          10.17
+        ],
+        "speaker": "S2"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "，先放行三十六个，另外四个留在副侧区",
+      "normalized_expected": "先放行36个,另外4个留在复测区。"
+    },
+    {
+      "title": "数字值 · S1",
+      "expected": "6, 1, 4",
+      "actual": "6, 1",
+      "loc": {
+        "time": [
+          21.14,
+          25.66
+        ],
+        "speaker": "S1"
+      },
+      "kind": "数字值差异",
+      "node": "speech-1"
+    },
+    {
+      "title": "转写 · S1",
+      "expected": "复测安排在六月一号上午。修订版用第四版。",
+      "actual": "。副侧安排在6月1号上午,修订版用第四版。",
+      "loc": {
+        "time": [
+          21.14,
+          25.66
+        ],
+        "speaker": "S1"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "。副侧安排在六月一号上午，修订版用第四版。",
+      "normalized_expected": "复测安排在六月1号上午。修订版用第四版。"
+    }
+  ],
+  "seconds": 4.536,
+  "engine": "qwen3-asr"
+}

@@ -1,0 +1,161 @@
+{
+  "metrics": [
+    {
+      "label": "单元格值",
+      "value": 1.0,
+      "num": 400,
+      "den": 400,
+      "unit": "%",
+      "detail": "按工作表和 A1 地址比对标注字段"
+    },
+    {
+      "label": "合并区域跨度",
+      "value": 1.0,
+      "num": 283,
+      "den": 283,
+      "unit": "%",
+      "detail": "按合并起点核对跨行跨列"
+    },
+    {
+      "label": "公式及缓存值",
+      "value": 1.0,
+      "num": 10,
+      "den": 10,
+      "unit": "%",
+      "detail": "公式文本与原件缓存值都一致"
+    },
+    {
+      "label": "图内凭证号命中",
+      "value": 0.3888888888888889,
+      "num": 7,
+      "den": 18,
+      "unit": "%",
+      "detail": "比对完整编号，前后不能有字母、数字或连字符"
+    }
+  ],
+  "issues": [
+    {
+      "title": "E01 · 图内采样凭证",
+      "expected": "000271-71O",
+      "actual": "QX71 仪器 读数 批 次 隔离 EOI\n采样 凭证\n000271-710\n回 连 延 时\n+].487 ms\n工 位 LX-71A-01\nWAV\n窗口 200 ms AUTO RANGE ”现场 截图",
+      "loc": {
+        "sheet": "01批次隔离",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s2-drawing2"
+    },
+    {
+      "title": "E03 · 图内采样凭证",
+      "expected": "000273-71I",
+      "actual": "QX71 终端 回放 批 次 隔离 E03\n采样 凭证\n000273-71|\n回 连 延 时\n+].445 ms\nfit LX-71A-01\n[18:17] replay accepted channel C3\n[18:26] gate result: faz\nB4\nE03\n[18:32] event end",
+      "loc": {
+        "sheet": "01批次隔离",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s2-drawing3"
+    },
+    {
+      "title": "E04 · 图内采样凭证",
+      "expected": "000274-71O",
+      "actual": "QX71 仪器 读数 校准 夹具 E04\n采样 凭证\n000274-710\n回 连 延 时\n+].424 ms\n工 位 LX-71A-02\nN\\A YW\n窗口 200 ms AUTORANGE ”现场 截图",
+      "loc": {
+        "sheet": "02校准夹具",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s3-drawing2"
+    },
+    {
+      "title": "E06 · 图内采样凭证",
+      "expected": "000276-71I",
+      "actual": "QX71\n终端 回放 校准 夹具 E06\n采样 凭证\n000276-71|\n回 连 延 时\n+].382 ms\n工 位 LX-71A-02\n[18:18] replay accepted channel C3\n[18:27] gate result: faz\nB4\nE06\n[18:33] event end",
+      "loc": {
+        "sheet": "02校准夹具",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s3-drawing3"
+    },
+    {
+      "title": "E07 · 图内采样凭证",
+      "expected": "000277-71O",
+      "actual": "QX71 仪器 读数 冷 启动 £07\n采样 凭证\n000277-710\n回 连 延 时\n+1.361 ms\nfit LX-71A-03\nWAV\n窗口 200 ms AUTO RANGE ”现场 截图",
+      "loc": {
+        "sheet": "03冷启动",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s4-drawing2"
+    },
+    {
+      "title": "E09 · 图内采样凭证",
+      "expected": "000279-71I",
+      "actual": "QX71\n终端 回放 冷 启动 E09\n采样 凭证\n000279-71|\n回 连 延 时\n+1.3192 ms\nfit LX-71A-03\n[18:19] replay accepted channel C3\n[18:28] gate result: faz\nB4\n[18:34] event end\nE09",
+      "loc": {
+        "sheet": "03冷启动",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s4-drawing3"
+    },
+    {
+      "title": "E10 · 图内采样凭证",
+      "expected": "000280-71O",
+      "actual": "QX71 仪器 读数 温 循 抽验 £10\n采样 凭证\n000280-710\n回 连 延 时\n+].298 ms\n工 位 LX-71A-04\nVV In AY\n窗口 200 ms AUTORANGE ”现场 截图",
+      "loc": {
+        "sheet": "04温循抽验",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s5-drawing2"
+    },
+    {
+      "title": "E12 · 图内采样凭证",
+      "expected": "000282-71I",
+      "actual": "QX71 终端 回放 温 循 抽验 E12\n采样 凭证\n000282-7 11\n回 连 延 时\n+].256 ms\n工 位 LX-71A-04\n[18:20] replay accepted channel C3\n[18:29] gate result: faz\nB4\nE12\n[18:35] event end",
+      "loc": {
+        "sheet": "04温循抽验",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s5-drawing3"
+    },
+    {
+      "title": "E15 · 图内采样凭证",
+      "expected": "000285-71I",
+      "actual": "QX71 终端 回放 返工 复 测 E15\n采样 凭证\n000285-71|\n回 连 延 时\n+].193 ms\n通过\nfit LX-71A-05\n[18:21] replay accepted channel C3\n[18:30] gate result: 通过\nB4\nEIS\n[18:36] event end",
+      "loc": {
+        "sheet": "05返工复测",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s6-drawing3"
+    },
+    {
+      "title": "E16 · 图内采样凭证",
+      "expected": "000286-71O",
+      "actual": "QX71 仪器 读数 关闭 签 核 E16\n采样 凭证\n000286-710\n回 连 延 时\n+1.172 ms\n工 位 LX-71A-06\nMA\n窗口 200 ms AUTO RANGE ”现场 截图",
+      "loc": {
+        "sheet": "06关闭签核",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s7-drawing2"
+    },
+    {
+      "title": "E18 · 图内采样凭证",
+      "expected": "000288-71I",
+      "actual": "QX71 终端 回放 关闭 签 核 E18\n采样 凭证\n000288-7 11\n回 连 延 时\n+1.130 ms\n通过\nfit LX-71A-06\n[18:22] replay accepted channel C3\n[18:31] gate result: 通过\nB4\nE18\n[18:37] event end",
+      "loc": {
+        "sheet": "06关闭签核",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s7-drawing3"
+    }
+  ],
+  "seconds": 3.806,
+  "engine": null
+}

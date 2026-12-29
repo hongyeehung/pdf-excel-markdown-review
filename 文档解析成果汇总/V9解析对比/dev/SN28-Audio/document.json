@@ -1,0 +1,665 @@
+{
+  "schema_version": 1,
+  "source": "SN28-压力模块温循漂移争议-双人交接录音.wav",
+  "sections": [
+    "audio"
+  ],
+  "nodes": [
+    {
+      "id": "audio",
+      "kind": "document",
+      "source": {
+        "time": [
+          0,
+          27.47
+        ]
+      },
+      "text": "SN28-压力模块温循漂移争议-双人交接录音",
+      "data": {
+        "reading_order": [
+          "speech-1"
+        ]
+      }
+    },
+    {
+      "id": "speech-1",
+      "kind": "transcript",
+      "source": {
+        "time": [
+          0.328,
+          27.47
+        ],
+        "speaker": null
+      },
+      "text": "I counted 24 pressure modules when the shipment arrived. We can release 20 of them. Please leave 4 on the test bench. The latest reading was -0.15 kilopascals. Use the second fixture for the next test. It has already been calibrated. The receiving code IS007. Check the sticker before printing the report. I will send the summary after lunch. Then we can close the handoff.",
+      "data": {
+        "markdown": "**00:00.328–00:27.470**  \nI counted 24 pressure modules when the shipment arrived. We can release 20 of them. Please leave 4 on the test bench. The latest reading was -0.15 kilopascals. Use the second fixture for the next test. It has already been calibrated. The receiving code IS007. Check the sticker before printing the report. I will send the summary after lunch. Then we can close the handoff.",
+        "language": "en",
+        "language_probability": null,
+        "words": [
+          {
+            "text": "I",
+            "time": [
+              0.328,
+              0.648
+            ],
+            "probability": null
+          },
+          {
+            "text": " counted",
+            "time": [
+              0.648,
+              1.048
+            ],
+            "probability": null
+          },
+          {
+            "text": " 24",
+            "time": [
+              1.048,
+              1.528
+            ],
+            "probability": null
+          },
+          {
+            "text": " pressure",
+            "time": [
+              1.528,
+              2.008
+            ],
+            "probability": null
+          },
+          {
+            "text": " modules",
+            "time": [
+              2.008,
+              2.568
+            ],
+            "probability": null
+          },
+          {
+            "text": " when",
+            "time": [
+              2.568,
+              2.728
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              2.7279999999999998,
+              2.808
+            ],
+            "probability": null
+          },
+          {
+            "text": " shipment",
+            "time": [
+              2.808,
+              3.2880000000000003
+            ],
+            "probability": null
+          },
+          {
+            "text": " arrived",
+            "time": [
+              3.288,
+              4.167999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": ". We",
+            "time": [
+              4.168,
+              4.408
+            ],
+            "probability": null
+          },
+          {
+            "text": " can",
+            "time": [
+              4.408,
+              4.5680000000000005
+            ],
+            "probability": null
+          },
+          {
+            "text": " release",
+            "time": [
+              4.5680000000000005,
+              4.968000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " 20",
+            "time": [
+              4.968000000000001,
+              5.368
+            ],
+            "probability": null
+          },
+          {
+            "text": " of",
+            "time": [
+              5.368,
+              5.6080000000000005
+            ],
+            "probability": null
+          },
+          {
+            "text": " them",
+            "time": [
+              5.6080000000000005,
+              6.088000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": ". Please",
+            "time": [
+              6.088,
+              6.328
+            ],
+            "probability": null
+          },
+          {
+            "text": " leave",
+            "time": [
+              6.328,
+              6.648000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " 4",
+            "time": [
+              6.648000000000001,
+              6.888000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " on",
+            "time": [
+              6.888000000000001,
+              7.048000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              7.048000000000001,
+              7.208000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " test",
+            "time": [
+              7.207999999999999,
+              7.608
+            ],
+            "probability": null
+          },
+          {
+            "text": " bench",
+            "time": [
+              7.608,
+              8.488
+            ],
+            "probability": null
+          },
+          {
+            "text": ". The",
+            "time": [
+              8.488,
+              8.648
+            ],
+            "probability": null
+          },
+          {
+            "text": " latest",
+            "time": [
+              8.648,
+              9.048
+            ],
+            "probability": null
+          },
+          {
+            "text": " reading",
+            "time": [
+              9.048,
+              9.368
+            ],
+            "probability": null
+          },
+          {
+            "text": " was",
+            "time": [
+              9.368,
+              9.528
+            ],
+            "probability": null
+          },
+          {
+            "text": " minus",
+            "time": [
+              9.528,
+              9.927999999999999
+            ],
+            "probability": null
+          },
+          {
+            "text": " 0.15",
+            "time": [
+              9.927999999999999,
+              11.128
+            ],
+            "probability": null
+          },
+          {
+            "text": " kilopascals",
+            "time": [
+              11.128,
+              12.648
+            ],
+            "probability": null
+          },
+          {
+            "text": ". Use",
+            "time": [
+              12.648,
+              12.888
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              12.888,
+              13.048
+            ],
+            "probability": null
+          },
+          {
+            "text": " second",
+            "time": [
+              13.048,
+              13.448
+            ],
+            "probability": null
+          },
+          {
+            "text": " fixture",
+            "time": [
+              13.448,
+              14.008000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " for",
+            "time": [
+              14.008000000000001,
+              14.168000000000001
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              14.168,
+              14.328
+            ],
+            "probability": null
+          },
+          {
+            "text": " next",
+            "time": [
+              14.328,
+              14.568
+            ],
+            "probability": null
+          },
+          {
+            "text": " test",
+            "time": [
+              14.567999999999998,
+              15.288
+            ],
+            "probability": null
+          },
+          {
+            "text": ". It",
+            "time": [
+              15.288,
+              15.448
+            ],
+            "probability": null
+          },
+          {
+            "text": " has",
+            "time": [
+              15.448,
+              15.688
+            ],
+            "probability": null
+          },
+          {
+            "text": " already",
+            "time": [
+              15.687999999999999,
+              16.168000000000003
+            ],
+            "probability": null
+          },
+          {
+            "text": " been",
+            "time": [
+              16.168,
+              16.328
+            ],
+            "probability": null
+          },
+          {
+            "text": " calibrated",
+            "time": [
+              16.328,
+              17.528
+            ],
+            "probability": null
+          },
+          {
+            "text": ". The",
+            "time": [
+              17.528,
+              17.688
+            ],
+            "probability": null
+          },
+          {
+            "text": " receiving",
+            "time": [
+              17.688,
+              18.248
+            ],
+            "probability": null
+          },
+          {
+            "text": " code",
+            "time": [
+              18.248,
+              18.488
+            ],
+            "probability": null
+          },
+          {
+            "text": " is",
+            "time": [
+              18.488,
+              18.648
+            ],
+            "probability": null
+          },
+          {
+            "text": " 007",
+            "time": [
+              18.648,
+              20.087999999999997
+            ],
+            "probability": null
+          },
+          {
+            "text": ". Check",
+            "time": [
+              20.087999999999997,
+              20.328
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              20.328,
+              20.488
+            ],
+            "probability": null
+          },
+          {
+            "text": " sticker",
+            "time": [
+              20.488,
+              20.968
+            ],
+            "probability": null
+          },
+          {
+            "text": " before",
+            "time": [
+              20.968,
+              21.208
+            ],
+            "probability": null
+          },
+          {
+            "text": " printing",
+            "time": [
+              21.208000000000002,
+              21.768
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              21.768,
+              21.928
+            ],
+            "probability": null
+          },
+          {
+            "text": " report",
+            "time": [
+              21.928,
+              22.728
+            ],
+            "probability": null
+          },
+          {
+            "text": ". I",
+            "time": [
+              22.728,
+              22.888
+            ],
+            "probability": null
+          },
+          {
+            "text": " will",
+            "time": [
+              22.887999999999998,
+              23.127999999999997
+            ],
+            "probability": null
+          },
+          {
+            "text": " send",
+            "time": [
+              23.127999999999997,
+              23.368
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              23.368,
+              23.447999999999997
+            ],
+            "probability": null
+          },
+          {
+            "text": " summary",
+            "time": [
+              23.447999999999997,
+              24.087999999999997
+            ],
+            "probability": null
+          },
+          {
+            "text": " after",
+            "time": [
+              24.087999999999997,
+              24.407999999999998
+            ],
+            "probability": null
+          },
+          {
+            "text": " lunch",
+            "time": [
+              24.407999999999998,
+              25.208
+            ],
+            "probability": null
+          },
+          {
+            "text": ". Then",
+            "time": [
+              25.208,
+              25.448
+            ],
+            "probability": null
+          },
+          {
+            "text": " we",
+            "time": [
+              25.448,
+              25.608
+            ],
+            "probability": null
+          },
+          {
+            "text": " can",
+            "time": [
+              25.608,
+              25.768
+            ],
+            "probability": null
+          },
+          {
+            "text": " close",
+            "time": [
+              25.768,
+              26.088
+            ],
+            "probability": null
+          },
+          {
+            "text": " the",
+            "time": [
+              26.088,
+              26.248
+            ],
+            "probability": null
+          },
+          {
+            "text": " handoff.",
+            "time": [
+              26.248,
+              27.208000000000002
+            ],
+            "probability": null
+          }
+        ],
+        "raw_text": "I counted 24 pressure modules when the shipment arrived. We can release 20 of them. Please leave 4 on the test bench. The latest reading was minus 0.15 kilopascals. Use the second fixture for the next test. It has already been calibrated. The receiving code is 007. Check the sticker before printing the report. I will send the summary after lunch. Then we can close the handoff.",
+        "numbers": [
+          {
+            "start": 10,
+            "end": 12,
+            "spelling": "24",
+            "value": "24",
+            "kind": "integer"
+          },
+          {
+            "start": 72,
+            "end": 74,
+            "spelling": "20",
+            "value": "20",
+            "kind": "integer"
+          },
+          {
+            "start": 97,
+            "end": 98,
+            "spelling": "4",
+            "value": "4",
+            "kind": "integer"
+          },
+          {
+            "start": 141,
+            "end": 151,
+            "spelling": "minus 0.15",
+            "value": "-0.15",
+            "kind": "decimal"
+          },
+          {
+            "start": 258,
+            "end": 264,
+            "spelling": "is 007",
+            "value": "IS007",
+            "kind": "id"
+          }
+        ],
+        "contextual_decode": false
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "audio",
+      "type": "contains",
+      "to": "speech-1",
+      "evidence": {}
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "Audio",
+    "duration": 27.47,
+    "sample_rate": 16000,
+    "source_channels": 1,
+    "engine": "parakeet-v2",
+    "engine_version": "0.6.13",
+    "model": "parakeet-v2",
+    "speakers": null,
+    "profile": "bilingual",
+    "vad_tracks": [
+      {
+        "speaker": null,
+        "original": [
+          [
+            0.328,
+            27.47
+          ]
+        ],
+        "clips": [
+          [
+            0.328,
+            27.47
+          ]
+        ],
+        "detector_gains": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  }
+}

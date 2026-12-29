@@ -1,0 +1,124 @@
+{
+  "metrics": [
+    {
+      "label": "字段逐格匹配",
+      "value": 1.0,
+      "num": 1296,
+      "den": 1296,
+      "unit": "%",
+      "detail": "按行列位置比较精确字符串"
+    },
+    {
+      "label": "物理行区间",
+      "value": 1.0,
+      "num": 180,
+      "den": 180,
+      "unit": "%",
+      "detail": ""
+    },
+    {
+      "label": "行列尺寸",
+      "value": 1.0,
+      "num": 2,
+      "den": 2,
+      "unit": "%",
+      "detail": "含表头，实际 180 × 11，GT 180 × 11"
+    },
+    {
+      "label": "分段表头定位",
+      "value": 0.0,
+      "num": 0,
+      "den": 6,
+      "unit": "%",
+      "detail": "独立表格起始行与 GT 段表头一致"
+    }
+  ],
+  "issues": [
+    {
+      "title": "EVENT-01 · 分段表头",
+      "expected": "event_id | stamp | lot | reading | reading | stage | state | note | aux",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          5,
+          5
+        ],
+        "record": 5
+      },
+      "kind": "逻辑分段",
+      "node": "record-5"
+    },
+    {
+      "title": "EVENT-02 · 分段表头",
+      "expected": "event_id | stamp | lot | reading | reading | stage | state | note | aux",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          52,
+          52
+        ],
+        "record": 38
+      },
+      "kind": "逻辑分段",
+      "node": "record-38"
+    },
+    {
+      "title": "EVENT-03 · 分段表头",
+      "expected": "event_id | stamp | lot | reading | reading | stage | state | note | aux",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          99,
+          99
+        ],
+        "record": 71
+      },
+      "kind": "逻辑分段",
+      "node": "record-71"
+    },
+    {
+      "title": "FLOW · 分段表头",
+      "expected": "flow_key | event_id | issue_lot | action | qty_raw | operator | handoff_note",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          146,
+          146
+        ],
+        "record": 104
+      },
+      "kind": "逻辑分段",
+      "node": "record-104"
+    },
+    {
+      "title": "CORRECTION · 分段表头",
+      "expected": "revision | event_id | old_status | new_status | reviewer | reason",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          200,
+          200
+        ],
+        "record": 149
+      },
+      "kind": "逻辑分段",
+      "node": "record-149"
+    },
+    {
+      "title": "CONTROL · 分段表头",
+      "expected": "key | raw_count | comment",
+      "actual": "解析结果并入总表",
+      "loc": {
+        "lines": [
+          233,
+          233
+        ],
+        "record": 176
+      },
+      "kind": "逻辑分段",
+      "node": "record-176"
+    }
+  ],
+  "seconds": 0.029,
+  "engine": null
+}

@@ -1,0 +1,956 @@
+{
+  "schema_version": 1,
+  "source": "SN28-压力模块温循漂移争议-终端多页转存.txt",
+  "sections": [
+    "text"
+  ],
+  "nodes": [
+    {
+      "id": "text",
+      "kind": "document",
+      "source": {
+        "file": "SN28-压力模块温循漂移争议-终端多页转存.txt"
+      },
+      "text": "SN28-压力模块温循漂移争议-终端多页转存",
+      "data": {
+        "reading_order": [
+          "lines-1-1",
+          "lines-3-6",
+          "lines-8-8",
+          "lines-10-11",
+          "lines-13-26",
+          "lines-27-27",
+          "lines-29-34",
+          "lines-36-37",
+          "lines-38-38",
+          "lines-40-40",
+          "lines-42-43",
+          "lines-45-57",
+          "lines-58-58",
+          "lines-60-65",
+          "lines-67-72",
+          "lines-74-75",
+          "lines-76-76",
+          "lines-78-78",
+          "lines-80-81",
+          "lines-83-96",
+          "lines-97-97",
+          "lines-99-104",
+          "lines-106-107",
+          "lines-108-108",
+          "lines-110-110",
+          "lines-112-113",
+          "lines-115-127",
+          "lines-128-128",
+          "lines-130-135",
+          "lines-137-142",
+          "lines-144-145"
+        ]
+      }
+    },
+    {
+      "id": "lines-1-1",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          1,
+          1
+        ]
+      },
+      "text": "压力模块温循漂移争议　产线终端打印转存",
+      "data": {
+        "role": "heading",
+        "markdown": "## 压力模块温循漂移争议　产线终端打印转存"
+      }
+    },
+    {
+      "id": "lines-3-6",
+      "kind": "code",
+      "source": {
+        "lines": [
+          3,
+          6
+        ]
+      },
+      "text": "主单\tMR-SN-280226-11\n当班修订\tD3\n已撤销修订\tD1\n终端编码\t见文件清单",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n主单\tMR-SN-280226-11\n当班修订\tD3\n已撤销修订\tD1\n终端编码\t见文件清单\n```"
+      }
+    },
+    {
+      "id": "lines-8-8",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          8,
+          8
+        ]
+      },
+      "text": "一、放行前巡检",
+      "data": {
+        "role": "heading",
+        "markdown": "## 一、放行前巡检"
+      }
+    },
+    {
+      "id": "lines-10-11",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          10,
+          11
+        ]
+      },
+      "text": "来料样品可共用油路，放行记录以每只模块为单位。\n下方为同页拼接记录，右栏的回读序号沿用仪器值。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "来料样品可共用油路，放行记录以每只模块为单位。下方为同页拼接记录，右栏的回读序号沿用仪器值。"
+      }
+    },
+    {
+      "id": "lines-13-26",
+      "kind": "code",
+      "source": {
+        "lines": [
+          13,
+          26
+        ]
+      },
+      "text": "========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n01/01       LS-28R-0100          隔离         RF-000         E01         批次隔离\n01/02                                         RF-001         E02         批次隔离\n01/03       LS-28R-0102          复验         RF-002         E03         批次隔离\n            延续上一格                                                   夜班复核\n01/04       LS-28R-0103          隔离         RF-003         E04         校准夹具\n01/05       LS-28R-0104          待签         RF-004         E05         校准夹具\n01/06                                         RF-005         E06         校准夹具\n            延续上一格                                                   夜班复核\n01/07       LS-28R-0106          隔离         RF-006         E07         冷启动\n========================================================================================\n备注：D1  仅供追溯  此页以 D3 为准。",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n01/01       LS-28R-0100          隔离         RF-000         E01         批次隔离\n01/02                                         RF-001         E02         批次隔离\n01/03       LS-28R-0102          复验         RF-002         E03         批次隔离\n            延续上一格                                                   夜班复核\n01/04       LS-28R-0103          隔离         RF-003         E04         校准夹具\n01/05       LS-28R-0104          待签         RF-004         E05         校准夹具\n01/06                                         RF-005         E06         校准夹具\n            延续上一格                                                   夜班复核\n01/07       LS-28R-0106          隔离         RF-006         E07         冷启动\n========================================================================================\n备注：D1  仅供追溯  此页以 D3 为准。\n```"
+      }
+    },
+    {
+      "id": "lines-27-27",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "text": "注：跨页重复了同一处告警，批次数字没有累加。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "注：跨页重复了同一处告警，批次数字没有累加。"
+      }
+    },
+    {
+      "id": "lines-29-34",
+      "kind": "code",
+      "source": {
+        "lines": [
+          29,
+          34
+        ]
+      },
+      "text": "[08:04] station  open  /queue/SN28/01\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[08:16] station  close  status=[D3]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "````text\n[08:04] station  open  /queue/SN28/01\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[08:16] station  close  status=[D3]\n````"
+      }
+    },
+    {
+      "id": "lines-36-37",
+      "kind": "code",
+      "source": {
+        "lines": [
+          36,
+          37
+        ]
+      },
+      "text": "页脚\t01 / 04\n装订键\tSN28.01",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n页脚\t01 / 04\n装订键\tSN28.01\n```"
+      }
+    },
+    {
+      "id": "lines-38-38",
+      "kind": "break",
+      "source": {
+        "lines": [
+          38,
+          38
+        ]
+      },
+      "text": "\f",
+      "data": {
+        "role": "break",
+        "markdown": "---"
+      }
+    },
+    {
+      "id": "lines-40-40",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          40,
+          40
+        ]
+      },
+      "text": "二、回读核验",
+      "data": {
+        "role": "heading",
+        "markdown": "## 二、回读核验"
+      }
+    },
+    {
+      "id": "lines-42-43",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          42,
+          43
+        ]
+      },
+      "text": "二号夹具的刻度清单以复测确认为准。\n下方为同页拼接记录，右栏的回读序号沿用仪器值。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "二号夹具的刻度清单以复测确认为准。下方为同页拼接记录，右栏的回读序号沿用仪器值。"
+      }
+    },
+    {
+      "id": "lines-45-57",
+      "kind": "code",
+      "source": {
+        "lines": [
+          45,
+          57
+        ]
+      },
+      "text": "========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n02/01       LS-28R-0200          隔离         RF-005         E06         校准夹具\n02/02                                         RF-006         E07         冷启动\n02/03       LS-28R-0202          复验         RF-007         E08         冷启动\n            延续上一格                                                   夜班复核\n02/04       LS-28R-0203          隔离         RF-008         E09         冷启动\n02/05       LS-28R-0204          待签         RF-009         E10         温循抽验\n02/06                                         RF-010         E11         温循抽验\n            延续上一格                                                   夜班复核\n02/07       LS-28R-0206          隔离         RF-011         E12         温循抽验\n备注：D1  仅供追溯  此页以 D3 为准。",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n02/01       LS-28R-0200          隔离         RF-005         E06         校准夹具\n02/02                                         RF-006         E07         冷启动\n02/03       LS-28R-0202          复验         RF-007         E08         冷启动\n            延续上一格                                                   夜班复核\n02/04       LS-28R-0203          隔离         RF-008         E09         冷启动\n02/05       LS-28R-0204          待签         RF-009         E10         温循抽验\n02/06                                         RF-010         E11         温循抽验\n            延续上一格                                                   夜班复核\n02/07       LS-28R-0206          隔离         RF-011         E12         温循抽验\n备注：D1  仅供追溯  此页以 D3 为准。\n```"
+      }
+    },
+    {
+      "id": "lines-58-58",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          58,
+          58
+        ]
+      },
+      "text": "注：跨页重复了同一处告警，批次数字没有累加。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "注：跨页重复了同一处告警，批次数字没有累加。"
+      }
+    },
+    {
+      "id": "lines-60-65",
+      "kind": "code",
+      "source": {
+        "lines": [
+          60,
+          65
+        ]
+      },
+      "text": "[09:04] station  open  /queue/SN28/02\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[09:16] station  close  status=[D3]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "````text\n[09:04] station  open  /queue/SN28/02\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[09:16] station  close  status=[D3]\n````"
+      }
+    },
+    {
+      "id": "lines-67-72",
+      "kind": "code",
+      "source": {
+        "lines": [
+          67,
+          72
+        ]
+      },
+      "text": "SN28/交接台/\n    |-- 原读数/\n    |   |-- 009-A[初检].txt\n    |   `-- 009-A(重采).csv\n    `-- 夜班签核/\n        `-- 06.09 - 特批 01.md",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nSN28/交接台/\n    |-- 原读数/\n    |   |-- 009-A[初检].txt\n    |   `-- 009-A(重采).csv\n    `-- 夜班签核/\n        `-- 06.09 - 特批 01.md\n```"
+      }
+    },
+    {
+      "id": "lines-74-75",
+      "kind": "code",
+      "source": {
+        "lines": [
+          74,
+          75
+        ]
+      },
+      "text": "页脚\t02 / 04\n装订键\tSN28.02",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n页脚\t02 / 04\n装订键\tSN28.02\n```"
+      }
+    },
+    {
+      "id": "lines-76-76",
+      "kind": "break",
+      "source": {
+        "lines": [
+          76,
+          76
+        ]
+      },
+      "text": "\f",
+      "data": {
+        "role": "break",
+        "markdown": "---"
+      }
+    },
+    {
+      "id": "lines-78-78",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          78,
+          78
+        ]
+      },
+      "text": "三、待确认批次",
+      "data": {
+        "role": "heading",
+        "markdown": "## 三、待确认批次"
+      }
+    },
+    {
+      "id": "lines-80-81",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          80,
+          81
+        ]
+      },
+      "text": "供应商签章仅确认实到，隔离解除须质量员另签。\n下方为同页拼接记录，右栏的回读序号沿用仪器值。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "供应商签章仅确认实到，隔离解除须质量员另签。下方为同页拼接记录，右栏的回读序号沿用仪器值。"
+      }
+    },
+    {
+      "id": "lines-83-96",
+      "kind": "code",
+      "source": {
+        "lines": [
+          83,
+          96
+        ]
+      },
+      "text": "========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n03/01       LS-28R-0300          隔离         RF-010         E11         温循抽验\n03/02                                         RF-011         E12         温循抽验\n03/03       LS-28R-0302          复验         RF-012         E13         返工复测\n            延续上一格                                                   夜班复核\n03/04       LS-28R-0303          隔离         RF-013         E14         返工复测\n03/05       LS-28R-0304          待签         RF-014         E15         返工复测\n03/06                                         RF-015         E16         关闭签核\n            延续上一格                                                   夜班复核\n03/07       LS-28R-0306          隔离         RF-016         E17         关闭签核\n========================================================================================\n备注：D1  仅供追溯  此页以 D3 为准。",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n03/01       LS-28R-0300          隔离         RF-010         E11         温循抽验\n03/02                                         RF-011         E12         温循抽验\n03/03       LS-28R-0302          复验         RF-012         E13         返工复测\n            延续上一格                                                   夜班复核\n03/04       LS-28R-0303          隔离         RF-013         E14         返工复测\n03/05       LS-28R-0304          待签         RF-014         E15         返工复测\n03/06                                         RF-015         E16         关闭签核\n            延续上一格                                                   夜班复核\n03/07       LS-28R-0306          隔离         RF-016         E17         关闭签核\n========================================================================================\n备注：D1  仅供追溯  此页以 D3 为准。\n```"
+      }
+    },
+    {
+      "id": "lines-97-97",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "text": "注：跨页重复了同一处告警，批次数字没有累加。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "注：跨页重复了同一处告警，批次数字没有累加。"
+      }
+    },
+    {
+      "id": "lines-99-104",
+      "kind": "code",
+      "source": {
+        "lines": [
+          99,
+          104
+        ]
+      },
+      "text": "[10:04] station  open  /queue/SN28/03\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[10:16] station  close  status=[D3]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "````text\n[10:04] station  open  /queue/SN28/03\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[10:16] station  close  status=[D3]\n````"
+      }
+    },
+    {
+      "id": "lines-106-107",
+      "kind": "code",
+      "source": {
+        "lines": [
+          106,
+          107
+        ]
+      },
+      "text": "页脚\t03 / 04\n装订键\tSN28.03",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n页脚\t03 / 04\n装订键\tSN28.03\n```"
+      }
+    },
+    {
+      "id": "lines-108-108",
+      "kind": "break",
+      "source": {
+        "lines": [
+          108,
+          108
+        ]
+      },
+      "text": "\f",
+      "data": {
+        "role": "break",
+        "markdown": "---"
+      }
+    },
+    {
+      "id": "lines-110-110",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          110,
+          110
+        ]
+      },
+      "text": "四、复签与归档",
+      "data": {
+        "role": "heading",
+        "markdown": "## 四、复签与归档"
+      }
+    },
+    {
+      "id": "lines-112-113",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          112,
+          113
+        ]
+      },
+      "text": "来料样品可共用油路，放行记录以每只模块为单位。\n下方为同页拼接记录，右栏的回读序号沿用仪器值。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "来料样品可共用油路，放行记录以每只模块为单位。下方为同页拼接记录，右栏的回读序号沿用仪器值。"
+      }
+    },
+    {
+      "id": "lines-115-127",
+      "kind": "code",
+      "source": {
+        "lines": [
+          115,
+          127
+        ]
+      },
+      "text": "========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n04/01       LS-28R-0400          隔离         RF-015         E16         关闭签核\n04/02                                         RF-016         E17         关闭签核\n04/03       LS-28R-0402          复验         RF-017         E18         关闭签核\n            延续上一格                                                   夜班复核\n04/04       LS-28R-0403          隔离         RF-000         E01         批次隔离\n04/05       LS-28R-0404          待签         RF-001         E02         批次隔离\n04/06                                         RF-002         E03         批次隔离\n            延续上一格                                                   夜班复核\n04/07       LS-28R-0406          隔离         RF-003         E04         校准夹具\n备注：D1  仅供追溯  此页以 D3 为准。",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\n========================================================================================\n位置        料箱                 判定         回读槽位       凭证        工序\n========================================================================================\n04/01       LS-28R-0400          隔离         RF-015         E16         关闭签核\n04/02                                         RF-016         E17         关闭签核\n04/03       LS-28R-0402          复验         RF-017         E18         关闭签核\n            延续上一格                                                   夜班复核\n04/04       LS-28R-0403          隔离         RF-000         E01         批次隔离\n04/05       LS-28R-0404          待签         RF-001         E02         批次隔离\n04/06                                         RF-002         E03         批次隔离\n            延续上一格                                                   夜班复核\n04/07       LS-28R-0406          隔离         RF-003         E04         校准夹具\n备注：D1  仅供追溯  此页以 D3 为准。\n```"
+      }
+    },
+    {
+      "id": "lines-128-128",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          128,
+          128
+        ]
+      },
+      "text": "注：跨页重复了同一处告警，批次数字没有累加。",
+      "data": {
+        "role": "paragraph",
+        "markdown": "注：跨页重复了同一处告警，批次数字没有累加。"
+      }
+    },
+    {
+      "id": "lines-130-135",
+      "kind": "code",
+      "source": {
+        "lines": [
+          130,
+          135
+        ]
+      },
+      "text": "[11:04] station  open  /queue/SN28/04\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[11:16] station  close  status=[D3]",
+      "data": {
+        "role": "verbatim",
+        "markdown": "````text\n[11:04] station  open  /queue/SN28/04\n    [INFO] ref=\"MR-SN-280226-11\"  token=`warn|hold`\n    > 一、通讯回放：这是终端日志内的一条消息\n    ------ trace boundary ------\n    args: --wrapper ```     保存两侧引号\n[11:16] station  close  status=[D3]\n````"
+      }
+    },
+    {
+      "id": "lines-137-142",
+      "kind": "code",
+      "source": {
+        "lines": [
+          137,
+          142
+        ]
+      },
+      "text": "SN28/交接台/\n    |-- 原读数/\n    |   |-- 009-A[初检].txt\n    |   `-- 009-A(重采).csv\n    `-- 夜班签核/\n        `-- 06.09 - 特批 01.md",
+      "data": {
+        "role": "verbatim",
+        "markdown": "```text\nSN28/交接台/\n    |-- 原读数/\n    |   |-- 009-A[初检].txt\n    |   `-- 009-A(重采).csv\n    `-- 夜班签核/\n        `-- 06.09 - 特批 01.md\n```"
+      }
+    },
+    {
+      "id": "lines-144-145",
+      "kind": "code",
+      "source": {
+        "lines": [
+          144,
+          145
+        ]
+      },
+      "text": "页脚\t04 / 04\n装订键\tSN28.04",
+      "data": {
+        "role": "field_group",
+        "markdown": "```text\n页脚\t04 / 04\n装订键\tSN28.04\n```"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-1-1",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-3-6",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-8-8",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-10-11",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-13-26",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-27-27",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-29-34",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-36-37",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-38-38",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-40-40",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-42-43",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-45-57",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-58-58",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-60-65",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-67-72",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-74-75",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-76-76",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-78-78",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-80-81",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-83-96",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-97-97",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-99-104",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-106-107",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-108-108",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-110-110",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-112-113",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-115-127",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-128-128",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-130-135",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-137-142",
+      "evidence": {}
+    },
+    {
+      "from": "text",
+      "type": "contains",
+      "to": "lines-144-145",
+      "evidence": {}
+    },
+    {
+      "from": "lines-1-1",
+      "type": "precedes",
+      "to": "lines-3-6",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-3-6",
+      "type": "precedes",
+      "to": "lines-8-8",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-8-8",
+      "type": "precedes",
+      "to": "lines-10-11",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-10-11",
+      "type": "precedes",
+      "to": "lines-13-26",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-13-26",
+      "type": "precedes",
+      "to": "lines-27-27",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-27-27",
+      "type": "precedes",
+      "to": "lines-29-34",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-29-34",
+      "type": "precedes",
+      "to": "lines-36-37",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-36-37",
+      "type": "precedes",
+      "to": "lines-38-38",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-38-38",
+      "type": "precedes",
+      "to": "lines-40-40",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-40-40",
+      "type": "precedes",
+      "to": "lines-42-43",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-42-43",
+      "type": "precedes",
+      "to": "lines-45-57",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-45-57",
+      "type": "precedes",
+      "to": "lines-58-58",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-58-58",
+      "type": "precedes",
+      "to": "lines-60-65",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-60-65",
+      "type": "precedes",
+      "to": "lines-67-72",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-67-72",
+      "type": "precedes",
+      "to": "lines-74-75",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-74-75",
+      "type": "precedes",
+      "to": "lines-76-76",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-76-76",
+      "type": "precedes",
+      "to": "lines-78-78",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-78-78",
+      "type": "precedes",
+      "to": "lines-80-81",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-80-81",
+      "type": "precedes",
+      "to": "lines-83-96",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-83-96",
+      "type": "precedes",
+      "to": "lines-97-97",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-97-97",
+      "type": "precedes",
+      "to": "lines-99-104",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-99-104",
+      "type": "precedes",
+      "to": "lines-106-107",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-106-107",
+      "type": "precedes",
+      "to": "lines-108-108",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-108-108",
+      "type": "precedes",
+      "to": "lines-110-110",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-110-110",
+      "type": "precedes",
+      "to": "lines-112-113",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-112-113",
+      "type": "precedes",
+      "to": "lines-115-127",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-115-127",
+      "type": "precedes",
+      "to": "lines-128-128",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-128-128",
+      "type": "precedes",
+      "to": "lines-130-135",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-130-135",
+      "type": "precedes",
+      "to": "lines-137-142",
+      "evidence": {
+        "scope": "text"
+      }
+    },
+    {
+      "from": "lines-137-142",
+      "type": "precedes",
+      "to": "lines-144-145",
+      "evidence": {
+        "scope": "text"
+      }
+    }
+  ],
+  "warnings": [
+    {
+      "code": "encoding_inferred",
+      "encoding": "gb18030"
+    }
+  ],
+  "metadata": {
+    "format": "TXT",
+    "encoding": "gb18030",
+    "physical_lines": 145
+  }
+}

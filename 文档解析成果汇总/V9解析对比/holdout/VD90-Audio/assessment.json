@@ -1,0 +1,95 @@
+{
+  "metrics": [
+    {
+      "label": "中文 CER（原始）",
+      "value": 0.014285714285714285,
+      "num": 1,
+      "den": 70,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "中文 CER（数字归一）",
+      "value": 0.014285714285714285,
+      "num": 1,
+      "den": 70,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "中英混读 MER（原始）",
+      "value": 0.0,
+      "num": 0,
+      "den": 35,
+      "unit": "%",
+      "detail": "按 GT 时间窗对齐，越低越好"
+    },
+    {
+      "label": "中英混读 MER（数字归一）",
+      "value": 0.0,
+      "num": 0,
+      "den": 31,
+      "unit": "%",
+      "detail": "前后同样归一数字，越低越好"
+    },
+    {
+      "label": "数字值 F1",
+      "value": 0.6,
+      "num": 6,
+      "den": 10,
+      "unit": "%",
+      "detail": "按片段核对小数、正负号、前导零及字母编号",
+      "matched": 3,
+      "predicted": 4,
+      "expected": 6
+    }
+  ],
+  "issues": [
+    {
+      "title": "转写 · S1",
+      "expected": "双路测量站已经换型。早班有三十台可以进入核验。",
+      "actual": "双路测量站已经换型,早班有30台可以进入合验",
+      "loc": {
+        "time": [
+          0.42,
+          5.69
+        ],
+        "speaker": "S1"
+      },
+      "kind": "转写差异",
+      "node": "speech-1",
+      "raw_actual": "双路测量站已经换型，早班有三十台可以进入合验",
+      "normalized_expected": "双路测量站已经换型。早班有30台可以进入核验。"
+    },
+    {
+      "title": "数字值 · S2",
+      "expected": "2",
+      "actual": "1",
+      "loc": {
+        "time": [
+          6.08,
+          10.14
+        ],
+        "speaker": "S2"
+      },
+      "kind": "数字值差异",
+      "node": "speech-1"
+    },
+    {
+      "title": "数字值 · S1",
+      "expected": "3, 1",
+      "actual": null,
+      "loc": {
+        "time": [
+          21.67,
+          25.59
+        ],
+        "speaker": "S1"
+      },
+      "kind": "数字值差异",
+      "node": "speech-1"
+    }
+  ],
+  "seconds": 3.251,
+  "engine": "qwen3-asr"
+}

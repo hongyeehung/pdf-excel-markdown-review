@@ -1,0 +1,3159 @@
+{
+  "schema_version": 1,
+  "source": "VD90-双路测量站换型后重新验证-现场复核与交接.md",
+  "sections": [
+    "md"
+  ],
+  "nodes": [
+    {
+      "id": "md",
+      "kind": "document",
+      "source": {
+        "file": "VD90-双路测量站换型后重新验证-现场复核与交接.md"
+      },
+      "text": "VD90-双路测量站换型后重新验证-现场复核与交接",
+      "data": {
+        "reading_order": [
+          "md-1",
+          "md-2",
+          "md-5",
+          "md-8",
+          "md-11",
+          "md-19",
+          "md-22",
+          "md-44",
+          "md-80",
+          "md-130",
+          "md-133",
+          "md-134",
+          "md-149",
+          "md-150",
+          "md-151",
+          "md-154",
+          "md-157",
+          "md-160",
+          "md-163",
+          "md-166",
+          "md-169",
+          "md-170",
+          "md-173",
+          "md-176",
+          "md-179",
+          "md-182",
+          "md-185",
+          "definitions-135"
+        ]
+      }
+    },
+    {
+      "id": "md-1",
+      "kind": "metadata",
+      "source": {
+        "lines": [
+          1,
+          17
+        ]
+      },
+      "text": "---\ntitle: 双路测量站换型后重新验证\norder: VF-VD-280903-04\nowner: Quality / 复签\nversions:\n  previous: R07\n  active: R09\n  floor: '007'\nrouting:\n- station: inbound\n  review: true\n- station: lab\n  review: false\nnotes: '审批记录下附两级处置。\n\n  保留签核图的地面坐标。'\n---",
+      "data": {
+        "role": "front_matter",
+        "token": {
+          "type": "front_matter",
+          "content": "title: 双路测量站换型后重新验证\norder: VF-VD-280903-04\nowner: Quality / 复签\nversions:\n  previous: R07\n  active: R09\n  floor: '007'\nrouting:\n- station: inbound\n  review: true\n- station: lab\n  review: false\nnotes: '审批记录下附两级处置。\n\n  保留签核图的地面坐标。'",
+          "markup": "---",
+          "map": [
+            0,
+            17
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-2",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "text": "# 双路测量站换型后重新验证",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h1",
+          "markup": "#",
+          "map": [
+            18,
+            19
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "双路测量站换型后重新验证",
+          "map": [
+            18,
+            19
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "双路测量站换型后重新验证"
+            }
+          ]
+        },
+        "anchor": "双路测量站换型后重新验证"
+      }
+    },
+    {
+      "id": "md-5",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          21,
+          21
+        ]
+      },
+      "text": "主单 `VF-VD-280903-04`。交接台账保留前一班参数。有效值须按签发修订、适用批次和当班签核共同确认。 此记录含运行手册、终端摘录和复签证据。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            20,
+            21
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "主单 `VF-VD-280903-04`。交接台账保留前一班参数。有效值须按签发修订、适用批次和当班签核共同确认。 此记录含运行手册、终端摘录和复签证据。",
+          "map": [
+            20,
+            21
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "主单 "
+            },
+            {
+              "type": "code_inline",
+              "tag": "code",
+              "content": "VF-VD-280903-04",
+              "markup": "`"
+            },
+            {
+              "type": "text",
+              "content": "。交接台账保留前一班参数。有效值须按签发修订、适用批次和当班签核共同确认。 此记录含运行手册、终端摘录和复签证据。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-8",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          23,
+          24
+        ]
+      },
+      "text": "核对路线\n--------",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "-",
+          "map": [
+            22,
+            24
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "核对路线",
+          "map": [
+            22,
+            23
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "核对路线"
+            }
+          ]
+        },
+        "anchor": "核对路线"
+      }
+    },
+    {
+      "id": "md-11",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          26,
+          28
+        ]
+      },
+      "text": "> 先读 [回放][tail]，再对照 [批准联][approval]。\n>\n> 右栏记录早班复验。",
+      "data": {
+        "role": "blockquote",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            25,
+            28
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-12",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          26,
+          26
+        ]
+      },
+      "text": "> 先读 [回放][tail]，再对照 [批准联][approval]。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            25,
+            26
+          ]
+        },
+        "depth": 1,
+        "inline": {
+          "type": "inline",
+          "content": "先读 [回放][tail]，再对照 [批准联][approval]。",
+          "map": [
+            25,
+            26
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "先读 "
+            },
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "%E9%99%84%E4%BB%B6/E18%20%E7%BB%88%E7%AB%AF%E5%9B%9E%E6%94%BE.png",
+                "title": "回放截图"
+              }
+            },
+            {
+              "type": "text",
+              "content": "回放"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": "，再对照 "
+            },
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "%E9%99%84%E4%BB%B6/E10%20%E4%BB%AA%E5%99%A8%E8%AF%BB%E6%95%B0.png",
+                "title": "批准联"
+              }
+            },
+            {
+              "type": "text",
+              "content": "批准联"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-15",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          28,
+          28
+        ]
+      },
+      "text": "> 右栏记录早班复验。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            27,
+            28
+          ]
+        },
+        "depth": 1,
+        "inline": {
+          "type": "inline",
+          "content": "右栏记录早班复验。",
+          "map": [
+            27,
+            28
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "右栏记录早班复验。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-19",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          30,
+          30
+        ]
+      },
+      "text": "## 现场处置",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "##",
+          "map": [
+            29,
+            30
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "现场处置",
+          "map": [
+            29,
+            30
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "现场处置"
+            }
+          ]
+        },
+        "anchor": "现场处置"
+      }
+    },
+    {
+      "id": "md-22",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          32,
+          39
+        ]
+      },
+      "text": "> [!IMPORTANT]\n> 冻结状态跟随当班有效修订。\n>\n> > 校验截图需先核对批次，再写现场读数。\n>\n> - [ ] 请先核对临时量具\n> - [x] 旧版已归档\n>   记录保留两条签核轨迹。",
+      "data": {
+        "role": "alert",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            31,
+            39
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-23",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          32,
+          33
+        ]
+      },
+      "text": "> [!IMPORTANT]\n> 冻结状态跟随当班有效修订。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            31,
+            33
+          ]
+        },
+        "depth": 1,
+        "inline": {
+          "type": "inline",
+          "content": "[!IMPORTANT]\n冻结状态跟随当班有效修订。",
+          "map": [
+            31,
+            33
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "[!IMPORTANT]"
+            },
+            {
+              "type": "softbreak",
+              "tag": "br"
+            },
+            {
+              "type": "text",
+              "content": "冻结状态跟随当班有效修订。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-26",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          35,
+          35
+        ]
+      },
+      "text": "> > 校验截图需先核对批次，再写现场读数。",
+      "data": {
+        "role": "blockquote",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            34,
+            35
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-27",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          35,
+          35
+        ]
+      },
+      "text": "> > 校验截图需先核对批次，再写现场读数。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            34,
+            35
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "校验截图需先核对批次，再写现场读数。",
+          "map": [
+            34,
+            35
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "校验截图需先核对批次，再写现场读数。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-31",
+      "kind": "list",
+      "source": {
+        "lines": [
+          37,
+          39
+        ]
+      },
+      "text": "> - [ ] 请先核对临时量具\n> - [x] 旧版已归档\n>   记录保留两条签核轨迹。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "bullet_list_open",
+          "tag": "ul",
+          "attrs": {
+            "class": "contains-task-list"
+          },
+          "markup": "-",
+          "map": [
+            36,
+            39
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-32",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          37,
+          37
+        ]
+      },
+      "text": "> - [ ] 请先核对临时量具",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            36,
+            37
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-33",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          37,
+          37
+        ]
+      },
+      "text": "> - [ ] 请先核对临时量具",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            36,
+            37
+          ]
+        },
+        "depth": 3,
+        "inline": {
+          "type": "inline",
+          "content": " 请先核对临时量具",
+          "map": [
+            36,
+            37
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 请先核对临时量具"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-37",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          38,
+          39
+        ]
+      },
+      "text": "> - [x] 旧版已归档\n>   记录保留两条签核轨迹。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            37,
+            39
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-38",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          38,
+          39
+        ]
+      },
+      "text": "> - [x] 旧版已归档\n>   记录保留两条签核轨迹。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            37,
+            39
+          ]
+        },
+        "depth": 3,
+        "inline": {
+          "type": "inline",
+          "content": " 旧版已归档\n记录保留两条签核轨迹。",
+          "map": [
+            37,
+            39
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" checked=\"checked\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 旧版已归档"
+            },
+            {
+              "type": "softbreak",
+              "tag": "br"
+            },
+            {
+              "type": "text",
+              "content": "记录保留两条签核轨迹。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-44",
+      "kind": "list",
+      "source": {
+        "lines": [
+          41,
+          47
+        ]
+      },
+      "text": "1. 关闭返工窗口前，登记现场初检源。\n   - [x] 现场接收，冻结两处工位。\n     1. 对照回连记录，再验证版本。\n     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。\n2. 复签前对照 `R09`，以 [现场批准联][approval] 为准。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "ordered_list_open",
+          "tag": "ol",
+          "markup": ".",
+          "map": [
+            40,
+            48
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-45",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          41,
+          46
+        ]
+      },
+      "text": "1. 关闭返工窗口前，登记现场初检源。\n   - [x] 现场接收，冻结两处工位。\n     1. 对照回连记录，再验证版本。\n     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "1",
+          "markup": ".",
+          "map": [
+            40,
+            46
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-46",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          41,
+          41
+        ]
+      },
+      "text": "1. 关闭返工窗口前，登记现场初检源。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            40,
+            41
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "关闭返工窗口前，登记现场初检源。",
+          "map": [
+            40,
+            41
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "关闭返工窗口前，登记现场初检源。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-49",
+      "kind": "list",
+      "source": {
+        "lines": [
+          42,
+          46
+        ]
+      },
+      "text": "   - [x] 现场接收，冻结两处工位。\n     1. 对照回连记录，再验证版本。\n     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "bullet_list_open",
+          "tag": "ul",
+          "attrs": {
+            "class": "contains-task-list"
+          },
+          "markup": "-",
+          "map": [
+            41,
+            46
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-50",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          42,
+          46
+        ]
+      },
+      "text": "   - [x] 现场接收，冻结两处工位。\n     1. 对照回连记录，再验证版本。\n     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "attrs": {
+            "class": "task-list-item"
+          },
+          "markup": "-",
+          "map": [
+            41,
+            46
+          ]
+        },
+        "depth": 3
+      }
+    },
+    {
+      "id": "md-51",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          42,
+          42
+        ]
+      },
+      "text": "   - [x] 现场接收，冻结两处工位。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            41,
+            42
+          ]
+        },
+        "depth": 4,
+        "inline": {
+          "type": "inline",
+          "content": " 现场接收，冻结两处工位。",
+          "map": [
+            41,
+            42
+          ],
+          "children": [
+            {
+              "type": "html_inline",
+              "content": "<input class=\"task-list-item-checkbox\" checked=\"checked\" disabled=\"disabled\" type=\"checkbox\">"
+            },
+            {
+              "type": "text",
+              "content": " 现场接收，冻结两处工位。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-54",
+      "kind": "list",
+      "source": {
+        "lines": [
+          43,
+          46
+        ]
+      },
+      "text": "     1. 对照回连记录，再验证版本。\n     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "ordered_list_open",
+          "tag": "ol",
+          "markup": ".",
+          "map": [
+            42,
+            46
+          ]
+        },
+        "depth": 4
+      }
+    },
+    {
+      "id": "md-55",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "text": "     1. 对照回连记录，再验证版本。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "1",
+          "markup": ".",
+          "map": [
+            42,
+            43
+          ]
+        },
+        "depth": 5
+      }
+    },
+    {
+      "id": "md-56",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "text": "     1. 对照回连记录，再验证版本。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            42,
+            43
+          ]
+        },
+        "depth": 6,
+        "inline": {
+          "type": "inline",
+          "content": "对照回连记录，再验证版本。",
+          "map": [
+            42,
+            43
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "对照回连记录，再验证版本。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-60",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          44,
+          46
+        ]
+      },
+      "text": "     2. 手工捕获码保留前导零。\n\n        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "2",
+          "markup": ".",
+          "map": [
+            43,
+            46
+          ]
+        },
+        "depth": 5
+      }
+    },
+    {
+      "id": "md-61",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          44,
+          44
+        ]
+      },
+      "text": "     2. 手工捕获码保留前导零。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            43,
+            44
+          ]
+        },
+        "depth": 6,
+        "inline": {
+          "type": "inline",
+          "content": "手工捕获码保留前导零。",
+          "map": [
+            43,
+            44
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "手工捕获码保留前导零。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-64",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          46,
+          46
+        ]
+      },
+      "text": "        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "blockquote",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            45,
+            46
+          ]
+        },
+        "depth": 6
+      }
+    },
+    {
+      "id": "md-65",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          46,
+          46
+        ]
+      },
+      "text": "        > 暂停阶段的复测不进入放行数。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            45,
+            46
+          ]
+        },
+        "depth": 7,
+        "inline": {
+          "type": "inline",
+          "content": "暂停阶段的复测不进入放行数。",
+          "map": [
+            45,
+            46
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "暂停阶段的复测不进入放行数。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-74",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "text": "2. 复签前对照 `R09`，以 [现场批准联][approval] 为准。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "info": "2",
+          "markup": ".",
+          "map": [
+            46,
+            48
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-75",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          47,
+          47
+        ]
+      },
+      "text": "2. 复签前对照 `R09`，以 [现场批准联][approval] 为准。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            46,
+            47
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "复签前对照 `R09`，以 [现场批准联][approval] 为准。",
+          "map": [
+            46,
+            47
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "复签前对照 "
+            },
+            {
+              "type": "code_inline",
+              "tag": "code",
+              "content": "R09",
+              "markup": "`"
+            },
+            {
+              "type": "text",
+              "content": "，以 "
+            },
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "%E9%99%84%E4%BB%B6/E10%20%E4%BB%AA%E5%99%A8%E8%AF%BB%E6%95%B0.png",
+                "title": "批准联"
+              }
+            },
+            {
+              "type": "text",
+              "content": "现场批准联"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": " 为准。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-80",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          49,
+          53
+        ]
+      },
+      "text": "| 工位 | 终端原串 | 状态 |\n| :--- | :---: | ---: |\n| A-04 | `left\\|right` | ~~已放行~~ 冻结 |\n| A-07 | open\\|close | 待批 |\n| A-09 | `007` | 待复采[^timing] |",
+      "data": {
+        "role": "gfm_table",
+        "token": {
+          "type": "table_open",
+          "tag": "table",
+          "map": [
+            48,
+            53
+          ]
+        },
+        "depth": 0,
+        "grid": [
+          [
+            "工位",
+            "终端原串",
+            "状态"
+          ],
+          [
+            "A-04",
+            "left|right",
+            "已放行 冻结"
+          ],
+          [
+            "A-07",
+            "open|close",
+            "待批"
+          ],
+          [
+            "A-09",
+            "007",
+            "待复采"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "md-81",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "text": "| 工位 | 终端原串 | 状态 |",
+      "data": {
+        "role": "thead",
+        "token": {
+          "type": "thead_open",
+          "tag": "thead",
+          "map": [
+            48,
+            49
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-82",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          49,
+          49
+        ]
+      },
+      "text": "| 工位 | 终端原串 | 状态 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            48,
+            49
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-94",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          51,
+          53
+        ]
+      },
+      "text": "| A-04 | `left\\|right` | ~~已放行~~ 冻结 |\n| A-07 | open\\|close | 待批 |\n| A-09 | `007` | 待复采[^timing] |",
+      "data": {
+        "role": "tbody",
+        "token": {
+          "type": "tbody_open",
+          "tag": "tbody",
+          "map": [
+            50,
+            53
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-95",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          51,
+          51
+        ]
+      },
+      "text": "| A-04 | `left\\|right` | ~~已放行~~ 冻结 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            50,
+            51
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-106",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          52,
+          52
+        ]
+      },
+      "text": "| A-07 | open\\|close | 待批 |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            51,
+            52
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-117",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "text": "| A-09 | `007` | 待复采[^timing] |",
+      "data": {
+        "role": "tr",
+        "token": {
+          "type": "tr_open",
+          "tag": "tr",
+          "map": [
+            52,
+            53
+          ]
+        },
+        "depth": 2
+      }
+    },
+    {
+      "id": "md-130",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          55,
+          55
+        ]
+      },
+      "text": "## 复核记录",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "##",
+          "map": [
+            54,
+            55
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "复核记录",
+          "map": [
+            54,
+            55
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "复核记录"
+            }
+          ]
+        },
+        "anchor": "复核记录"
+      }
+    },
+    {
+      "id": "md-133",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          57,
+          69
+        ]
+      },
+      "text": "<table>\n<caption>复签和证据矩阵</caption>\n<thead>\n<tr><th rowspan=\"3\">工位</th><th colspan=\"4\">复核项目</th></tr>\n<tr><th colspan=\"2\">记录差异</th><th colspan=\"2\">有效依据</th></tr>\n<tr><th>旧值</th><th>处置</th><th>修订</th><th>签核</th></tr>\n</thead>\n<tbody>\n<tr><th rowspan=\"2\" colspan=\"2\">A-04 返工件</th><td rowspan=\"2\">复测</td><td>R07</td><td>失效</td></tr>\n<tr><td>R09</td><td><table><tr><th>先核批次</th><td>后核值</td></tr></table></td></tr>\n<tr><td>A-07</td><td colspan=\"4\">进入第二道签核。记录“空值”与“空串”。</td></tr>\n</tbody>\n</table>",
+      "data": {
+        "role": "html_table",
+        "token": {
+          "type": "html_block",
+          "content": "<table>\n<caption>复签和证据矩阵</caption>\n<thead>\n<tr><th rowspan=\"3\">工位</th><th colspan=\"4\">复核项目</th></tr>\n<tr><th colspan=\"2\">记录差异</th><th colspan=\"2\">有效依据</th></tr>\n<tr><th>旧值</th><th>处置</th><th>修订</th><th>签核</th></tr>\n</thead>\n<tbody>\n<tr><th rowspan=\"2\" colspan=\"2\">A-04 返工件</th><td rowspan=\"2\">复测</td><td>R07</td><td>失效</td></tr>\n<tr><td>R09</td><td><table><tr><th>先核批次</th><td>后核值</td></tr></table></td></tr>\n<tr><td>A-07</td><td colspan=\"4\">进入第二道签核。记录“空值”与“空串”。</td></tr>\n</tbody>\n</table>\n",
+          "map": [
+            56,
+            69
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-134",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          71,
+          85
+        ]
+      },
+      "text": "<details>\n<summary>操作回执和原始导入</summary>\n\n这份记录只在现场复核时展开。\n\n<details>\n<summary>旧版回执</summary>\n\n> 历史回执中曾登记为 `R07`。\n\n</details>\n\n请复查以下字面量中的井号和引用。\n\n</details>",
+      "data": {
+        "role": "html_distribution_note",
+        "token": {
+          "type": "html_block",
+          "content": "<details>\n<summary>操作回执和原始导入</summary>\n",
+          "map": [
+            70,
+            72
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-135",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          74,
+          74
+        ]
+      },
+      "text": "这份记录只在现场复核时展开。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            73,
+            74
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "这份记录只在现场复核时展开。",
+          "map": [
+            73,
+            74
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "这份记录只在现场复核时展开。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-138",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          76,
+          77
+        ]
+      },
+      "text": "<details>\n<summary>旧版回执</summary>",
+      "data": {
+        "role": "html_distribution_note",
+        "token": {
+          "type": "html_block",
+          "content": "<details>\n<summary>旧版回执</summary>\n",
+          "map": [
+            75,
+            77
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-139",
+      "kind": "quote",
+      "source": {
+        "lines": [
+          79,
+          79
+        ]
+      },
+      "text": "> 历史回执中曾登记为 `R07`。",
+      "data": {
+        "role": "blockquote",
+        "token": {
+          "type": "blockquote_open",
+          "tag": "blockquote",
+          "markup": ">",
+          "map": [
+            78,
+            79
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-140",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          79,
+          79
+        ]
+      },
+      "text": "> 历史回执中曾登记为 `R07`。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            78,
+            79
+          ]
+        },
+        "depth": 1,
+        "inline": {
+          "type": "inline",
+          "content": "历史回执中曾登记为 `R07`。",
+          "map": [
+            78,
+            79
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "历史回执中曾登记为 "
+            },
+            {
+              "type": "code_inline",
+              "tag": "code",
+              "content": "R07",
+              "markup": "`"
+            },
+            {
+              "type": "text",
+              "content": "。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-144",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          81,
+          81
+        ]
+      },
+      "text": "</details>",
+      "data": {
+        "role": "html_block",
+        "token": {
+          "type": "html_block",
+          "content": "</details>\n",
+          "map": [
+            80,
+            81
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-145",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "text": "请复查以下字面量中的井号和引用。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            82,
+            83
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "请复查以下字面量中的井号和引用。",
+          "map": [
+            82,
+            83
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "请复查以下字面量中的井号和引用。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-148",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "text": "</details>",
+      "data": {
+        "role": "html_block",
+        "token": {
+          "type": "html_block",
+          "content": "</details>\n",
+          "map": [
+            84,
+            85
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-149",
+      "kind": "code",
+      "source": {
+        "lines": [
+          87,
+          99
+        ]
+      },
+      "text": "~~~~~text\n# 演练中的伪标题\n[fake]: ./unissued.png\n---\n··· 嵌套的终端转存 ···\n````md\n## 仍处在围栏内\n![伪图](ghost.png)\n| 工位 | 回读 |\n| --- | --- |\n\"quoted text\"  <% literal %>  ${run_id}\n````\n~~~~~",
+      "data": {
+        "role": "code",
+        "token": {
+          "type": "fence",
+          "tag": "code",
+          "content": "# 演练中的伪标题\n[fake]: ./unissued.png\n---\n··· 嵌套的终端转存 ···\n````md\n## 仍处在围栏内\n![伪图](ghost.png)\n| 工位 | 回读 |\n| --- | --- |\n\"quoted text\"  <% literal %>  ${run_id}\n````\n",
+          "info": "text",
+          "markup": "~~~~~",
+          "map": [
+            86,
+            99
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-150",
+      "kind": "code",
+      "source": {
+        "lines": [
+          101,
+          106
+        ]
+      },
+      "text": "~~~yaml\nmapping: {old: \"007\", new: \"\"}\nline: |\n  ```xyz\n  ## 仍是字面量\n~~~",
+      "data": {
+        "role": "code",
+        "token": {
+          "type": "fence",
+          "tag": "code",
+          "content": "mapping: {old: \"007\", new: \"\"}\nline: |\n  ```xyz\n  ## 仍是字面量\n",
+          "info": "yaml",
+          "markup": "~~~",
+          "map": [
+            100,
+            106
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-151",
+      "kind": "heading",
+      "source": {
+        "lines": [
+          108,
+          108
+        ]
+      },
+      "text": "## 复核记录",
+      "data": {
+        "role": "heading",
+        "token": {
+          "type": "heading_open",
+          "tag": "h2",
+          "markup": "##",
+          "map": [
+            107,
+            108
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "复核记录",
+          "map": [
+            107,
+            108
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "复核记录"
+            }
+          ]
+        },
+        "anchor": "复核记录-1"
+      }
+    },
+    {
+      "id": "md-154",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          110,
+          111
+        ]
+      },
+      "text": "有效签核以证据 E10 为准。换型期间按批次与班次双重锁定。 排版保持两行。  \n二次核对结果见下图。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            109,
+            111
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "有效签核以证据 E10 为准。换型期间按批次与班次双重锁定。 排版保持两行。  \n二次核对结果见下图。",
+          "map": [
+            109,
+            111
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "有效签核以证据 E10 为准。换型期间按批次与班次双重锁定。 排版保持两行。"
+            },
+            {
+              "type": "hardbreak",
+              "tag": "br"
+            },
+            {
+              "type": "text",
+              "content": "二次核对结果见下图。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-157",
+      "kind": "figure",
+      "source": {
+        "lines": [
+          113,
+          113
+        ]
+      },
+      "text": "![E02 纸质签核][capture]",
+      "data": {
+        "role": "image",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            112,
+            113
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "![E02 纸质签核][capture]",
+          "map": [
+            112,
+            113
+          ],
+          "children": [
+            {
+              "type": "image",
+              "tag": "img",
+              "attrs": {
+                "src": "%E9%99%84%E4%BB%B6/E02%20%E7%BA%B8%E8%B4%A8%E7%AD%BE%E6%A0%B8.png",
+                "alt": "",
+                "title": "采样图片"
+              },
+              "content": "E02 纸质签核",
+              "children": [
+                {
+                  "type": "text",
+                  "content": "E02 纸质签核"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-160",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "text": "图 E02 对应 批次隔离。凭证号及正负号见图，正文保留图号。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            114,
+            115
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "图 E02 对应 批次隔离。凭证号及正负号见图，正文保留图号。",
+          "map": [
+            114,
+            115
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "图 E02 对应 批次隔离。凭证号及正负号见图，正文保留图号。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-163",
+      "kind": "figure",
+      "source": {
+        "lines": [
+          117,
+          117
+        ]
+      },
+      "text": "![E10 仪器读数](<附件/E10 仪器读数.png> \"复签原件\")",
+      "data": {
+        "role": "image",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            116,
+            117
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "![E10 仪器读数](<附件/E10 仪器读数.png> \"复签原件\")",
+          "map": [
+            116,
+            117
+          ],
+          "children": [
+            {
+              "type": "image",
+              "tag": "img",
+              "attrs": {
+                "src": "%E9%99%84%E4%BB%B6/E10%20%E4%BB%AA%E5%99%A8%E8%AF%BB%E6%95%B0.png",
+                "alt": "",
+                "title": "复签原件"
+              },
+              "content": "E10 仪器读数",
+              "children": [
+                {
+                  "type": "text",
+                  "content": "E10 仪器读数"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-166",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          119,
+          119
+        ]
+      },
+      "text": "图 E10 对应 温循抽验。凭证号及正负号见图，正文保留图号。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            118,
+            119
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "图 E10 对应 温循抽验。凭证号及正负号见图，正文保留图号。",
+          "map": [
+            118,
+            119
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "图 E10 对应 温循抽验。凭证号及正负号见图，正文保留图号。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-169",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "text": "<figure><img src=\"附件/E15 终端回放.png\" alt=\"E15 终端回放\"><figcaption>E15 终端回放 · 手工读回</figcaption></figure>",
+      "data": {
+        "role": "html_block",
+        "token": {
+          "type": "html_block",
+          "content": "<figure><img src=\"附件/E15 终端回放.png\" alt=\"E15 终端回放\"><figcaption>E15 终端回放 · 手工读回</figcaption></figure>\n",
+          "map": [
+            120,
+            121
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-170",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          123,
+          123
+        ]
+      },
+      "text": "图 E15 对应 返工复测。凭证号及正负号见图，正文保留图号。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            122,
+            123
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "图 E15 对应 返工复测。凭证号及正负号见图，正文保留图号。",
+          "map": [
+            122,
+            123
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "图 E15 对应 返工复测。凭证号及正负号见图，正文保留图号。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-173",
+      "kind": "figure",
+      "source": {
+        "lines": [
+          125,
+          125
+        ]
+      },
+      "text": "![E18 终端回放][tail]",
+      "data": {
+        "role": "image",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            124,
+            125
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "![E18 终端回放][tail]",
+          "map": [
+            124,
+            125
+          ],
+          "children": [
+            {
+              "type": "image",
+              "tag": "img",
+              "attrs": {
+                "src": "%E9%99%84%E4%BB%B6/E18%20%E7%BB%88%E7%AB%AF%E5%9B%9E%E6%94%BE.png",
+                "alt": "",
+                "title": "回放截图"
+              },
+              "content": "E18 终端回放",
+              "children": [
+                {
+                  "type": "text",
+                  "content": "E18 终端回放"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-176",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          127,
+          127
+        ]
+      },
+      "text": "图 E18 对应 关闭签核。凭证号及正负号见图，正文保留图号。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            126,
+            127
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "图 E18 对应 关闭签核。凭证号及正负号见图，正文保留图号。",
+          "map": [
+            126,
+            127
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "图 E18 对应 关闭签核。凭证号及正负号见图，正文保留图号。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-179",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          129,
+          129
+        ]
+      },
+      "text": "{% if needs_station_review %}",
+      "data": {
+        "role": "template_token",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            128,
+            129
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "{% if needs_station_review %}",
+          "map": [
+            128,
+            129
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "{% if needs_station_review %}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-182",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "text": "需要额外复核的工位，请带上 [原始记录][approval] 的校验页。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            130,
+            131
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "需要额外复核的工位，请带上 [原始记录][approval] 的校验页。",
+          "map": [
+            130,
+            131
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "需要额外复核的工位，请带上 "
+            },
+            {
+              "type": "link_open",
+              "tag": "a",
+              "attrs": {
+                "href": "%E9%99%84%E4%BB%B6/E10%20%E4%BB%AA%E5%99%A8%E8%AF%BB%E6%95%B0.png",
+                "title": "批准联"
+              }
+            },
+            {
+              "type": "text",
+              "content": "原始记录"
+            },
+            {
+              "type": "link_close",
+              "tag": "a"
+            },
+            {
+              "type": "text",
+              "content": " 的校验页。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-185",
+      "kind": "markup",
+      "source": {
+        "lines": [
+          133,
+          133
+        ]
+      },
+      "text": "{% endif %}",
+      "data": {
+        "role": "template_token",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            132,
+            133
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "{% endif %}",
+          "map": [
+            132,
+            133
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "{% endif %}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-190",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          138,
+          138
+        ]
+      },
+      "text": "[^timing]: 复采需等线路复位。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            137,
+            138
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "复采需等线路复位。",
+          "map": [
+            137,
+            138
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "复采需等线路复位。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-193",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          140,
+          140
+        ]
+      },
+      "text": "    第二段脚注记录拆分批次。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            139,
+            140
+          ]
+        },
+        "depth": 0,
+        "inline": {
+          "type": "inline",
+          "content": "第二段脚注记录拆分批次。",
+          "map": [
+            139,
+            140
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "第二段脚注记录拆分批次。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-196",
+      "kind": "list",
+      "source": {
+        "lines": [
+          142,
+          143
+        ]
+      },
+      "text": "    - 第一班只看隔离数。\n    - 第二班核对签核时间。",
+      "data": {
+        "role": "list",
+        "token": {
+          "type": "bullet_list_open",
+          "tag": "ul",
+          "markup": "-",
+          "map": [
+            141,
+            143
+          ]
+        },
+        "depth": 0
+      }
+    },
+    {
+      "id": "md-197",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          142,
+          142
+        ]
+      },
+      "text": "    - 第一班只看隔离数。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "markup": "-",
+          "map": [
+            141,
+            142
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-198",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          142,
+          142
+        ]
+      },
+      "text": "    - 第一班只看隔离数。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            141,
+            142
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "第一班只看隔离数。",
+          "map": [
+            141,
+            142
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "第一班只看隔离数。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "md-202",
+      "kind": "list_item",
+      "source": {
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "text": "    - 第二班核对签核时间。",
+      "data": {
+        "role": "list_item",
+        "token": {
+          "type": "list_item_open",
+          "tag": "li",
+          "markup": "-",
+          "map": [
+            142,
+            143
+          ]
+        },
+        "depth": 1
+      }
+    },
+    {
+      "id": "md-203",
+      "kind": "paragraph",
+      "source": {
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "text": "    - 第二班核对签核时间。",
+      "data": {
+        "role": "paragraph",
+        "token": {
+          "type": "paragraph_open",
+          "tag": "p",
+          "map": [
+            142,
+            143
+          ]
+        },
+        "depth": 2,
+        "inline": {
+          "type": "inline",
+          "content": "第二班核对签核时间。",
+          "map": [
+            142,
+            143
+          ],
+          "children": [
+            {
+              "type": "text",
+              "content": "第二班核对签核时间。"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "definitions-135",
+      "kind": "metadata",
+      "source": {
+        "lines": [
+          135,
+          143
+        ]
+      },
+      "text": "[capture]: <附件/E02 纸质签核.png> \"采样图片\"\n[approval]: <附件/E10 仪器读数.png> \"批准联\"\n[tail]: <附件/E18 终端回放.png> \"回放截图\"\n[^timing]: 复采需等线路复位。\n\n    第二段脚注记录拆分批次。\n\n    - 第一班只看隔离数。\n    - 第二班核对签核时间。",
+      "data": {
+        "role": "definitions"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-1",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-2",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-5",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-8",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-11",
+      "evidence": {}
+    },
+    {
+      "from": "md-11",
+      "type": "contains",
+      "to": "md-12",
+      "evidence": {}
+    },
+    {
+      "from": "md-11",
+      "type": "contains",
+      "to": "md-15",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-19",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-22",
+      "evidence": {}
+    },
+    {
+      "from": "md-22",
+      "type": "contains",
+      "to": "md-23",
+      "evidence": {}
+    },
+    {
+      "from": "md-22",
+      "type": "contains",
+      "to": "md-26",
+      "evidence": {}
+    },
+    {
+      "from": "md-26",
+      "type": "contains",
+      "to": "md-27",
+      "evidence": {}
+    },
+    {
+      "from": "md-22",
+      "type": "contains",
+      "to": "md-31",
+      "evidence": {}
+    },
+    {
+      "from": "md-31",
+      "type": "contains",
+      "to": "md-32",
+      "evidence": {}
+    },
+    {
+      "from": "md-32",
+      "type": "contains",
+      "to": "md-33",
+      "evidence": {}
+    },
+    {
+      "from": "md-31",
+      "type": "contains",
+      "to": "md-37",
+      "evidence": {}
+    },
+    {
+      "from": "md-37",
+      "type": "contains",
+      "to": "md-38",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-44",
+      "evidence": {}
+    },
+    {
+      "from": "md-44",
+      "type": "contains",
+      "to": "md-45",
+      "evidence": {}
+    },
+    {
+      "from": "md-45",
+      "type": "contains",
+      "to": "md-46",
+      "evidence": {}
+    },
+    {
+      "from": "md-45",
+      "type": "contains",
+      "to": "md-49",
+      "evidence": {}
+    },
+    {
+      "from": "md-49",
+      "type": "contains",
+      "to": "md-50",
+      "evidence": {}
+    },
+    {
+      "from": "md-50",
+      "type": "contains",
+      "to": "md-51",
+      "evidence": {}
+    },
+    {
+      "from": "md-50",
+      "type": "contains",
+      "to": "md-54",
+      "evidence": {}
+    },
+    {
+      "from": "md-54",
+      "type": "contains",
+      "to": "md-55",
+      "evidence": {}
+    },
+    {
+      "from": "md-55",
+      "type": "contains",
+      "to": "md-56",
+      "evidence": {}
+    },
+    {
+      "from": "md-54",
+      "type": "contains",
+      "to": "md-60",
+      "evidence": {}
+    },
+    {
+      "from": "md-60",
+      "type": "contains",
+      "to": "md-61",
+      "evidence": {}
+    },
+    {
+      "from": "md-60",
+      "type": "contains",
+      "to": "md-64",
+      "evidence": {}
+    },
+    {
+      "from": "md-64",
+      "type": "contains",
+      "to": "md-65",
+      "evidence": {}
+    },
+    {
+      "from": "md-44",
+      "type": "contains",
+      "to": "md-74",
+      "evidence": {}
+    },
+    {
+      "from": "md-74",
+      "type": "contains",
+      "to": "md-75",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-80",
+      "evidence": {}
+    },
+    {
+      "from": "md-80",
+      "type": "contains",
+      "to": "md-81",
+      "evidence": {}
+    },
+    {
+      "from": "md-81",
+      "type": "contains",
+      "to": "md-82",
+      "evidence": {}
+    },
+    {
+      "from": "md-80",
+      "type": "contains",
+      "to": "md-94",
+      "evidence": {}
+    },
+    {
+      "from": "md-94",
+      "type": "contains",
+      "to": "md-95",
+      "evidence": {}
+    },
+    {
+      "from": "md-94",
+      "type": "contains",
+      "to": "md-106",
+      "evidence": {}
+    },
+    {
+      "from": "md-94",
+      "type": "contains",
+      "to": "md-117",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-130",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-133",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-134",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-135",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-138",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-139",
+      "evidence": {}
+    },
+    {
+      "from": "md-139",
+      "type": "contains",
+      "to": "md-140",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-144",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-145",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-148",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-149",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-150",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-151",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-154",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-157",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-160",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-163",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-166",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-169",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-170",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-173",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-176",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-179",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-182",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-185",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-190",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-193",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "md-196",
+      "evidence": {}
+    },
+    {
+      "from": "md-196",
+      "type": "contains",
+      "to": "md-197",
+      "evidence": {}
+    },
+    {
+      "from": "md-197",
+      "type": "contains",
+      "to": "md-198",
+      "evidence": {}
+    },
+    {
+      "from": "md-196",
+      "type": "contains",
+      "to": "md-202",
+      "evidence": {}
+    },
+    {
+      "from": "md-202",
+      "type": "contains",
+      "to": "md-203",
+      "evidence": {}
+    },
+    {
+      "from": "md",
+      "type": "contains",
+      "to": "definitions-135",
+      "evidence": {}
+    },
+    {
+      "from": "md-1",
+      "type": "precedes",
+      "to": "md-2",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-2",
+      "type": "precedes",
+      "to": "md-5",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-5",
+      "type": "precedes",
+      "to": "md-8",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-8",
+      "type": "precedes",
+      "to": "md-11",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-11",
+      "type": "precedes",
+      "to": "md-19",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-19",
+      "type": "precedes",
+      "to": "md-22",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-22",
+      "type": "precedes",
+      "to": "md-44",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-44",
+      "type": "precedes",
+      "to": "md-80",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-80",
+      "type": "precedes",
+      "to": "md-130",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-130",
+      "type": "precedes",
+      "to": "md-133",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-133",
+      "type": "precedes",
+      "to": "md-134",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-134",
+      "type": "precedes",
+      "to": "md-149",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-149",
+      "type": "precedes",
+      "to": "md-150",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-150",
+      "type": "precedes",
+      "to": "md-151",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-151",
+      "type": "precedes",
+      "to": "md-154",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-154",
+      "type": "precedes",
+      "to": "md-157",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-157",
+      "type": "precedes",
+      "to": "md-160",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-160",
+      "type": "precedes",
+      "to": "md-163",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-163",
+      "type": "precedes",
+      "to": "md-166",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-166",
+      "type": "precedes",
+      "to": "md-169",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-169",
+      "type": "precedes",
+      "to": "md-170",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-170",
+      "type": "precedes",
+      "to": "md-173",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-173",
+      "type": "precedes",
+      "to": "md-176",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-176",
+      "type": "precedes",
+      "to": "md-179",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-179",
+      "type": "precedes",
+      "to": "md-182",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-182",
+      "type": "precedes",
+      "to": "md-185",
+      "evidence": {
+        "scope": "md"
+      }
+    },
+    {
+      "from": "md-185",
+      "type": "precedes",
+      "to": "definitions-135",
+      "evidence": {
+        "scope": "md"
+      }
+    }
+  ],
+  "warnings": [],
+  "metadata": {
+    "format": "MD",
+    "encoding": "utf-8",
+    "physical_lines": 143,
+    "references": [
+      {
+        "label": "CAPTURE",
+        "target": "附件/E02 纸质签核.png",
+        "local": true
+      },
+      {
+        "label": "APPROVAL",
+        "target": "附件/E10 仪器读数.png",
+        "local": true
+      },
+      {
+        "label": "TAIL",
+        "target": "附件/E18 终端回放.png",
+        "local": true
+      }
+    ],
+    "front_matter": {
+      "title": "双路测量站换型后重新验证",
+      "order": "VF-VD-280903-04",
+      "owner": "Quality / 复签",
+      "versions": {
+        "previous": "R07",
+        "active": "R09",
+        "floor": "007"
+      },
+      "routing": [
+        {
+          "station": "inbound",
+          "review": true
+        },
+        {
+          "station": "lab",
+          "review": false
+        }
+      ],
+      "notes": "审批记录下附两级处置。\n保留签核图的地面坐标。"
+    },
+    "definition_lines": [
+      135,
+      136,
+      137,
+      138
+    ]
+  }
+}

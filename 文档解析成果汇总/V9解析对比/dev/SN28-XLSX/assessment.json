@@ -1,0 +1,128 @@
+{
+  "metrics": [
+    {
+      "label": "单元格值",
+      "value": 1.0,
+      "num": 400,
+      "den": 400,
+      "unit": "%",
+      "detail": "按工作表和 A1 地址比对标注字段"
+    },
+    {
+      "label": "合并区域跨度",
+      "value": 1.0,
+      "num": 283,
+      "den": 283,
+      "unit": "%",
+      "detail": "按合并起点核对跨行跨列"
+    },
+    {
+      "label": "公式及缓存值",
+      "value": 1.0,
+      "num": 10,
+      "den": 10,
+      "unit": "%",
+      "detail": "公式文本与原件缓存值都一致"
+    },
+    {
+      "label": "图内凭证号命中",
+      "value": 0.5555555555555556,
+      "num": 10,
+      "den": 18,
+      "unit": "%",
+      "detail": "比对完整编号，前后不能有字母、数字或连字符"
+    }
+  ],
+  "issues": [
+    {
+      "title": "E01 · 图内采样凭证",
+      "expected": "000548-28O",
+      "actual": "SN28 仪器 读数 批 次 隔离 EO]\n采样 凭证\n000548-280\n空 载 漂移\n-0.146 kPa\n工 位 LS-28R-01\nNA\n窗口 200 ms AUTO RANGE ”现场 截图",
+      "loc": {
+        "sheet": "01批次隔离",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s2-drawing2"
+    },
+    {
+      "title": "E03 · 图内采样凭证",
+      "expected": "000550-28I",
+      "actual": "SN28 终端 回放 批 次 隔离 E03\n采样 凭证\n000550-28!\n-0.124 kPa\n工 位 LS-28R-01\n[18:17] replay accepted channel C3\n[18:26] gate result: faz\nD3\n[18:32] event end\nE03",
+      "loc": {
+        "sheet": "01批次隔离",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s2-drawing3"
+    },
+    {
+      "title": "E06 · 图内采样凭证",
+      "expected": "000553-28I",
+      "actual": "SN28 终端 回放 校准 夹具 E06\n采样 凭证\n000553-28!\n-0.091 kPa\n工 位 LS-28R-02\n[18:18] replay accepted channel C3\n[18:27] gate result: faz\nD3\n[18:33] event end\nE06",
+      "loc": {
+        "sheet": "02校准夹具",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s3-drawing3"
+    },
+    {
+      "title": "E09 · 图内采样凭证",
+      "expected": "000556-28I",
+      "actual": "SN28 终端 回放 冷 启 动 E09\n采样 凭证\n000556-28!\n-0.058 kPa\nfit LS-28R-03\n[18:19] replay accepted channel C3\n[18:28] gate result: 通过\nD3\n[18:34] event end\nE09",
+      "loc": {
+        "sheet": "03冷启动",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s4-drawing3"
+    },
+    {
+      "title": "E12 · 图内采样凭证",
+      "expected": "000559-28I",
+      "actual": "采样 凭证\n000559-28!\n-0.025 kPa\nfit LS-28R-04\n[18:20] replay accepted channel C3\n[18:29] gate result: 通过\nD3\n[18:35] event end\nE12",
+      "loc": {
+        "sheet": "04温循抽验",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s5-drawing3"
+    },
+    {
+      "title": "E13 · 图内采样凭证",
+      "expected": "000560-28O",
+      "actual": "SN28 仪器 读数 返工 复 测 E13\n采样 凭证\n000560-280\n空 载 漂移\n-0.014 kPa\nfir LS-28R-05\nDD IWA LVN\n窗口 200 ms AUTORANGE ”现场 截图",
+      "loc": {
+        "sheet": "05返工复测",
+        "address": "B25"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s6-drawing2"
+    },
+    {
+      "title": "E15 · 图内采样凭证",
+      "expected": "000562-28I",
+      "actual": "SN28 终端 回放 返工 复 测 E15\n采样 凭证\n000562-28!\n空 载 漂移\n+0.008 kPa\nfir LS-28R-05\n[18:21] replay accepted channel C3\n[18:30] gate result: 通过\nD3\n[18:36] event end\nEIS",
+      "loc": {
+        "sheet": "05返工复测",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s6-drawing3"
+    },
+    {
+      "title": "E18 · 图内采样凭证",
+      "expected": "000565-28I",
+      "actual": "采样 凭证\n000565-28!\n+0.041 kPa\n工 位 LS-28R-06\n[18:22] replay accepted channel C3\n[18:31] gate result: 通过\nD3\n[18:37] event end\nE18",
+      "loc": {
+        "sheet": "06关闭签核",
+        "address": "L27"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "s7-drawing3"
+    }
+  ],
+  "seconds": 3.4,
+  "engine": null
+}

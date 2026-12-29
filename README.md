@@ -2,13 +2,17 @@
 
 项目包含文档解析代码、七格式多模态压力样本和离线评测成果。
 
-## 最新多格式文档解析
+## 最新 V9 文档解析结果
 
-[文档解析成果汇总](文档解析成果汇总/README.md) 收录 V9 的 21 份原件及对应标准答案，覆盖 PDF、XLSX、DOCX、TXT、Markdown、CSV 和 WAV。14 份用于开发，7 份按案例留出。
+V9 覆盖七种格式和 21 份原件，包含 14 份开发样本和按案例留出的 7 份样本。每份保留最终 Markdown、结构化 JSON、标准答案和差异定位。
 
-克隆仓库后用浏览器打开 [七格式索引](文档解析成果汇总/index.html)。用「分组」和「格式」筛选原件、GT Markdown 与 GT JSON。音频展开后可点击时间戳逐句回听。[下载仓库 ZIP](https://github.com/hongyeehung/pdf-excel-markdown-review/archive/refs/heads/main.zip) · [考点与开发抽查](文档解析成果汇总/业务链多模态压力样本V9/README.md)
+1. [下载仓库 ZIP](https://github.com/hongyeehung/pdf-excel-markdown-review/archive/refs/heads/main.zip) 或克隆仓库。保留完整目录，用本地浏览器打开 [文档解析成果汇总/index.html](文档解析成果汇总/index.html)。
+2. 默认「整篇对照」左侧为原件，右侧为最终 Markdown。两侧按对应区块双向同步滚动并高亮。右侧可切换预览和源码，也可下载最终 MD。
+3. 「区块划分」在原件和解析区块上画出同编号的框，点击任一侧可定位对应框。「GT 对照」用于核对最终 Markdown 与标准答案。差异列表可定位原文或回听音频片段。
 
-上一版的同步滚动、区块定位和评测明细从 [历史归档](文档解析成果汇总/archieve/README.md) 进入。
+[指标和逐份 Markdown](文档解析成果汇总/V9解析对比/README.md) · [原件与标准答案索引](文档解析成果汇总/样本索引.html) · [历史归档](文档解析成果汇总/archieve/README.md)
+
+展示沿用 [多格式模板](review/multiformat.html) 及同目录样式、脚本。后续更新遵循 [项目展示约定](AGENTS.md)。
 
 ## PDF 和 Excel 历史演示
 

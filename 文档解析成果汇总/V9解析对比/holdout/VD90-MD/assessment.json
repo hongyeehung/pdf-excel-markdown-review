@@ -1,0 +1,69 @@
+{
+  "metrics": [
+    {
+      "label": "区块 F1",
+      "value": 0.9642857142857143,
+      "num": 54,
+      "den": 56,
+      "unit": "%",
+      "detail": "类型与起止行均相同才匹配",
+      "matched": 27,
+      "predicted": 28,
+      "expected": 28
+    },
+    {
+      "label": "标注区块源码保真",
+      "value": 0.9642857142857143,
+      "num": 27,
+      "den": 28,
+      "unit": "%",
+      "detail": "同类型同位置且保留源码"
+    },
+    {
+      "label": "结构及元数据抽验",
+      "value": 1.0,
+      "num": 14,
+      "den": 14,
+      "unit": "%",
+      "detail": ""
+    },
+    {
+      "label": "本地图片附件保留",
+      "value": 0.75,
+      "num": 3,
+      "den": 4,
+      "unit": "%",
+      "detail": "用附件文件内容逐个核验"
+    }
+  ],
+  "issues": [
+    {
+      "title": "html_figure · 第 121–121 行",
+      "expected": "<figure><img src=\"附件/E15 终端回放.png\" alt=\"E15 终端回放\"><figcaption>E15 终端回放 · 手工读回</figcaption></figure>",
+      "actual": "<figure><img src=\"附件/E15 终端回放.png\" alt=\"E15 终端回放\"><figcaption>E15 终端回放 · 手工读回</figcaption></figure>",
+      "loc": {
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "kind": "区块边界或类型",
+      "node": "md-169"
+    },
+    {
+      "title": "图片附件",
+      "expected": "附件/E15 终端回放.png",
+      "actual": "解析产物中缺少此附件",
+      "loc": {
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "kind": "附件缺失",
+      "node": null
+    }
+  ],
+  "seconds": 0.03,
+  "engine": null
+}

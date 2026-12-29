@@ -1,0 +1,282 @@
+{
+  "metrics": [
+    {
+      "label": "顶层表格尺寸",
+      "value": 1.0,
+      "num": 17,
+      "den": 17,
+      "unit": "%",
+      "detail": "按正文表格编号对齐"
+    },
+    {
+      "label": "表格字段文字",
+      "value": 1.0,
+      "num": 862,
+      "den": 862,
+      "unit": "%",
+      "detail": "按行列锚点，忽略排版空白"
+    },
+    {
+      "label": "合并单元格跨度",
+      "value": 1.0,
+      "num": 548,
+      "den": 548,
+      "unit": "%",
+      "detail": "跨行、跨列同时匹配"
+    },
+    {
+      "label": "嵌套表字段",
+      "value": 1.0,
+      "num": 10,
+      "den": 10,
+      "unit": "%",
+      "detail": "嵌套表逐张核对全部单元格"
+    },
+    {
+      "label": "图内凭证号命中",
+      "value": 0.0,
+      "num": 0,
+      "den": 18,
+      "unit": "%",
+      "detail": "比对完整编号，前后不能有字母、数字或连字符"
+    }
+  ],
+  "issues": [
+    {
+      "title": "E01 · 图内采样凭证",
+      "expected": "000548-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 137,
+        "table": 3,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image1.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p137-figure-1"
+    },
+    {
+      "title": "E02 · 图内采样凭证",
+      "expected": "000549-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 163,
+        "media_part": "word/media/image2.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p163-figure-1"
+    },
+    {
+      "title": "E03 · 图内采样凭证",
+      "expected": "000550-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 165,
+        "media_part": "word/media/image3.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p165-figure-1"
+    },
+    {
+      "title": "E04 · 图内采样凭证",
+      "expected": "000551-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 264,
+        "table": 6,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image4.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p264-figure-1"
+    },
+    {
+      "title": "E05 · 图内采样凭证",
+      "expected": "000552-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 290,
+        "media_part": "word/media/image5.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p290-figure-1"
+    },
+    {
+      "title": "E06 · 图内采样凭证",
+      "expected": "000553-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 292,
+        "media_part": "word/media/image6.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p292-figure-1"
+    },
+    {
+      "title": "E07 · 图内采样凭证",
+      "expected": "000554-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 408,
+        "table": 9,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image7.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p408-figure-1"
+    },
+    {
+      "title": "E08 · 图内采样凭证",
+      "expected": "000555-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 434,
+        "media_part": "word/media/image8.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p434-figure-1"
+    },
+    {
+      "title": "E09 · 图内采样凭证",
+      "expected": "000556-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 436,
+        "media_part": "word/media/image9.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p436-figure-1"
+    },
+    {
+      "title": "E10 · 图内采样凭证",
+      "expected": "000557-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 535,
+        "table": 12,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image10.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p535-figure-1"
+    },
+    {
+      "title": "E11 · 图内采样凭证",
+      "expected": "000558-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 561,
+        "media_part": "word/media/image11.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p561-figure-1"
+    },
+    {
+      "title": "E12 · 图内采样凭证",
+      "expected": "000559-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 563,
+        "media_part": "word/media/image12.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p563-figure-1"
+    },
+    {
+      "title": "E13 · 图内采样凭证",
+      "expected": "000560-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 676,
+        "table": 15,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image13.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p676-figure-1"
+    },
+    {
+      "title": "E14 · 图内采样凭证",
+      "expected": "000561-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 702,
+        "media_part": "word/media/image14.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p702-figure-1"
+    },
+    {
+      "title": "E15 · 图内采样凭证",
+      "expected": "000562-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 704,
+        "media_part": "word/media/image15.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p704-figure-1"
+    },
+    {
+      "title": "E16 · 图内采样凭证",
+      "expected": "000563-28O",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 806,
+        "table": 18,
+        "row": 6,
+        "column": 6,
+        "media_part": "word/media/image16.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p806-figure-1"
+    },
+    {
+      "title": "E17 · 图内采样凭证",
+      "expected": "000564-280",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 832,
+        "media_part": "word/media/image17.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p832-figure-1"
+    },
+    {
+      "title": "E18 · 图内采样凭证",
+      "expected": "000565-28I",
+      "actual": "",
+      "loc": {
+        "part": "word/document.xml",
+        "paragraph": 834,
+        "media_part": "word/media/image18.png"
+      },
+      "kind": "图中文字漏识或错识",
+      "node": "p834-figure-1"
+    }
+  ],
+  "seconds": 0.079,
+  "engine": null
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V9 复杂文档解析展示</title>
+<style>/* REVIEW_STYLES */</style>
+</head>
+<body>
+<header class="banner">
+  <div class="banner-inner"><h1>V9 复杂文档解析展示</h1><p id="collection-size"></p><p><a class="review-link" href="/* CATALOG */">原件与 GT 索引</a> · <a class="review-link" href="/* REPORT */">指标与结果文件</a></p></div>
+</header>
+<main>
+  <section class="selectors" aria-label="选择文档">
+    <label>分组 <select id="split"><option value="dev">开发集</option><option value="holdout">留出集</option></select></label>
+    <label>文档格式 <select id="format"></select></label>
+    <label>样本 <select id="sample"></select></label>
+  </section>
+  <div class="sample"><h2 id="name"></h2><span id="sample-size"></span></div>
+  <div class="work-tools">
+    <div class="view-tabs" aria-label="展示方式">
+      <button type="button" id="whole" aria-pressed="true">整篇对照</button>
+      <button type="button" id="partition" aria-pressed="false">区块划分</button>
+      <button type="button" id="gt" aria-pressed="false">GT 对照</button>
+    </div>
+    <label class="block-select">区块 <select id="block-select"></select></label>
+    <label class="scroll-toggle"><input type="checkbox" id="sync" checked> 同步滚动</label>
+  </div>
+  <div class="compare" id="compare" data-view="whole">
+    <section class="panel" aria-labelledby="source-title">
+      <div class="panel-top">
+        <h2 id="source-title">原始文档</h2>
+        <div class="tools"><span id="source-modes" class="tools"></span><a id="download-gt" download hidden>下载 GT MD</a><a id="download-original" download>下载原件</a></div>
+      </div>
+      <div id="source" class="panel-view original" tabindex="0" aria-label="原始文档内容"></div>
+      <div id="source-location" class="location" aria-live="polite">整份原文</div>
+    </section>
+    <section class="panel" aria-labelledby="output-title">
+      <div class="panel-top">
+        <h2 id="output-title">最终 Markdown</h2>
+        <div class="tools"><span id="output-modes" class="tools"><button type="button" id="preview" aria-pressed="true">预览</button><button type="button" id="code" aria-pressed="false">源码</button></span><a id="download-md" download>下载最终 MD</a></div>
+      </div>
+      <div id="output" class="panel-view" tabindex="0" aria-label="转换后的 Markdown"></div>
+      <div class="location result-footer"><span id="output-location"></span><a id="download-json" download>下载结构化解析 JSON</a></div>
+    </section>
+  </div>
+  <section class="review-panel panel" aria-labelledby="metrics-title">
+    <div class="panel-top"><h2 id="metrics-title">本样本评测</h2><a id="download-assessment">差异 JSON</a></div>
+    <div id="metrics" class="metric-list"></div>
+  </section>
+  <section class="review-panel panel" aria-labelledby="issues-title">
+    <div class="panel-top"><h2 id="issues-title">差异</h2><span id="issue-count"></span></div>
+    <div id="issue-detail" class="issue-detail" hidden></div>
+    <div id="issue-list" class="issue-list"></div>
+  </section>
+</main>
+<script type="application/json" id="cases">/* REVIEW_DATA */</script>
+<script>/* REVIEW_SCRIPT */</script>
+</body>
+</html>
