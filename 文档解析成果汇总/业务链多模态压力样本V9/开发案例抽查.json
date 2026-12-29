@@ -1,0 +1,67 @@
+[
+  {
+    "format": "DOCX",
+    "status": "ok",
+    "ticket_total": 18,
+    "matched_tickets": [],
+    "image_nodes": 18,
+    "table_nodes": 27,
+    "warning_count": 0,
+    "timing": 0.082
+  },
+  {
+    "format": "PDF",
+    "status": "ok",
+    "ticket_total": 18,
+    "matched_tickets": [
+      "000271-71O",
+      "000272-710",
+      "000274-71O",
+      "000275-710",
+      "000277-71O",
+      "000278-710",
+      "000281-710",
+      "000283-71O",
+      "000284-710",
+      "000286-71O",
+      "000287-710"
+    ],
+    "image_nodes": 22,
+    "table_nodes": 5,
+    "warning_count": 15,
+    "timing": 9.073,
+    "continuation_case": {
+      "source_page": 4,
+      "target_page": 5,
+      "expected_batch_at_top": "LX-71A-03-A",
+      "expected_body_rows": 8,
+      "actual_body_rows": 3,
+      "actual_columns_per_body_cell": 9,
+      "bbox": [
+        38.0,
+        142.0,
+        557.275596,
+        351.00000000000006
+      ],
+      "example_text": "日班 B4 复验通过 E09 质量组 22 已复核 按上页批次\n夜班 B4 复验通过 E10 质量组 25 已复核 归入台账"
+    }
+  },
+  {
+    "format": "XLSX",
+    "status": "ok",
+    "ticket_total": 18,
+    "matched_tickets": [
+      "000272-710",
+      "000275-710",
+      "000278-710",
+      "000281-710",
+      "000283-71O",
+      "000284-710",
+      "000287-710"
+    ],
+    "image_nodes": 18,
+    "table_nodes": 45,
+    "warning_count": 11,
+    "timing": 3.722
+  }
+]

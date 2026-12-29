@@ -1,0 +1,126 @@
+{
+  "order": "VF-VD-280903-04",
+  "case_type": "meeting",
+  "scope": "全文转写、说话人和数字",
+  "provenance": "新编模拟交接，macOS 系统语音逐段合成",
+  "duration": 30.08,
+  "sample_rate": 16000,
+  "channels": 1,
+  "speaker_voices": {
+    "S1": "Tingting",
+    "S2": "Meijia"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 5.69,
+      "start_sample": 6720,
+      "end_sample": 91040,
+      "text": "双路测量站已经换型。早班有三十台可以进入核验。",
+      "language": "zh",
+      "numbers": [
+        "30"
+      ]
+    },
+    {
+      "turn": 2,
+      "speaker": "S2",
+      "start": 6.08,
+      "end": 10.14,
+      "start_sample": 97280,
+      "end_sample": 162240,
+      "text": "请先抽查两台，剩下的放在同一个料架。",
+      "language": "zh",
+      "numbers": [
+        "2"
+      ]
+    },
+    {
+      "turn": 3,
+      "speaker": "S1",
+      "start": 10.53,
+      "end": 16.16,
+      "start_sample": 168480,
+      "end_sample": 258560,
+      "text": "我会先做一次 baseline check。通道读数是负零点二四毫伏。",
+      "language": "mixed",
+      "numbers": [
+        "-0.24"
+      ]
+    },
+    {
+      "turn": 4,
+      "speaker": "S2",
+      "start": 16.55,
+      "end": 21.28,
+      "start_sample": 264800,
+      "end_sample": 340480,
+      "text": "已收到。记录编号是零零九，麻烦照着标签录入。",
+      "language": "zh",
+      "numbers": [
+        "009"
+      ]
+    },
+    {
+      "turn": 5,
+      "speaker": "S1",
+      "start": 21.67,
+      "end": 25.59,
+      "start_sample": 346720,
+      "end_sample": 409440,
+      "text": "下午三点前我会发一份简短的 review note。",
+      "language": "mixed",
+      "numbers": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "turn": 6,
+      "speaker": "S2",
+      "start": 25.98,
+      "end": 29.53,
+      "start_sample": 415680,
+      "end_sample": 472480,
+      "text": "好的，下一班会用这张确认单接手。",
+      "language": "zh",
+      "numbers": []
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 5.69
+    },
+    {
+      "speaker": "S2",
+      "start": 6.08,
+      "end": 10.14
+    },
+    {
+      "speaker": "S1",
+      "start": 10.53,
+      "end": 16.16
+    },
+    {
+      "speaker": "S2",
+      "start": 16.55,
+      "end": 21.28
+    },
+    {
+      "speaker": "S1",
+      "start": 21.67,
+      "end": 25.59
+    },
+    {
+      "speaker": "S2",
+      "start": 25.98,
+      "end": 29.53
+    }
+  ],
+  "overlap": [],
+  "mixing": "clean mono, no added noise, no overlaps"
+}

@@ -1,0 +1,124 @@
+{
+  "order": "MR-SN-280226-11",
+  "case_type": "meeting",
+  "scope": "全文转写、说话人和数字",
+  "provenance": "新编模拟交接，macOS 系统语音逐段合成",
+  "duration": 27.47,
+  "sample_rate": 16000,
+  "channels": 1,
+  "speaker_voices": {
+    "S1": "Samantha",
+    "S2": "Daniel"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 3.8,
+      "start_sample": 6720,
+      "end_sample": 60800,
+      "text": "I counted twenty four pressure modules when the shipment arrived.",
+      "language": "en",
+      "numbers": [
+        "24"
+      ]
+    },
+    {
+      "turn": 2,
+      "speaker": "S2",
+      "start": 4.19,
+      "end": 8.17,
+      "start_sample": 67040,
+      "end_sample": 130720,
+      "text": "We can release twenty of them. Please leave four on the test bench.",
+      "language": "en",
+      "numbers": [
+        "20",
+        "4"
+      ]
+    },
+    {
+      "turn": 3,
+      "speaker": "S1",
+      "start": 8.56,
+      "end": 12.24,
+      "start_sample": 136960,
+      "end_sample": 195840,
+      "text": "The latest reading was minus zero point one five kilopascals.",
+      "language": "en",
+      "numbers": [
+        "-0.15"
+      ]
+    },
+    {
+      "turn": 4,
+      "speaker": "S2",
+      "start": 12.63,
+      "end": 17.23,
+      "start_sample": 202080,
+      "end_sample": 275680,
+      "text": "Use the second fixture for the next test. It has already been calibrated.",
+      "language": "en",
+      "numbers": []
+    },
+    {
+      "turn": 5,
+      "speaker": "S1",
+      "start": 17.62,
+      "end": 22.35,
+      "start_sample": 281920,
+      "end_sample": 357600,
+      "text": "The receiving code is zero zero seven. Check the sticker before printing the report.",
+      "language": "en",
+      "numbers": [
+        "007"
+      ]
+    },
+    {
+      "turn": 6,
+      "speaker": "S2",
+      "start": 22.74,
+      "end": 26.92,
+      "start_sample": 363840,
+      "end_sample": 430720,
+      "text": "I will send the summary after lunch. Then we can close the handoff.",
+      "language": "en",
+      "numbers": []
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 3.8
+    },
+    {
+      "speaker": "S2",
+      "start": 4.19,
+      "end": 8.17
+    },
+    {
+      "speaker": "S1",
+      "start": 8.56,
+      "end": 12.24
+    },
+    {
+      "speaker": "S2",
+      "start": 12.63,
+      "end": 17.23
+    },
+    {
+      "speaker": "S1",
+      "start": 17.62,
+      "end": 22.35
+    },
+    {
+      "speaker": "S2",
+      "start": 22.74,
+      "end": 26.92
+    }
+  ],
+  "overlap": [],
+  "mixing": "clean mono, no added noise, no overlaps"
+}

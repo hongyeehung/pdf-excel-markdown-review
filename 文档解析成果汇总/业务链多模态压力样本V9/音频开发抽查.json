@@ -1,0 +1,216 @@
+[
+  {
+    "id": "QX71-Audio",
+    "engine": "qwen3-asr",
+    "seconds": 6.417,
+    "duration": 36.48,
+    "metrics": [
+      {
+        "label": "中文 CER（原始）",
+        "value": 0.04395604395604396,
+        "num": 4,
+        "den": 91,
+        "unit": "%",
+        "detail": "按 GT 时间窗对齐，越低越好"
+      },
+      {
+        "label": "中文 CER（数字归一）",
+        "value": 0.044444444444444446,
+        "num": 4,
+        "den": 90,
+        "unit": "%",
+        "detail": "前后同样归一数字，越低越好"
+      },
+      {
+        "label": "中英混读 MER（原始）",
+        "value": 0.0,
+        "num": 0,
+        "den": 38,
+        "unit": "%",
+        "detail": "按 GT 时间窗对齐，越低越好"
+      },
+      {
+        "label": "中英混读 MER（数字归一）",
+        "value": 0.0,
+        "num": 0,
+        "den": 35,
+        "unit": "%",
+        "detail": "前后同样归一数字，越低越好"
+      },
+      {
+        "label": "数字值 F1",
+        "value": 0.9333333333333333,
+        "num": 14,
+        "den": 15,
+        "unit": "%",
+        "detail": "按片段核对小数、正负号、前导零及字母编号",
+        "matched": 7,
+        "predicted": 7,
+        "expected": 8
+      }
+    ],
+    "issues": [
+      {
+        "title": "转写 · S2",
+        "expected": "先放行三十六个，另外四个留在复测区。",
+        "actual": ",先放行36个,另外4个留在副侧区",
+        "loc": {
+          "time": [
+            5.95,
+            10.17
+          ],
+          "speaker": "S2"
+        },
+        "kind": "转写差异",
+        "node": "speech-1",
+        "raw_actual": "，先放行三十六个，另外四个留在副侧区",
+        "normalized_expected": "先放行36个,另外4个留在复测区。"
+      },
+      {
+        "title": "数字值 · S1",
+        "expected": "6, 1, 4",
+        "actual": "6, 1",
+        "loc": {
+          "time": [
+            21.14,
+            25.66
+          ],
+          "speaker": "S1"
+        },
+        "kind": "数字值差异",
+        "node": "speech-1"
+      },
+      {
+        "title": "转写 · S1",
+        "expected": "复测安排在六月一号上午。修订版用第四版。",
+        "actual": "。副侧安排在6月1号上午,修订版用第四版。",
+        "loc": {
+          "time": [
+            21.14,
+            25.66
+          ],
+          "speaker": "S1"
+        },
+        "kind": "转写差异",
+        "node": "speech-1",
+        "raw_actual": "。副侧安排在六月一号上午，修订版用第四版。",
+        "normalized_expected": "复测安排在六月1号上午。修订版用第四版。"
+      }
+    ]
+  },
+  {
+    "id": "SN28-Audio",
+    "engine": "parakeet-v2",
+    "seconds": 0.476,
+    "duration": 27.47,
+    "metrics": [
+      {
+        "label": "英文 WER（原始）",
+        "value": 0.1506849315068493,
+        "num": 11,
+        "den": 73,
+        "unit": "%",
+        "detail": "按 GT 时间窗对齐，越低越好"
+      },
+      {
+        "label": "英文 WER（数字归一）",
+        "value": 0.05970149253731343,
+        "num": 4,
+        "den": 67,
+        "unit": "%",
+        "detail": "前后同样归一数字，越低越好"
+      },
+      {
+        "label": "数字值 F1",
+        "value": 0.8,
+        "num": 8,
+        "den": 10,
+        "unit": "%",
+        "detail": "按片段核对小数、正负号、前导零及字母编号",
+        "matched": 4,
+        "predicted": 5,
+        "expected": 5
+      }
+    ],
+    "issues": [
+      {
+        "title": "转写 · S1",
+        "expected": "I counted twenty four pressure modules when the shipment arrived.",
+        "actual": "I counted 24 pressure modules when the shipment arrived",
+        "loc": {
+          "time": [
+            0.42,
+            3.8
+          ],
+          "speaker": "S1"
+        },
+        "kind": "转写差异",
+        "node": "speech-1",
+        "raw_actual": "I counted 24 pressure modules when the shipment arrived",
+        "normalized_expected": "I counted twenty four pressure modules when the shipment arrived."
+      },
+      {
+        "title": "转写 · S2",
+        "expected": "We can release twenty of them. Please leave four on the test bench.",
+        "actual": ". We can release 20 of them. Please leave 4 on the test bench",
+        "loc": {
+          "time": [
+            4.19,
+            8.17
+          ],
+          "speaker": "S2"
+        },
+        "kind": "转写差异",
+        "node": "speech-1",
+        "raw_actual": ". We can release 20 of them. Please leave 4 on the test bench",
+        "normalized_expected": "We can release twenty of them. Please leave four on the test bench."
+      },
+      {
+        "title": "转写 · S1",
+        "expected": "The latest reading was minus zero point one five kilopascals.",
+        "actual": ". The latest reading was -0.15 kilopascals",
+        "loc": {
+          "time": [
+            8.56,
+            12.24
+          ],
+          "speaker": "S1"
+        },
+        "kind": "数字写法",
+        "node": "speech-1",
+        "raw_actual": ". The latest reading was minus 0.15 kilopascals",
+        "normalized_expected": "The latest reading was -0.15 kilopascals."
+      },
+      {
+        "title": "数字值 · S1",
+        "expected": "007",
+        "actual": "IS007",
+        "loc": {
+          "time": [
+            17.62,
+            22.35
+          ],
+          "speaker": "S1"
+        },
+        "kind": "数字值差异",
+        "node": "speech-1"
+      },
+      {
+        "title": "转写 · S1",
+        "expected": "The receiving code is zero zero seven. Check the sticker before printing the report.",
+        "actual": ". The receiving code IS007. Check the sticker before printing the report",
+        "loc": {
+          "time": [
+            17.62,
+            22.35
+          ],
+          "speaker": "S1"
+        },
+        "kind": "数字写法",
+        "node": "speech-1",
+        "raw_actual": ". The receiving code is 007. Check the sticker before printing the report",
+        "normalized_expected": "The receiving code IS007. Check the sticker before printing the report."
+      }
+    ]
+  }
+]

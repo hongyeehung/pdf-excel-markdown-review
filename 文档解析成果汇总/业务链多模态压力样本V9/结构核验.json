@@ -1,0 +1,215 @@
+[
+  {
+    "id": "QX71-DOCX",
+    "format": "DOCX",
+    "image_only_records": 18,
+    "native_tables": 27,
+    "drawings": 18,
+    "horizontal_merges": 291,
+    "row_merge_tags": 851,
+    "rectangular_merges": 80,
+    "sections": 5,
+    "floating": 2,
+    "paragraphs": 1474,
+    "pages": 15
+  },
+  {
+    "id": "QX71-PDF",
+    "format": "PDF",
+    "image_only_records": 18,
+    "pages": 14,
+    "images": 21,
+    "vector_tables": 7,
+    "scan_pages": 2,
+    "continuation_pages": [
+      4,
+      5
+    ],
+    "revision_evidence_page": 7
+  },
+  {
+    "id": "QX71-XLSX",
+    "format": "XLSX",
+    "image_only_records": 18,
+    "sheets": 8,
+    "merges": 283,
+    "rectangular_merges": 96,
+    "drawings": 18,
+    "formula_cells": 10
+  },
+  {
+    "id": "QX71-TXT",
+    "format": "TXT",
+    "physical_lines": 145,
+    "pages": 4,
+    "verbatim_regions": 10,
+    "form_feeds": 3
+  },
+  {
+    "id": "QX71-MD",
+    "format": "MD",
+    "physical_lines": 136,
+    "attachments": 4,
+    "authored_regions": 26
+  },
+  {
+    "id": "QX71-CSV",
+    "format": "CSV",
+    "logical_records": 180,
+    "sections": 6,
+    "multiline_records": 36,
+    "fields": 1296
+  },
+  {
+    "id": "QX71-Audio",
+    "format": "Audio",
+    "seconds": 36.5,
+    "turns": 7,
+    "speakers": 2,
+    "sample_rate": 16000,
+    "channels": 1,
+    "overlap": false
+  },
+  {
+    "id": "SN28-DOCX",
+    "format": "DOCX",
+    "image_only_records": 18,
+    "native_tables": 27,
+    "drawings": 18,
+    "horizontal_merges": 291,
+    "row_merge_tags": 851,
+    "rectangular_merges": 80,
+    "sections": 5,
+    "floating": 2,
+    "paragraphs": 1474,
+    "pages": 15
+  },
+  {
+    "id": "SN28-PDF",
+    "format": "PDF",
+    "image_only_records": 18,
+    "pages": 14,
+    "images": 21,
+    "vector_tables": 7,
+    "scan_pages": 2,
+    "continuation_pages": [
+      4,
+      5
+    ],
+    "revision_evidence_page": 7
+  },
+  {
+    "id": "SN28-XLSX",
+    "format": "XLSX",
+    "image_only_records": 18,
+    "sheets": 8,
+    "merges": 283,
+    "rectangular_merges": 96,
+    "drawings": 18,
+    "formula_cells": 10
+  },
+  {
+    "id": "SN28-TXT",
+    "format": "TXT",
+    "physical_lines": 145,
+    "pages": 4,
+    "verbatim_regions": 10,
+    "form_feeds": 3
+  },
+  {
+    "id": "SN28-MD",
+    "format": "MD",
+    "physical_lines": 136,
+    "attachments": 4,
+    "authored_regions": 26
+  },
+  {
+    "id": "SN28-CSV",
+    "format": "CSV",
+    "logical_records": 180,
+    "sections": 6,
+    "multiline_records": 36,
+    "fields": 1296
+  },
+  {
+    "id": "SN28-Audio",
+    "format": "Audio",
+    "seconds": 27.5,
+    "turns": 6,
+    "speakers": 2,
+    "sample_rate": 16000,
+    "channels": 1,
+    "overlap": false
+  },
+  {
+    "id": "VD90-DOCX",
+    "format": "DOCX",
+    "image_only_records": 18,
+    "native_tables": 27,
+    "drawings": 18,
+    "horizontal_merges": 291,
+    "row_merge_tags": 851,
+    "rectangular_merges": 80,
+    "sections": 5,
+    "floating": 2,
+    "paragraphs": 1474,
+    "pages": 14
+  },
+  {
+    "id": "VD90-PDF",
+    "format": "PDF",
+    "image_only_records": 18,
+    "pages": 14,
+    "images": 21,
+    "vector_tables": 7,
+    "scan_pages": 2,
+    "continuation_pages": [
+      4,
+      5
+    ],
+    "revision_evidence_page": 7
+  },
+  {
+    "id": "VD90-XLSX",
+    "format": "XLSX",
+    "image_only_records": 18,
+    "sheets": 8,
+    "merges": 283,
+    "rectangular_merges": 96,
+    "drawings": 18,
+    "formula_cells": 10
+  },
+  {
+    "id": "VD90-TXT",
+    "format": "TXT",
+    "physical_lines": 145,
+    "pages": 4,
+    "verbatim_regions": 10,
+    "form_feeds": 3
+  },
+  {
+    "id": "VD90-MD",
+    "format": "MD",
+    "physical_lines": 143,
+    "attachments": 4,
+    "authored_regions": 28
+  },
+  {
+    "id": "VD90-CSV",
+    "format": "CSV",
+    "logical_records": 180,
+    "sections": 6,
+    "multiline_records": 36,
+    "fields": 1296
+  },
+  {
+    "id": "VD90-Audio",
+    "format": "Audio",
+    "seconds": 30.1,
+    "turns": 6,
+    "speakers": 2,
+    "sample_rate": 16000,
+    "channels": 1,
+    "overlap": false
+  }
+]

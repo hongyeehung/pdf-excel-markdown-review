@@ -1,0 +1,182 @@
+[
+  {
+    "id": "QX71-TXT",
+    "format": "TXT",
+    "seconds": 0.008,
+    "block_hits": 20,
+    "block_total": 28,
+    "issues": [
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          13,
+          25
+        ],
+        "actual_lines": [
+          [
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          45,
+          56
+        ],
+        "actual_lines": [
+          [
+            45,
+            57
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          83,
+          95
+        ],
+        "actual_lines": [
+          [
+            83,
+            96
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          115,
+          126
+        ],
+        "actual_lines": [
+          [
+            115,
+            127
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "QX71-MD",
+    "format": "MD",
+    "seconds": 0.027,
+    "block_hits": 25,
+    "block_total": 26,
+    "issues": [
+      {
+        "kind": "html_figure",
+        "expected_lines": [
+          114,
+          114
+        ],
+        "html_img_packaged": false,
+        "observed_role": "html_block"
+      }
+    ]
+  },
+  {
+    "id": "QX71-CSV",
+    "format": "CSV",
+    "seconds": 0.029,
+    "field_hits": 1296,
+    "field_total": 1296,
+    "extra_fields": 0,
+    "locations_exact": true,
+    "native_sections": 1,
+    "expected_sections": 6
+  },
+  {
+    "id": "SN28-TXT",
+    "format": "TXT",
+    "seconds": 0.009,
+    "block_hits": 20,
+    "block_total": 28,
+    "issues": [
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          13,
+          25
+        ],
+        "actual_lines": [
+          [
+            13,
+            26
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          45,
+          56
+        ],
+        "actual_lines": [
+          [
+            45,
+            57
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          83,
+          95
+        ],
+        "actual_lines": [
+          [
+            83,
+            96
+          ]
+        ]
+      },
+      {
+        "kind": "paired_fixed_width",
+        "expected_lines": [
+          115,
+          126
+        ],
+        "actual_lines": [
+          [
+            115,
+            127
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SN28-MD",
+    "format": "MD",
+    "seconds": 0.028,
+    "block_hits": 25,
+    "block_total": 26,
+    "issues": [
+      {
+        "kind": "html_figure",
+        "expected_lines": [
+          114,
+          114
+        ],
+        "html_img_packaged": false,
+        "observed_role": "html_block"
+      }
+    ]
+  },
+  {
+    "id": "SN28-CSV",
+    "format": "CSV",
+    "seconds": 0.029,
+    "field_hits": 1296,
+    "field_total": 1296,
+    "extra_fields": 0,
+    "locations_exact": true,
+    "native_sections": 1,
+    "expected_sections": 6
+  }
+]

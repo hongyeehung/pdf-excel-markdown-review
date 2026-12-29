@@ -1,0 +1,455 @@
+{
+  "order": "QA-QX-280117-06",
+  "encoding": "utf-8",
+  "physical_lines": 136,
+  "front_matter": {
+    "title": "冷库视觉控制器间歇掉线",
+    "order": "QA-QX-280117-06",
+    "owner": "Quality / 复签",
+    "versions": {
+      "previous": "B2",
+      "active": "B4",
+      "floor": "007"
+    },
+    "routing": [
+      {
+        "station": "inbound",
+        "review": true
+      },
+      {
+        "station": "lab",
+        "review": false
+      }
+    ],
+    "notes": "审批记录下附两级处置。\n保留签核图的地面坐标。"
+  },
+  "blocks": [
+    {
+      "kind": "front_matter",
+      "lines": [
+        1,
+        17
+      ],
+      "value": {
+        "title": "冷库视觉控制器间歇掉线",
+        "order": "QA-QX-280117-06",
+        "owner": "Quality / 复签",
+        "versions": {
+          "previous": "B2",
+          "active": "B4",
+          "floor": "007"
+        },
+        "routing": [
+          {
+            "station": "inbound",
+            "review": true
+          },
+          {
+            "station": "lab",
+            "review": false
+          }
+        ],
+        "notes": "审批记录下附两级处置。\n保留签核图的地面坐标。"
+      }
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        19,
+        19
+      ],
+      "level": 1
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        21,
+        21
+      ]
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        23,
+        23
+      ],
+      "level": 2
+    },
+    {
+      "kind": "alert",
+      "lines": [
+        25,
+        32
+      ]
+    },
+    {
+      "kind": "list",
+      "lines": [
+        34,
+        40
+      ],
+      "depth": 3
+    },
+    {
+      "kind": "gfm_table",
+      "lines": [
+        42,
+        46
+      ],
+      "header": [
+        "工位",
+        "终端原串",
+        "状态"
+      ],
+      "rows": [
+        [
+          "A-04",
+          "left|right",
+          "冻结"
+        ],
+        [
+          "A-07",
+          "open|close",
+          "待批"
+        ],
+        [
+          "A-09",
+          "007",
+          "待复采"
+        ]
+      ]
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        48,
+        48
+      ],
+      "level": 2,
+      "anchor": "复核记录"
+    },
+    {
+      "kind": "html_table",
+      "lines": [
+        50,
+        62
+      ],
+      "shape": [
+        6,
+        5
+      ],
+      "spans": [
+        {
+          "row": 0,
+          "col": 0,
+          "rowspan": 3,
+          "colspan": 1
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 4
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 2
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "rowspan": 1,
+          "colspan": 2
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "rowspan": 2,
+          "colspan": 2
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "rowspan": 2,
+          "colspan": 1
+        },
+        {
+          "row": 5,
+          "col": 1,
+          "rowspan": 1,
+          "colspan": 4
+        }
+      ],
+      "nested_tables": 1
+    },
+    {
+      "kind": "html_distribution_note",
+      "lines": [
+        64,
+        78
+      ],
+      "expansion_depth": 2
+    },
+    {
+      "kind": "code",
+      "lines": [
+        80,
+        92
+      ],
+      "fence_length": 5,
+      "fence_marker": "`",
+      "info": "text",
+      "literal_definitions": [
+        "fake"
+      ],
+      "literal_heading_count": 2
+    },
+    {
+      "kind": "code",
+      "lines": [
+        94,
+        99
+      ],
+      "fence_length": 3,
+      "info": "yaml"
+    },
+    {
+      "kind": "heading",
+      "lines": [
+        101,
+        101
+      ],
+      "level": 2,
+      "anchor": "复核记录-1"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        103,
+        104
+      ]
+    },
+    {
+      "kind": "image",
+      "lines": [
+        106,
+        106
+      ],
+      "target": "附件/E01 仪器读数.png",
+      "evidence_id": "E01"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        108,
+        108
+      ]
+    },
+    {
+      "kind": "image",
+      "lines": [
+        110,
+        110
+      ],
+      "target": "附件/E06 终端回放.png",
+      "evidence_id": "E06"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        112,
+        112
+      ]
+    },
+    {
+      "kind": "html_figure",
+      "lines": [
+        114,
+        114
+      ],
+      "target": "附件/E13 仪器读数.png",
+      "evidence_id": "E13"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        116,
+        116
+      ]
+    },
+    {
+      "kind": "image",
+      "lines": [
+        118,
+        118
+      ],
+      "target": "附件/E17 纸质签核.png",
+      "evidence_id": "E17"
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        120,
+        120
+      ]
+    },
+    {
+      "kind": "template_token",
+      "lines": [
+        122,
+        122
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "lines": [
+        124,
+        124
+      ]
+    },
+    {
+      "kind": "template_token",
+      "lines": [
+        126,
+        126
+      ]
+    },
+    {
+      "kind": "definitions",
+      "lines": [
+        128,
+        136
+      ]
+    }
+  ],
+  "expected_anchors": [
+    "复核记录",
+    "复核记录-1"
+  ],
+  "image_evidence": [
+    {
+      "id": "E01",
+      "path": "E01-仪器读数.png",
+      "stage": "批次隔离",
+      "medium": "仪器读数",
+      "image_only_fields": {
+        "证据编号": "E01",
+        "采样凭证": "000271-71O",
+        "回连延时 / ms": "+1.487",
+        "当班状态": "隔离"
+      },
+      "pixels": [
+        1060,
+        630
+      ],
+      "reading_region_px": [
+        27,
+        87,
+        900,
+        365
+      ],
+      "source_asset": "附件/E01 仪器读数.png",
+      "source_lines": [
+        106,
+        106
+      ]
+    },
+    {
+      "id": "E06",
+      "path": "E06-终端回放.png",
+      "stage": "校准夹具",
+      "medium": "终端回放",
+      "image_only_fields": {
+        "证据编号": "E06",
+        "采样凭证": "000276-71I",
+        "回连延时 / ms": "+1.382",
+        "当班状态": "隔离"
+      },
+      "pixels": [
+        1060,
+        630
+      ],
+      "reading_region_px": [
+        27,
+        87,
+        900,
+        365
+      ],
+      "source_asset": "附件/E06 终端回放.png",
+      "source_lines": [
+        110,
+        110
+      ]
+    },
+    {
+      "id": "E13",
+      "path": "E13-仪器读数.png",
+      "stage": "返工复测",
+      "medium": "仪器读数",
+      "image_only_fields": {
+        "证据编号": "E13",
+        "采样凭证": "000283-71O",
+        "回连延时 / ms": "+1.235",
+        "当班状态": "通过"
+      },
+      "pixels": [
+        1060,
+        630
+      ],
+      "reading_region_px": [
+        27,
+        87,
+        900,
+        365
+      ],
+      "source_asset": "附件/E13 仪器读数.png",
+      "source_lines": [
+        114,
+        114
+      ]
+    },
+    {
+      "id": "E17",
+      "path": "E17-纸质签核.png",
+      "stage": "关闭签核",
+      "medium": "纸质签核",
+      "image_only_fields": {
+        "证据编号": "E17",
+        "采样凭证": "000287-710",
+        "回连延时 / ms": "+1.151",
+        "当班状态": "通过"
+      },
+      "pixels": [
+        1060,
+        630
+      ],
+      "reading_region_px": [
+        27,
+        87,
+        900,
+        365
+      ],
+      "source_asset": "附件/E17 纸质签核.png",
+      "source_lines": [
+        118,
+        118
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "capture",
+      "target": "附件/E01 仪器读数.png"
+    },
+    {
+      "label": "approval",
+      "target": "附件/E06 终端回放.png"
+    },
+    {
+      "label": "tail",
+      "target": "附件/E17 纸质签核.png"
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "version": "V9",
+  "samples": [
+    {
+      "id": "QX71-DOCX",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "DOCX",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线.docx",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.docx.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.docx.gt.json",
+      "features": [
+        "真实连续分栏和分栏符",
+        "横竖版分节",
+        "三级合并表头及矩形合并",
+        "嵌套表",
+        "跨页重复表头",
+        "表中嵌图及环绕浮图",
+        "批注、脚注与生效修订",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 966931,
+      "sha256": "ecd33c06c8faf6cbeb7cfeceaeac0a1b2920af13eab066349b934868bbe06b29",
+      "image_only_records": 18
+    },
+    {
+      "id": "QX71-PDF",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "PDF",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线.pdf",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.pdf.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.pdf.gt.json",
+      "features": [
+        "交错文本流与物理阅读顺序",
+        "双栏和三栏",
+        "跨页合并表、重复表头与沿用批次",
+        "原生文字和签核件同档",
+        "可见的旧摘要与生效签核联",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 1330043,
+      "sha256": "6830ed21f69dfeb681baf6f89266c8f7ed503ef1d59544f3e5b9a922d726f4e9",
+      "image_only_records": 18
+    },
+    {
+      "id": "QX71-XLSX",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "XLSX",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线.xlsx",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.xlsx.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线.xlsx.gt.json",
+      "features": [
+        "8 张工作表",
+        "不规则多级合并及跨行跨列",
+        "工作表内嵌真实光栅图",
+        "跨表公式及缓存",
+        "单元格图像定位",
+        "同档旧版和生效版",
+        "图表引用数据"
+      ],
+      "bytes": 960259,
+      "sha256": "c4113a5ba9a0a80e529b096844c56aaa17801e83bd101c30d883b1443643edb6",
+      "image_only_records": 18
+    },
+    {
+      "id": "QX71-TXT",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "TXT",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线-终端多页转存.txt",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-终端多页转存.txt.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-终端多页转存.txt.gt.json",
+      "features": [
+        "定宽双栏、稀疏列和续行",
+        "同组备注紧跟定宽区",
+        "换页控制符、控制台和目录树",
+        "终端全角字符、制表符与文件级编码"
+      ],
+      "summary": {
+        "physical_lines": 145,
+        "pages": 4
+      },
+      "bytes": 7260,
+      "sha256": "eac0cf7b268abe857ce3504c8976f924d7a5ec7317a113fde257dd68f2b97eb1"
+    },
+    {
+      "id": "QX71-MD",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "MD",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线-现场复核与交接.md",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-现场复核与交接.md.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-现场复核与交接.md.gt.json",
+      "features": [
+        "YAML 嵌套对象",
+        "多层列表、引用与任务框",
+        "双向合并及嵌套 HTML 表",
+        "长围栏内含伪 Markdown",
+        "HTML 折叠、图片附件、脚注和重复锚点"
+      ],
+      "summary": {
+        "physical_lines": 136,
+        "attachments": 4
+      },
+      "bytes": 3651,
+      "sha256": "f729901308f34e2c9f21b885e835b790b51da7ac44505a63e8382216c691208e",
+      "assets": [
+        "dev/QX71/原件/附件/E01 仪器读数.png",
+        "dev/QX71/原件/附件/E06 终端回放.png",
+        "dev/QX71/原件/附件/E13 仪器读数.png",
+        "dev/QX71/原件/附件/E17 纸质签核.png"
+      ]
+    },
+    {
+      "id": "QX71-CSV",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "CSV",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线-分段台账导出.csv",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-分段台账导出.csv.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-分段台账导出.csv.gt.json",
+      "features": [
+        "单文件多段不同字段结构",
+        "导出元数据及重复表头",
+        "引号内嵌换行与伪段标记",
+        "重复列名、前导零、不齐列尾、空值与字符串 NULL",
+        "事件、流转、修订跨段回查"
+      ],
+      "summary": {
+        "logical_records": 180,
+        "sections": 6
+      },
+      "bytes": 15686,
+      "sha256": "1f153a047eba9468ca5cb31d1faff81ae9ecca1d5f2ae579bbcb87dc8258eb17"
+    },
+    {
+      "id": "QX71-Audio",
+      "split": "dev",
+      "chain": "冷库视觉控制器间歇掉线",
+      "format": "Audio",
+      "source": "dev/QX71/原件/QX71-冷库视觉控制器间歇掉线-双人交接录音.wav",
+      "gt_markdown": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-双人交接录音.wav.gt.md",
+      "gt_json": "dev/QX71/GT/QX71-冷库视觉控制器间歇掉线-双人交接录音.wav.gt.json",
+      "features": [
+        "清晰双人轮流发言",
+        "句子级时间戳和说话人",
+        "中文夹短英文术语",
+        "项目编号前导零、常见小数和数量"
+      ],
+      "summary": {
+        "seconds": 36.5,
+        "turns": 7
+      },
+      "bytes": 1167404,
+      "sha256": "ca6f38498c953351a9185c35b0516c827cd5446b3b0184901a4137fc6995ee10"
+    },
+    {
+      "id": "SN28-DOCX",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "DOCX",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议.docx",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议.docx.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议.docx.gt.json",
+      "features": [
+        "真实连续分栏和分栏符",
+        "横竖版分节",
+        "三级合并表头及矩形合并",
+        "嵌套表",
+        "跨页重复表头",
+        "表中嵌图及环绕浮图",
+        "批注、脚注与生效修订",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 1043343,
+      "sha256": "081044ae2f9c5125dca5020c567257f6dc0577f082252b0956312c50671dc823",
+      "image_only_records": 18
+    },
+    {
+      "id": "SN28-PDF",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "PDF",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议.pdf",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议.pdf.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议.pdf.gt.json",
+      "features": [
+        "交错文本流与物理阅读顺序",
+        "双栏和三栏",
+        "跨页合并表、重复表头与沿用批次",
+        "原生文字和签核件同档",
+        "可见的旧摘要与生效签核联",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 1385464,
+      "sha256": "659dfaf20a3962ed4db31ecadbebf65a649621a60db1c146488ed8ab7e7fed03",
+      "image_only_records": 18
+    },
+    {
+      "id": "SN28-XLSX",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "XLSX",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议.xlsx",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议.xlsx.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议.xlsx.gt.json",
+      "features": [
+        "8 张工作表",
+        "不规则多级合并及跨行跨列",
+        "工作表内嵌真实光栅图",
+        "跨表公式及缓存",
+        "单元格图像定位",
+        "同档旧版和生效版",
+        "图表引用数据"
+      ],
+      "bytes": 1036999,
+      "sha256": "423150c185b6d61e82b3463dad5e41ebe335e1f8a4dcc89a184b42da93e525cc",
+      "image_only_records": 18
+    },
+    {
+      "id": "SN28-TXT",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "TXT",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议-终端多页转存.txt",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议-终端多页转存.txt.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议-终端多页转存.txt.gt.json",
+      "features": [
+        "定宽双栏、稀疏列和续行",
+        "同组备注紧跟定宽区",
+        "换页控制符、控制台和目录树",
+        "终端全角字符、制表符与文件级编码"
+      ],
+      "summary": {
+        "physical_lines": 145,
+        "pages": 4
+      },
+      "bytes": 6534,
+      "sha256": "576ec599cf58bf9f196ad1e1a93773e0e6b16e5fbaf4562e432abbada0e3ff1c"
+    },
+    {
+      "id": "SN28-MD",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "MD",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议-现场复核与交接.md",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议-现场复核与交接.md.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议-现场复核与交接.md.gt.json",
+      "features": [
+        "YAML 嵌套对象",
+        "多层列表、引用与任务框",
+        "双向合并及嵌套 HTML 表",
+        "长围栏内含伪 Markdown",
+        "HTML 折叠、图片附件、脚注和重复锚点"
+      ],
+      "summary": {
+        "physical_lines": 136,
+        "attachments": 4
+      },
+      "bytes": 3651,
+      "sha256": "464381fd98ca6f77901094e7aae1892c65430c2b6a208dba595f3526e4b8493f",
+      "assets": [
+        "dev/SN28/原件/附件/E01 仪器读数.png",
+        "dev/SN28/原件/附件/E06 终端回放.png",
+        "dev/SN28/原件/附件/E13 仪器读数.png",
+        "dev/SN28/原件/附件/E17 纸质签核.png"
+      ]
+    },
+    {
+      "id": "SN28-CSV",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "CSV",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议-分段台账导出.csv",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议-分段台账导出.csv.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议-分段台账导出.csv.gt.json",
+      "features": [
+        "单文件多段不同字段结构",
+        "导出元数据及重复表头",
+        "引号内嵌换行与伪段标记",
+        "重复列名、前导零、不齐列尾、空值与字符串 NULL",
+        "事件、流转、修订跨段回查"
+      ],
+      "summary": {
+        "logical_records": 180,
+        "sections": 6
+      },
+      "bytes": 25406,
+      "sha256": "115ea5575dfbd0a2c12c8ad00859a398c8b42138e8522eac34aa8c99df02929e"
+    },
+    {
+      "id": "SN28-Audio",
+      "split": "dev",
+      "chain": "压力模块温循漂移争议",
+      "format": "Audio",
+      "source": "dev/SN28/原件/SN28-压力模块温循漂移争议-双人交接录音.wav",
+      "gt_markdown": "dev/SN28/GT/SN28-压力模块温循漂移争议-双人交接录音.wav.gt.md",
+      "gt_json": "dev/SN28/GT/SN28-压力模块温循漂移争议-双人交接录音.wav.gt.json",
+      "features": [
+        "清晰双人轮流发言",
+        "句子级时间戳和说话人",
+        "英文交接",
+        "项目编号前导零、常见小数和数量"
+      ],
+      "summary": {
+        "seconds": 27.5,
+        "turns": 6
+      },
+      "bytes": 879084,
+      "sha256": "4da446902b66e73e13eb08de6afeb023c6896781b2ff6c8d82bfb9f5b711ec56"
+    },
+    {
+      "id": "VD90-DOCX",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "DOCX",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证.docx",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.docx.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.docx.gt.json",
+      "features": [
+        "真实连续分栏和分栏符",
+        "横竖版分节",
+        "三级合并表头及矩形合并",
+        "嵌套表",
+        "跨页重复表头",
+        "表中嵌图及环绕浮图",
+        "批注、脚注与生效修订",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 1008828,
+      "sha256": "c7695aca572d1f88b825b0a765db0a503c28d83aa77a6e3b7ad736c991cf1ec7",
+      "image_only_records": 18
+    },
+    {
+      "id": "VD90-PDF",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "PDF",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证.pdf",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.pdf.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.pdf.gt.json",
+      "features": [
+        "交错文本流与物理阅读顺序",
+        "双栏和三栏",
+        "跨页合并表、重复表头与沿用批次",
+        "原生文字和签核件同档",
+        "可见的旧摘要与生效签核联",
+        "仅图中可读的凭证和读数"
+      ],
+      "bytes": 1360361,
+      "sha256": "82879bd27f398100fc21b8ac2f12b8e3c9c5df3092516f606680b1974a96d4d4",
+      "image_only_records": 18
+    },
+    {
+      "id": "VD90-XLSX",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "XLSX",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证.xlsx",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.xlsx.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证.xlsx.gt.json",
+      "features": [
+        "8 张工作表",
+        "不规则多级合并及跨行跨列",
+        "工作表内嵌真实光栅图",
+        "跨表公式及缓存",
+        "单元格图像定位",
+        "同档旧版和生效版",
+        "图表引用数据"
+      ],
+      "bytes": 1002268,
+      "sha256": "752fc91f24e9c60c36f64397c1b2d66f8ceb1a86c1231c293bf0161a66c43c0c",
+      "image_only_records": 18
+    },
+    {
+      "id": "VD90-TXT",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "TXT",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证-终端多页转存.txt",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-终端多页转存.txt.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-终端多页转存.txt.gt.json",
+      "features": [
+        "定宽双栏、稀疏列和续行",
+        "同组备注紧跟定宽区",
+        "换页控制符、控制台和目录树",
+        "终端全角字符、制表符与文件级编码"
+      ],
+      "summary": {
+        "physical_lines": 145,
+        "pages": 4
+      },
+      "bytes": 10508,
+      "sha256": "a906110c39921b9c5f74df00990a0f8d734f51b0dec98745d661e75997594f10"
+    },
+    {
+      "id": "VD90-MD",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "MD",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证-现场复核与交接.md",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-现场复核与交接.md.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-现场复核与交接.md.gt.json",
+      "features": [
+        "YAML 嵌套对象",
+        "多层列表、引用与任务框",
+        "双向合并及嵌套 HTML 表",
+        "长围栏内含伪 Markdown",
+        "HTML 折叠、图片附件、脚注和重复锚点"
+      ],
+      "summary": {
+        "physical_lines": 143,
+        "attachments": 4
+      },
+      "bytes": 3783,
+      "sha256": "c3123dbc56a29cb15e8f31fdc50a04a710820a66e2ca6d8934a9d2086cf72485",
+      "assets": [
+        "holdout/VD90/原件/附件/E02 纸质签核.png",
+        "holdout/VD90/原件/附件/E10 仪器读数.png",
+        "holdout/VD90/原件/附件/E15 终端回放.png",
+        "holdout/VD90/原件/附件/E18 终端回放.png"
+      ]
+    },
+    {
+      "id": "VD90-CSV",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "CSV",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证-分段台账导出.csv",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-分段台账导出.csv.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-分段台账导出.csv.gt.json",
+      "features": [
+        "单文件多段不同字段结构",
+        "导出元数据及重复表头",
+        "引号内嵌换行与伪段标记",
+        "重复列名、前导零、不齐列尾、空值与字符串 NULL",
+        "事件、流转、修订跨段回查"
+      ],
+      "summary": {
+        "logical_records": 180,
+        "sections": 6
+      },
+      "bytes": 13986,
+      "sha256": "ae7adbcffd093f3736734495f914cc123b0b4e5e44abfbef100b56f094c89078"
+    },
+    {
+      "id": "VD90-Audio",
+      "split": "holdout",
+      "chain": "双路测量站换型后重新验证",
+      "format": "Audio",
+      "source": "holdout/VD90/原件/VD90-双路测量站换型后重新验证-双人交接录音.wav",
+      "gt_markdown": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-双人交接录音.wav.gt.md",
+      "gt_json": "holdout/VD90/GT/VD90-双路测量站换型后重新验证-双人交接录音.wav.gt.json",
+      "features": [
+        "清晰双人轮流发言",
+        "句子级时间戳和说话人",
+        "中文夹短英文术语",
+        "项目编号前导零、常见小数和数量"
+      ],
+      "summary": {
+        "seconds": 30.1,
+        "turns": 6
+      },
+      "bytes": 962604,
+      "sha256": "bf548077c0d54571032603803a1ef5b01300ecb072de28dbd82359e6c82f4326"
+    }
+  ]
+}

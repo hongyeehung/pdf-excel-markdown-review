@@ -1,0 +1,144 @@
+{
+  "order": "QA-QX-280117-06",
+  "case_type": "meeting",
+  "scope": "全文转写、说话人和数字",
+  "provenance": "新编模拟交接，macOS 系统语音逐段合成",
+  "duration": 36.48,
+  "sample_rate": 16000,
+  "channels": 1,
+  "speaker_voices": {
+    "S1": "Tingting",
+    "S2": "Meijia"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 5.56,
+      "start_sample": 6720,
+      "end_sample": 88960,
+      "text": "我们先核对冷库视觉控制器。今天收到了四十个模块。",
+      "language": "zh",
+      "numbers": [
+        "40"
+      ]
+    },
+    {
+      "turn": 2,
+      "speaker": "S2",
+      "start": 5.95,
+      "end": 10.17,
+      "start_sample": 95200,
+      "end_sample": 162720,
+      "text": "先放行三十六个，另外四个留在复测区。",
+      "language": "zh",
+      "numbers": [
+        "36",
+        "4"
+      ]
+    },
+    {
+      "turn": 3,
+      "speaker": "S1",
+      "start": 10.56,
+      "end": 15.69,
+      "start_sample": 168960,
+      "end_sample": 251040,
+      "text": "请用 manual mode 再跑一遍。边界读数是一点二五毫秒。",
+      "language": "mixed",
+      "numbers": [
+        "1.25"
+      ]
+    },
+    {
+      "turn": 4,
+      "speaker": "S2",
+      "start": 16.08,
+      "end": 20.75,
+      "start_sample": 257280,
+      "end_sample": 332000,
+      "text": "好，收件编号是零零七。我已经把标签贴好了。",
+      "language": "zh",
+      "numbers": [
+        "007"
+      ]
+    },
+    {
+      "turn": 5,
+      "speaker": "S1",
+      "start": 21.14,
+      "end": 25.66,
+      "start_sample": 338240,
+      "end_sample": 410560,
+      "text": "复测安排在六月一号上午。修订版用第四版。",
+      "language": "zh",
+      "numbers": [
+        "6",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "turn": 6,
+      "speaker": "S2",
+      "start": 26.05,
+      "end": 31.56,
+      "start_sample": 416800,
+      "end_sample": 504960,
+      "text": "我会把新的 test report 发给值班员，等他回信再放行。",
+      "language": "mixed",
+      "numbers": []
+    },
+    {
+      "turn": 7,
+      "speaker": "S1",
+      "start": 31.95,
+      "end": 35.93,
+      "start_sample": 511200,
+      "end_sample": 574880,
+      "text": "那今天的交接就到这里。我稍后确认邮件。",
+      "language": "zh",
+      "numbers": []
+    }
+  ],
+  "activity": [
+    {
+      "speaker": "S1",
+      "start": 0.42,
+      "end": 5.56
+    },
+    {
+      "speaker": "S2",
+      "start": 5.95,
+      "end": 10.17
+    },
+    {
+      "speaker": "S1",
+      "start": 10.56,
+      "end": 15.69
+    },
+    {
+      "speaker": "S2",
+      "start": 16.08,
+      "end": 20.75
+    },
+    {
+      "speaker": "S1",
+      "start": 21.14,
+      "end": 25.66
+    },
+    {
+      "speaker": "S2",
+      "start": 26.05,
+      "end": 31.56
+    },
+    {
+      "speaker": "S1",
+      "start": 31.95,
+      "end": 35.93
+    }
+  ],
+  "overlap": [],
+  "mixing": "clean mono, no added noise, no overlaps"
+}
